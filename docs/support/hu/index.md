@@ -1,14 +1,15 @@
 # Pickify ügyfélszolgálat
 
-**Utolsó frissítés:** 2026. szeptember 17.
+**Utolsó frissítés:** 2026. december 6.
 
-A Pickify egy privát véletlenszerűsítő (randomizer) iPhone-ra és iPadre, 18 módszerrel
-egy név kiválasztására, egy csapat felosztására, egy gyors játék lejátszására vagy egy
-döntés meghozatalára. Játékai az Ön eszközén futnak, Pickify-fiók, fejlesztő által
-üzemeltetett szerver, reklám, elemzés (analytics) vagy nyomkövetés nélkül. Internetkapcsolatra
-csak akkor van szükség, ha az Apple szolgáltatásaira van szükség az ingyenes
-próbaidőszak elindításához vagy az egyszeri feloldás megvásárlásához, valamint amikor
-Ön úgy dönt, hogy megnyit egy külső linket.
+A Pickify egy privát véletlenszerűsítő (randomizer) iPhone-ra és iPadre, 18
+módszerrel egy név kiválasztására, egy csapat felosztására, egy gyors játék
+lejátszására vagy egy döntés meghozatalára. Játékai az Ön eszközén futnak,
+Pickify-fiók, fejlesztő által üzemeltetett szerver, reklám, elemzés (analytics) vagy
+nyomkövetés nélkül. Internetkapcsolatra csak akkor van szükség, ha az Apple
+szolgáltatásaira van szükség az ingyenes próbaidőszak elindításához, az
+előfizetéshez, a Lifetime Access megvásárlásához vagy egy vásárlás
+visszaállításához, valamint amikor Ön úgy dönt, hogy megnyit egy külső linket.
 
 <a id="contact"></a>
 
@@ -45,61 +46,82 @@ fekvő tájolás bármelyikében működik, iPad-en pedig mind a négy tájolás
 
 ### Fizetnem kell, mielőtt kipróbálhatom a Pickify-t?
 
-Nem. A Pickify letöltése ingyenes, és **3 ingyenes napot** biztosít — de ezek nem
-indulnak el maguktól. Az alkalmazás első alkalommal egy feloldási képernyőt jelenít
-meg egy **Start 3-Day Free Trial** gombbal. Koppintson rá, és megnyílik a teljes
-alkalmazás: minden mód és minden beállítás, semmi nincs visszatartva. A
-próbaidőszak ingyenes tétel az App Store-ban, így semmibe nem kerül, és nincs
-szükség kártyára.
+Nem. A Pickify letöltése ingyenes, és **5 alkalommal** megnyithat egy módot anélkül,
+hogy bármit fizetne. Az alkalmazás megnyitásakor megjelenik az előfizetési képernyő;
+koppintson a jobb felső sarkában lévő **X**-re a bezárásához, és nézzen körül a
+kezdőképernyőn. Minden alkalommal, amikor megnyit egy módot, egy ingyenes játék
+elhasználódik — ha az adott módon belül további köröket játszik, az nem kerül
+semmibe. Ha mind az 5 elfogyott, egy mód megnyitásakor ismét az előfizetési képernyő
+jelenik meg.
 
-Ez az első képernyő a főbejárat, nem egy elutasítható hirdetés — nincs mögötte
-lecsupaszított ingyenes verzió —, és megmondja, mennyi ideig tart a próbaidőszak, és
-mennyibe kerül az egyszeri feloldás, mielőtt elkezdené. Ha már megvásárolta a
-Pickify-t, akkor inkább koppintson a **Restore Purchase** gombra ugyanezen a
-képernyőn.
-
-Amikor letelik a három nap, a feloldási képernyő ismét megjelenik, és az
-alkalmazás újra megnyílik, amint feloldja.
+Ezen a képernyőn a jogosult új előfizetők a **Start 7-Day Free Trial** gombra
+koppintva egy hétig használhatják a teljes alkalmazást: minden mód és minden
+beállítás, semmi nincs visszatartva. Ha inkább egyszer fizetne, válassza a
+**Lifetime Access** lehetőséget, és koppintson az **Unlock Now** gombra.
 
 ### Mennyibe kerül a Pickify?
 
-A Pickify letöltése ingyenes, és a 3 napos próbaidőszak nem kerül semmibe. A
-lejárta után egyetlen **egyszeri alkalmazáson belüli vásárlás** szükséges a
-feloldáshoz, és ez a fizetés a teljes ár: nincs előfizetés, havidíj, második
-vásárlás, és semmi az alkalmazáson belül nem kerül extra pénzbe utólag.
+Az ingyenes játékok után a Pickify-hoz két vásárlás egyikére van szükség, és az
+előfizetési képernyő mindkét árat az Ön saját pénznemében mutatja, mielőtt
+választana:
 
-### Automatikusan felszámolják nálam a díjat, amikor lejárnak az ingyenes napok?
+- **Annual Plan** — **Pickify Premium**, egy éves előfizetés. A jogosult új
+  előfizetők 7 napos ingyenes próbaidőszakkal kezdenek, és évente egyszer megújul,
+  amíg le nem mondja.
+- **Lifetime Access** — **egyetlen egyszeri vásárlás**. Egyszer fizet, soha nem újul
+  meg, és a Pickify végleg feloldva marad.
 
-Nem. Semmi sem tud automatikusan felszámolni Önnél díjat, mivel nincs előfizetés, és
-soha semmi nem lett beállítva számlázásra — a három ingyenes nap nem egy
-számlázási megállapodás, és nincs mit lemondani. Amikor letelnek, az alkalmazás
-egyszerűen megkérdezi, hogy szeretné-e feloldani, és ha soha nem koppint az Unlock
-gombra, soha nem számítanak fel egy fillért sem.
+Mindkettő pontosan ugyanazt oldja fel — minden módot és minden beállítást —, és
+semmi az alkalmazáson belül nem kerül extra pénzbe.
 
-### Hogyan tudom meg, mennyi időm van hátra?
+### Felszámolnak díjat, amikor lejár az ingyenes próbaidőszak?
 
-Koppintson a korona gombra a kezdőképernyő jobb felső sarkában. A feloldási
-képernyő megmutatja a hátralévő napokat és azt, hogy mennyibe kerül az egyszeri
-feloldás az Ön saját pénznemében.
+Igen, hacsak le nem mondja. A 7 napos ingyenes próbaidőszak az éves előfizetés
+kezdete: amikor lejár, az Apple felszámolja az éves árat, és az előfizetés ezt
+követően minden évben megújul. Ha el szeretné kerülni a terhelést, legalább 24
+órával a próbaidőszak vége előtt mondja le.
+
+A Lifetime Access-hez nem tartozik ingyenes próbaidőszak, és nincs mit megújítani:
+egyszer terhelik meg, amikor az **Unlock Now** gombra koppint, és megerősíti a
+vásárlást, és soha többé.
+
+### Hogyan mondhatom le az előfizetésemet?
+
+Nyissa meg a **Beállítások** alkalmazást iPhone-ján vagy iPadjén, koppintson a
+nevére, majd az **Előfizetések** elemre, és válassza a Pickify-t. Az előfizetéseket
+az Apple kezeli, ezért a Pickify törlése nem mondja le az előfizetést. A lemondás
+után a Pickify a már kifizetett időszak végéig feloldva marad.
+
+### Már megvásároltam a Lifetime Access csomagot
+
+Megtartja, akár ebben a verzióban, akár egy korábbiban vásárolta. A Lifetime Access
+mindent felold, előfizetés és további fizetés nélkül. Ha a Pickify fizetést kér
+Öntől, koppintson a **Restore Purchase** gombra az előfizetési képernyőn vagy a
+Pickify beállításaiban. Aki elindította a korábbi 3 napos ingyenes próbaidőszakot,
+szintén megtartja a három napból hátralévő időt.
+
+### Előfizettem, majd megvásároltam a Lifetime Access csomagot
+
+A Lifetime Access megvásárlása nem mondja le Ön helyett az előfizetést, mert az
+Apple az előfizetéseket külön kezeli. Mondja le a fenti **Hogyan mondhatom le az
+előfizetésemet?** részben leírtak szerint, hogy ne újuljon meg. A Lifetime Access az
+előfizetés lejárta után is feloldva tartja a Pickify-t.
 
 ### Fizettem, de a Pickify még mindig zárolva van
 
-Koppintson a **Restore Purchase** gombra — megtalálható a feloldási képernyőn és a
-Pickify beállításaiban is. A feloldás az Ön Apple-fiókjához van kötve, így bármely
-eszközön visszaáll, amely ugyanazzal a fiókkal van bejelentkezve, extra költség
-nélkül.
+Koppintson a **Restore Purchase** gombra — megtalálható az előfizetési képernyőn és
+a Pickify beállításaiban is. Az előfizetése vagy a Lifetime Access az Ön
+Apple-fiókjához van kötve, így bármely eszközön visszaáll, amely ugyanazzal a
+fiókkal van bejelentkezve, extra költség nélkül.
 
 Ha a visszaállítás nem működik, győződjön meg róla, hogy bejelentkezett az App
 Store-ba azzal az Apple-fiókkal, amellyel vásárolt, majd küldjön nekünk e-mailt.
 
-### Újratelepítettem a Pickify-t — kapok másik 3 napot?
+### Újra megkapom az ingyenes próbaidőszakot, ha újratelepítem?
 
-Nem. A három nap attól a pillanattól számít, amikor megnyomta a **Start 3-Day Free
-Trial** gombot, és ez a kezdés az Ön Apple-fiókjához van rögzítve, nem az
-eszközhöz — ezért a törlés és újratelepítés, vagy egy másik eszközön való
-bejelentkezés ugyanazt a három napot veszi fel újra, ahelyett hogy újakat kezdene.
-Ha egy újratelepítés nem veszi fel a még futó próbaidőszakot, koppintson a
-**Restore Purchase** gombra.
+Nem. Az ingyenes próbaidőszakot az Apple Apple-fiókonként egyszer kínálja fel, így a
+Pickify törlése és újratelepítése vagy egy másik eszközre váltás nem indít újat. A
+már meglévő előfizetése a **Restore Purchase** gombbal tér vissza.
 
 ### Hogyan kaphatok visszatérítést?
 
@@ -113,9 +135,10 @@ Igen. A Pickify-nak nincs szervere, elemzése (analytics), hirdetése vagy harma
 féltől származó SDK-ja. Nem küldi el sehova a listáit, eredményeit, beállításait
 vagy nyereményeinek előrehaladását. Játékai offline is működnek. A StoreKit
 kapcsolatba lép az Apple-lel, hogy megjelenítse a helyi árat, elindítsa az ingyenes
-próbaidőszakot, és ellenőrizze vagy visszaállítsa az egyszeri feloldást; a Pickify
-nem kapja meg az Ön Apple-fiókját vagy fizetési adatait. A teljes részletekért lásd
-az [Adatvédelmi tájékoztatót](../../privacy/hu/).
+próbaidőszakot vagy az előfizetést, megvásárolja a Lifetime Access csomagot, és
+ellenőrizze vagy visszaállítsa a vásárlást; a Pickify nem kapja meg az Ön
+Apple-fiókját vagy fizetési adatait. A teljes
+részletekért lásd az [Adatvédelmi tájékoztatót](../../privacy/hu/).
 
 ### Alkalmas a Pickify gyermekek és tantermek számára?
 
@@ -226,7 +249,7 @@ esélygombbal.
 
 ### Hol látom és szerelem fel, amit nyertem?
 
-A kezdőképernyőn a paletta gomb megnyitja a skingyűjteményét; szereljen fel egy
+A kezdőképernyőn a varázspálca gomb megnyitja a gyűjteményét; szereljen fel egy
 skint a viselő mód belsejében található választóból. Az ünneplések és a győzelmi
 hangok a Pickify beállításaiban választhatók ki, és galériáik megmutatják, mit
 nyert, és mi van még lezárva.
@@ -236,9 +259,9 @@ nyert, és mi van még lezárva.
 A feloldott nyeremények az alkalmazás helyi adataiban tárolódnak — nincs Pickify-
 fiók vagy iCloud-szinkronizálás. Az alkalmazás törlése rendszerint eltávolítja
 ezeket, bár az iOS visszaállíthatja őket, amikor visszaállít egy olyan
-eszköz-biztonsági mentést, amely tartalmazza a Pickify alkalmazásadatait. A fizetős
-feloldás elkülönül: az Ön Apple-fiókjához van kötve, és a **Restore Purchase**
-gombbal tér vissza.
+eszköz-biztonsági mentést, amely tartalmazza a Pickify alkalmazásadatait. Az
+előfizetése vagy a Lifetime Access ettől elkülönül: az Ön Apple-fiókjához van kötve,
+és a **Restore Purchase** gombbal tér vissza.
 
 ## Beállítások és kisegítő lehetőségek
 
@@ -301,8 +324,8 @@ funkciókéréseket valóban elolvassuk.
 A Pickify az Apple alkalmazásokra vonatkozó szabványos licencszerződése alapján van
 licencelve, az
 [Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
-dokumentumban foglaltak szerint. A feloldást az Apple értékesíti, és azt
-kiegészítőleg az
+dokumentumban foglaltak szerint. Az előfizetést és a Lifetime Access csomagot az Apple
+értékesíti, és azokat kiegészítőleg az
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/)
 szabályozza.
 

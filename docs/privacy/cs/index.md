@@ -2,16 +2,17 @@
 
 **Datum účinnosti:** 6. září 2026
 
-**Poslední aktualizace:** 17. září 2026
+**Poslední aktualizace:** 6. prosince 2026
 
 ## Stručná verze
 
 Pickify neshromažďuje ani nepřenáší jména, seznamy, výsledky, nastavení ani postup ve
 hře, které v aplikaci používáte. Neexistuje žádný server Pickify, analytika, reklama,
 sledování ani SDK třetích stran. Hra probíhá na vašem zařízení. StoreKit komunikuje s
-Apple pouze za účelem zahájení bezplatné zkušební verze a poskytnutí a ověření
-jednorázového odemknutí, a odchod z aplikace můžete zvolit prostřednictvím jasně
-označených externích odkazů.
+Apple pouze za účelem nabídnutí, zahájení a ověření ročního předplatného a jeho
+bezplatné zkušební verze, prodeje a ověření jednorázového nákupu Lifetime Access a
+rozpoznání nákupů provedených v dřívějších verzích. Odchod z aplikace můžete zvolit
+prostřednictvím jasně označených externích odkazů.
 
 ## Kdo jsme
 
@@ -34,6 +35,7 @@ standardního úložiště předvoleb aplikací systému iOS. Nikdy je nedostáv
 | Vybavené a odemčené skiny, oslavy a vítězné zvuky | Na vašem zařízení | Ne |
 | Součty Mystery Box a postup v cenách | Na vašem zařízení | Ne |
 | Předvolby jazyka, vzhledu, animace, konfet a haptiky | Na vašem zařízení | Ne |
+| Kolik bezplatných spuštění jste již využili | Na vašem zařízení | Ne |
 | Jakékoli jiné herní nastavení nebo přepínač pro daný režim, který změníte | Na vašem zařízení | Ne |
 
 Aplikace nám ani jiné společnosti žádnou z těchto informací nepřenáší. Neshromažďujeme
@@ -78,21 +80,33 @@ vašeho zařízení ani z něj nic neodesílá.
 
 ## Nákupy
 
-Pickify je zdarma ke stažení a obsahuje **3denní bezplatnou zkušební verzi**, kterou
-sami spustíte klepnutím na **Start 3-Day Free Trial** na obrazovce odemknutí aplikace.
-Zkušební verze je bezplatná položka v App Store: nic nestojí, nic se za ni neúčtuje a
-nejedná se o zkušební verzi předplatného. Po uplynutí tří dnů jeden jednorázový nákup
-v aplikaci odemkne aplikaci natrvalo. Neexistuje žádné předplatné, nic se neobnovuje a
-nic v aplikaci potom nestojí navíc. Zkušební verzi i odemknutí zajišťuje výhradně
-**Apple** prostřednictvím App Store a každé z nich zanechává záznam ve vašem Apple
-Account, který Apple uchovává. StoreKit komunikuje s Apple, aby získal cenu odemknutí
-z místního obchodu, zkontroloval, zda aktuální Apple Account již má zkušební verzi
-nebo odemknutí, přečetl datum zahájení zkušební verze, aby bylo možné počítat tři dny,
-a dokončil nebo obnovil nákup. Nikdy nedostáváme vaše přihlašovací údaje k Apple
-Account, platební údaje, číslo karty ani fakturační adresu, a neprovozujeme žádný
-nákupní server. Odpovědi StoreKit se používají na zařízení k rozhodnutí, zda je
-Pickify odemčeno, a nejsou nám odesílány. Nic se neobnovuje a nic se neúčtuje
-automaticky. Zpracování ze strany Apple se řídí jejím oznámením
+Pickify je zdarma ke stažení. Bez nákupu můžete procházet domovskou obrazovku a
+otevřít režim **celkem 5krát**; počet využitých bezplatných spuštění se uchovává pouze
+na vašem zařízení. Poté je ke hraní potřeba jeden ze dvou nákupů, z nichž každý
+odemyká všechny režimy:
+
+- **Pickify Premium**, automaticky se obnovující **roční předplatné**. Noví
+  předplatitelé, kteří na to mají nárok, začínají **7denní bezplatnou zkušební
+  verzí**; po jejím skončení se předplatné obnoví za roční cenu uvedenou na obrazovce
+  předplatného ve vaší místní měně a obnovuje se každý rok, dokud ho nezrušíte. Zrušit
+  ho můžete kdykoli v nastavení předplatného vašeho Apple Account, nejpozději 24 hodin
+  před datem obnovení, abyste se vyhnuli další platbě.
+- **Lifetime Access**, jediný **jednorázový nákup** za cenu uvedenou na stejné
+  obrazovce. Odemyká Pickify natrvalo, nikdy se neobnovuje a už nikdy za něj nebude
+  účtována žádná platba.
+
+Lifetime Access koupený v dřívější verzi Pickify stále platí, a kdo zahájil dřívější
+bezplatnou 3denní zkušební verzi, má zbývající část těchto tří dnů.
+
+Všechny nákupy zajišťuje výhradně **Apple** prostřednictvím App Store a každý z nich
+zanechává záznam ve vašem Apple Account, který Apple uchovává. StoreKit komunikuje s
+Apple, aby získal ceny předplatného a Lifetime Access z místního obchodu a zjistil,
+zda máte nárok na bezplatnou zkušební verzi, zkontroloval, zda aktuální Apple Account
+má aktivní předplatné, Lifetime Access nebo dřívější zkušební verzi, a dokončil nebo
+obnovil nákup. Nikdy nedostáváme vaše přihlašovací údaje k Apple Account, platební
+údaje, číslo karty ani fakturační adresu, a neprovozujeme žádný nákupní server.
+Odpovědi StoreKit se používají na zařízení k rozhodnutí, zda je Pickify odemčeno, a
+nejsou nám odesílány. Zpracování ze strany Apple se řídí jejím oznámením
 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/). Nákupy
 se řídí
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/)
@@ -163,6 +177,8 @@ ceny. Samotné Pickify neuchovává žádnou kopii na serveru. Zálohy iCloud ne
 jsou řízeny odděleně vámi a společností Apple a mohou stále obsahovat data aplikace;
 Apple vysvětluje, jak
 [spravovat zálohy iCloud](https://support.apple.com/en-us/108922).
+Odstranění aplikace předplatné nezruší: zrušte ho v nastavení předplatného vašeho
+Apple Account.
 
 E-maily podpory jsou oddělené od dat aplikace. Odstranění korespondence s podporou
 můžete požádat, jak je popsáno výše, s výhradou jakýchkoli informací, které musíme

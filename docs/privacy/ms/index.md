@@ -2,17 +2,18 @@
 
 **Tarikh kuat kuasa:** 6 September 2026
 
-**Kemaskini terakhir:** 17 September 2026
+**Kemaskini terakhir:** 6 Disember 2026
 
 ## Versi ringkas
 
 Pickify tidak mengumpul atau menghantar nama, senarai, keputusan, tetapan, atau
 kemajuan permainan yang anda gunakan dalam aplikasi. Tiada pelayan Pickify,
 analitik, pengiklanan, penjejakan, atau SDK pihak ketiga. Permainan berlaku pada
-peranti anda. StoreKit berkomunikasi dengan Apple hanya untuk memulakan percubaan
-percuma dan untuk menyediakan serta mengesahkan pembukaan kunci sekali sahaja, dan
-anda boleh memilih untuk meninggalkan aplikasi melalui pautan luaran yang dilabel
-dengan jelas.
+peranti anda. StoreKit berkomunikasi dengan Apple hanya untuk menawarkan, memulakan,
+dan mengesahkan langganan tahunan serta percubaan percumanya, untuk menjual dan
+mengesahkan pembelian sekali sahaja Lifetime Access, dan untuk mengenal pasti
+pembelian yang dibuat dalam versi terdahulu. Anda boleh memilih untuk meninggalkan
+aplikasi melalui pautan luaran yang dilabel dengan jelas.
 
 ## Siapa kami
 
@@ -36,6 +37,7 @@ menerimanya.
 | Skin, sambutan, dan bunyi kemenangan yang dipakai dan dibuka kunci | Pada peranti anda | Tidak |
 | Jumlah Mystery Box dan kemajuan hadiah | Pada peranti anda | Tidak |
 | Keutamaan bahasa, rupa, animasi, konfeti, dan haptik | Pada peranti anda | Tidak |
+| Berapa banyak main percuma yang telah anda gunakan | Pada peranti anda | Tidak |
 | Sebarang tetapan atau suis permainan lain mengikut mod yang anda ubah | Pada peranti anda | Tidak |
 
 Aplikasi tidak menghantar mana-mana maklumat ini kepada kami atau kepada syarikat
@@ -83,24 +85,37 @@ membaca apa-apa daripada peranti anda mahupun menghantar apa-apa daripadanya.
 
 ## Pembelian
 
-Pickify percuma untuk dimuat turun dan termasuk **percubaan percuma 3 hari** yang
-anda mulakan sendiri, dengan mengetik **Start 3-Day Free Trial** pada skrin
-pembukaan kunci aplikasi. Percubaan ini adalah item percuma di App Store: ia tidak
-memerlukan sebarang bayaran, tiada apa-apa dikenakan untuknya, dan ia bukan
-percubaan langganan. Apabila tiga hari tamat, satu pembelian dalam aplikasi sekali
-sahaja membuka kunci aplikasi secara kekal. Tiada langganan, tiada apa-apa yang
-diperbaharui, dan tiada apa-apa dalam aplikasi yang dikenakan bayaran tambahan
-selepas itu. Kedua-dua percubaan dan pembukaan kunci dikendalikan sepenuhnya oleh
-**Apple** melalui App Store, dan setiap satu meninggalkan rekod pada Akaun Apple
-anda yang disimpan oleh Apple. StoreKit berkomunikasi dengan Apple untuk mendapatkan
-harga pembukaan kunci daripada kedai tempatan, menyemak sama ada Akaun Apple semasa
-sudah mempunyai percubaan atau pembukaan kunci, membaca tarikh percubaan dimulakan
-supaya tiga hari dapat dikira, dan melengkapkan atau memulihkan pembelian. Kami
-tidak sekali-kali menerima kelayakan Akaun Apple anda, butiran pembayaran, nombor
-kad, atau alamat pengebilan, dan kami tidak mengendalikan sebarang pelayan
-pembelian. Jawapan StoreKit digunakan pada peranti untuk menentukan sama ada
-Pickify dibuka kunci dan tidak dihantar kepada kami. Tiada apa-apa yang diperbaharui
-dan tiada apa-apa yang dikenakan bayaran secara automatik. Pemprosesan Apple
+Pickify percuma untuk dimuat turun. Tanpa pembelian, anda boleh melihat-lihat skrin
+utama dan membuka mod **sebanyak 5 kali kesemuanya**; bilangan main percuma yang
+telah digunakan disimpan pada peranti anda sahaja. Selepas itu, bermain memerlukan
+salah satu daripada dua pembelian, yang kedua-duanya membuka kunci setiap mod:
+
+- **Pickify Premium**, iaitu **langganan tahunan** yang diperbaharui secara
+  automatik. Pelanggan baharu yang layak bermula dengan **percubaan percuma 7
+  hari**; apabila ia tamat, langganan diperbaharui pada harga tahunan yang
+  dipaparkan pada skrin langganan dalam mata wang tempatan anda, dan terus
+  diperbaharui setiap tahun sehingga anda membatalkannya. Anda boleh
+  membatalkannya pada bila-bila masa dalam tetapan langganan Akaun Apple anda,
+  sekurang-kurangnya 24 jam sebelum tarikh pembaharuan untuk mengelakkan caj
+  seterusnya.
+- **Lifetime Access**, iaitu **pembelian sekali sahaja** pada harga yang dipaparkan
+  pada skrin yang sama. Ia membuka kunci Pickify secara kekal, tidak sekali-kali
+  diperbaharui, dan tidak sekali-kali dicaj lagi.
+
+Lifetime Access yang dibeli dalam versi Pickify terdahulu masih dikira, dan sesiapa
+yang telah memulakan percubaan percuma 3 hari terdahulu mengekalkan baki tiga hari
+tersebut.
+
+Semua pembelian dikendalikan sepenuhnya oleh **Apple** melalui App Store, dan setiap
+satu meninggalkan rekod pada Akaun Apple anda yang disimpan oleh Apple. StoreKit
+berkomunikasi dengan Apple untuk mendapatkan harga langganan dan Lifetime Access
+daripada kedai tempatan dan sama ada anda layak untuk percubaan percuma, menyemak sama ada Akaun Apple
+semasa mempunyai langganan aktif, Lifetime Access, atau percubaan terdahulu, dan
+melengkapkan atau memulihkan pembelian. Kami tidak sekali-kali menerima kelayakan
+Akaun Apple anda, butiran pembayaran, nombor kad, atau alamat pengebilan, dan kami
+tidak mengendalikan sebarang pelayan pembelian. Jawapan StoreKit digunakan pada
+peranti untuk menentukan sama ada Pickify dibuka kunci dan tidak dihantar kepada
+kami. Pemprosesan Apple
 dilindungi oleh notis
 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/)
 Apple. Pembelian ditadbir oleh
@@ -176,6 +191,8 @@ sebarang salinan pelayan. Sandaran iCloud atau komputer dikawal secara berasinga
 oleh anda dan Apple dan mungkin masih mengandungi data aplikasi; Apple menerangkan
 cara
 [mengurus sandaran iCloud](https://support.apple.com/en-us/108922).
+Memadam aplikasi tidak membatalkan langganan: batalkannya dalam tetapan langganan
+Akaun Apple anda.
 
 E-mel sokongan berasingan daripada data aplikasi. Anda boleh meminta pemadaman
 surat-menyurat sokongan seperti yang diterangkan di atas, tertakluk kepada

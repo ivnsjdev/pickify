@@ -1,13 +1,13 @@
 # Pickify-Support
 
-**Zuletzt aktualisiert:** 17. September 2026
+**Zuletzt aktualisiert:** 6. Dezember 2026
 
 Pickify ist ein privater Zufallsgenerator für iPhone und iPad mit 18 Möglichkeiten, einen
 Namen auszuwählen, ein Team aufzuteilen, ein schnelles Spiel zu spielen oder eine Entscheidung
 zu treffen. Die Spiele laufen auf Ihrem Gerät, ohne Pickify-Konto, vom Entwickler betriebenen
 Server, Werbung, Analyse oder Tracking. Eine Internetverbindung wird nur benötigt, wenn
-Apple-Dienste zum Starten der kostenlosen Testphase oder zum Kauf der einmaligen Freischaltung
-erforderlich sind, sowie wenn Sie sich entscheiden, einen externen Link zu öffnen.
+Apple-Dienste zum Starten der kostenlosen Testphase, zum Abschließen eines Abos, zum Kauf
+von Lifetime Access oder zum Wiederherstellen eines Kaufs erforderlich sind, sowie wenn Sie sich entscheiden, einen externen Link zu öffnen.
 
 <a id="contact"></a>
 
@@ -45,60 +45,80 @@ iPad.
 
 ### Muss ich bezahlen, bevor ich Pickify ausprobieren kann?
 
-Nein. Pickify kann kostenlos heruntergeladen werden und beinhaltet **3 kostenlose Tage** —
-diese starten jedoch nicht von selbst. Als Erstes zeigt die App einen Freischaltbildschirm
-mit einer Schaltfläche **Start 3-Day Free Trial**. Tippen Sie darauf, und die gesamte App
-öffnet sich: jeder Modus und jede Einstellung, nichts wird zurückgehalten. Die Testphase ist
-ein kostenloser Artikel im App Store, sodass sie nichts kostet und keine Karte im Spiel ist.
+Nein. Pickify kann kostenlos heruntergeladen werden, und Sie können einen Modus **5 Mal**
+öffnen, ohne etwas zu bezahlen. Beim Öffnen der App erscheint der Abo-Bildschirm; tippen Sie
+auf das **X** oben rechts, um ihn zu schließen und sich auf dem Startbildschirm umzusehen.
+Jedes Mal, wenn Sie einen Modus öffnen, wird ein kostenloser Spielstart verbraucht — weitere
+Runden innerhalb dieses Modus kosten nichts extra. Wenn alle 5 verbraucht sind, zeigt das
+Öffnen eines Modus wieder den Abo-Bildschirm.
 
-Dieser erste Bildschirm ist die Eingangstür und keine Werbeanzeige, die Sie wegtippen können
-— dahinter verbirgt sich keine abgespeckte kostenlose Version —, und er zeigt Ihnen, bevor
-Sie starten, wie lange die Testphase läuft und was die einmalige Freischaltung kostet. Wenn
-Sie Pickify bereits gekauft haben, tippen Sie stattdessen auf demselben Bildschirm auf
-**Restore Purchase**.
-
-Wenn die drei Tage abgelaufen sind, erscheint der Freischaltbildschirm erneut, und die App
-öffnet sich wieder, sobald Sie sie freischalten.
+Auf diesem Bildschirm können berechtigte Neuabonnenten auf **Start 7-Day Free Trial** tippen
+und eine Woche lang die gesamte App nutzen: jeder Modus und jede Einstellung, nichts wird
+zurückgehalten. Wenn Sie lieber einmal bezahlen möchten, wählen Sie **Lifetime Access** und
+tippen Sie auf **Unlock Now**.
 
 ### Wie viel kostet Pickify?
 
-Pickify kann kostenlos heruntergeladen werden, und die 3-tägige Testphase kostet nichts. Nach
-deren Ablauf ist ein **einziger einmaliger In-App-Kauf** zur Freischaltung erforderlich, und
-diese Zahlung ist der gesamte Preis: Es gibt kein Abonnement, keine monatliche Gebühr, keinen
-zweiten Kauf, und nichts innerhalb der App kostet danach zusätzlich.
+Nach den kostenlosen Spielstarts benötigt Pickify einen von zwei Käufen, und der
+Abo-Bildschirm zeigt beide Preise in Ihrer eigenen Währung an, bevor Sie sich entscheiden:
 
-### Werde ich automatisch belastet, wenn die kostenlosen Tage enden?
+- **Annual Plan** — **Pickify Premium**, ein Jahresabo. Berechtigte Neuabonnenten beginnen
+  mit einer 7-tägigen kostenlosen Testphase, und das Abo verlängert sich einmal im Jahr, bis
+  Sie kündigen.
+- **Lifetime Access** — ein **einziger, einmaliger Kauf**. Sie bezahlen einmal, er verlängert
+  sich nie, und Pickify bleibt für immer freigeschaltet.
 
-Nein. Es kann nichts automatisch belastet werden, da es kein Abonnement gibt und niemals eine
-Abrechnung eingerichtet wurde — die drei kostenlosen Tage sind keine Abrechnungsvereinbarung,
-und es gibt nichts zu kündigen. Wenn sie abgelaufen sind, fragt die App einfach, ob Sie sie
-freischalten möchten, und wenn Sie nie auf „Freischalten" tippen, wird Ihnen niemals auch nur
-ein Cent berechnet.
+Beide schalten genau dasselbe frei — jeden Modus und jede Einstellung — und nichts innerhalb
+der App kostet zusätzlich.
 
-### Woher weiß ich, wie viel Zeit mir noch bleibt?
+### Wird mir etwas berechnet, wenn die kostenlose Testphase endet?
 
-Tippen Sie auf die Kronen-Schaltfläche oben rechts auf dem Startbildschirm. Der
-Freischaltbildschirm zeigt die verbleibenden Tage und die Kosten der einmaligen Freischaltung
-in Ihrer eigenen Währung.
+Ja, sofern Sie nicht kündigen. Die 7-tägige kostenlose Testphase ist der Beginn des
+Jahresabos: Wenn sie endet, berechnet Apple den Jahrespreis, und das Abo verlängert sich danach
+jedes Jahr. Um eine Abbuchung zu vermeiden, kündigen Sie mindestens 24 Stunden vor dem Ende
+der Testphase.
+
+Lifetime Access hat keine kostenlose Testphase und nichts, was sich verlängert: Ihnen wird
+einmalig etwas berechnet, wenn Sie auf **Unlock Now** tippen und den Kauf bestätigen, und
+danach nie wieder.
+
+### Wie kündige ich mein Abo?
+
+Öffnen Sie die App **Einstellungen** auf Ihrem iPhone oder iPad, tippen Sie auf Ihren Namen,
+dann auf **Abonnements**, und wählen Sie Pickify. Abos werden von Apple verwaltet, daher kündigt das
+Löschen von Pickify kein Abo. Nach der Kündigung bleibt Pickify bis zum Ende des bereits
+bezahlten Zeitraums freigeschaltet.
+
+### Ich habe Lifetime Access bereits gekauft
+
+Sie behalten ihn, egal ob Sie ihn in dieser oder in einer früheren Version gekauft haben.
+Lifetime Access schaltet alles frei, ohne Abo und ohne weitere Kosten. Falls Pickify Sie zum
+Bezahlen auffordert, tippen Sie auf dem Abo-Bildschirm oder in den Einstellungen von Pickify
+auf **Restore Purchase**. Wer die frühere kostenlose 3-tägige Testphase gestartet hat, behält
+ebenfalls den Rest dieser drei Tage.
+
+### Ich habe ein Abo abgeschlossen und dann Lifetime Access gekauft
+
+Der Kauf von Lifetime Access kündigt das Abo nicht für Sie, da Apple Abos separat verwaltet.
+Kündigen Sie es wie oben unter **Wie kündige ich mein Abo?** beschrieben, damit es sich nicht
+verlängert. Lifetime Access hält Pickify freigeschaltet, nachdem das Abo endet.
 
 ### Ich habe bezahlt, aber Pickify ist noch gesperrt
 
-Tippen Sie auf **Restore Purchase** — diese Option befindet sich auf dem
-Freischaltbildschirm sowie in den Einstellungen von Pickify. Die Freischaltung ist an Ihren
-Apple Account gebunden und kehrt daher ohne zusätzliche Kosten auf jedem Gerät zurück, das
+Tippen Sie auf **Restore Purchase** — diese Option befindet sich auf dem Abo-Bildschirm
+sowie in den Einstellungen von Pickify. Ihr Abo oder Lifetime Access ist an Ihren Apple
+Account gebunden und kehrt daher ohne zusätzliche Kosten auf jedem Gerät zurück, das
 mit demselben Account angemeldet ist.
 
 Falls die Wiederherstellung nicht funktioniert, stellen Sie sicher, dass Sie im App Store mit
 dem Apple Account angemeldet sind, mit dem Sie gekauft haben, und senden Sie uns dann eine
 E-Mail.
 
-### Ich habe Pickify neu installiert — bekomme ich erneut 3 Tage?
+### Bekomme ich die kostenlose Testphase erneut, wenn ich neu installiere?
 
-Nein. Die drei Tage laufen ab dem Zeitpunkt, an dem Sie auf **Start 3-Day Free Trial**
-getippt haben, und dieser Start wird bei Ihrem Apple Account und nicht auf dem Gerät
-gespeichert — Löschen und Neuinstallieren oder das Anmelden auf einem anderen Gerät setzt
-daher dieselben drei Tage fort, anstatt neue zu starten. Falls eine Neuinstallation eine noch
-laufende Testphase nicht erkennt, tippen Sie auf **Restore Purchase**.
+Nein. Die kostenlose Testphase wird von Apple einmal pro Apple Account angeboten, daher startet
+weder das Löschen und Neuinstallieren von Pickify noch der Wechsel auf ein anderes Gerät eine
+neue. Ein bereits bestehendes Abo kehrt mit **Restore Purchase** zurück.
 
 ### Wie erhalte ich eine Rückerstattung?
 
@@ -111,8 +131,8 @@ ausstellen können. Beantragen Sie eine unter
 Ja. Pickify hat keinen Server, keine Analysedienste, keine Werbung und keine
 Drittanbieter-SDKs. Die App sendet Ihre Listen, Ergebnisse, Einstellungen oder Ihren
 Preisfortschritt nirgendwohin. Ihre Spiele funktionieren offline. StoreKit kommuniziert mit
-Apple, um den lokalen Preis anzuzeigen, die kostenlose Testphase zu starten und die einmalige
-Freischaltung zu prüfen oder wiederherzustellen; Pickify erhält nicht Ihren Apple Account
+Apple, um den lokalen Preis anzuzeigen, die kostenlose Testphase oder das Abo zu starten,
+Lifetime Access zu kaufen und einen Kauf zu prüfen oder wiederherzustellen; Pickify erhält nicht Ihren Apple Account
 oder Ihre Zahlungsdetails. Alle Einzelheiten finden Sie in der
 [Datenschutzerklärung](../../privacy/de/).
 
@@ -223,7 +243,7 @@ einsehen.
 
 ### Wo sehe und rüste ich aus, was ich gewonnen habe?
 
-Die Paletten-Schaltfläche auf dem Startbildschirm öffnet Ihre Skin-Sammlung; rüsten Sie einen
+Die Zauberstab-Schaltfläche auf dem Startbildschirm öffnet Ihre Sammlung; rüsten Sie einen
 Skin über die Auswahl innerhalb des Modus aus, der ihn trägt. Feiereffekte und Gewinn-Sounds
 werden in den Einstellungen von Pickify ausgewählt, und ihre Galerien zeigen, was Sie
 gewonnen haben und was noch gesperrt ist.
@@ -233,8 +253,8 @@ gewonnen haben und was noch gesperrt ist.
 Freigeschaltete Preise werden in den lokalen Daten der App gespeichert — es gibt kein
 Pickify-Konto und keine iCloud-Synchronisierung. Das Löschen der App entfernt sie
 normalerweise, obwohl iOS sie wiederherstellen kann, wenn Sie ein Geräte-Backup
-wiederherstellen, das Pickifys App-Daten enthält. Die bezahlte Freischaltung ist davon
-getrennt: Sie ist an Ihren Apple Account gebunden und kehrt mit **Restore Purchase** zurück.
+wiederherstellen, das Pickifys App-Daten enthält. Ihr Abo oder Lifetime Access ist davon
+getrennt: Es ist an Ihren Apple Account gebunden und kehrt mit **Restore Purchase** zurück.
 
 ## Einstellungen und Barrierefreiheit
 
@@ -295,7 +315,7 @@ tatsächlich gelesen.
 
 Pickify ist unter Apples Standardlizenzvereinbarung für Apps lizenziert, dem
 [Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-Die Freischaltung wird von Apple verkauft und unterliegt zusätzlich den
+Das Abo und Lifetime Access werden von Apple verkauft und unterliegen zusätzlich den
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Datenschutzerklärung

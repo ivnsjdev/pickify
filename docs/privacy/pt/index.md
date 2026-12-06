@@ -2,7 +2,7 @@
 
 **Data de vigência:** 6 de setembro de 2026
 
-**Última atualização:** 17 de setembro de 2026
+**Última atualização:** 6 de dezembro de 2026
 
 ## A versão resumida
 
@@ -10,9 +10,10 @@ O Pickify não coleta nem transmite os nomes, listas, resultados, configuraçõe
 ou progresso de jogo que você usa no app. Não existe nenhum servidor do
 Pickify, nem análise (analytics), publicidade, rastreamento ou SDK de
 terceiros. O jogo acontece no seu dispositivo. O StoreKit se comunica com a
-Apple apenas para iniciar o teste gratuito e para fornecer e verificar o
-desbloqueio único, e você pode optar por sair do app por meio de links
-externos claramente identificados.
+Apple apenas para oferecer, iniciar e verificar a assinatura anual e seu teste
+gratuito, para vender e verificar a compra única do Lifetime Access, e para
+reconhecer compras feitas em versões anteriores. Você pode optar por sair do
+app por meio de links externos claramente identificados.
 
 ## Quem somos
 
@@ -36,6 +37,7 @@ de apps do iOS. Nunca as recebemos.
 | Skins equipadas e desbloqueadas, celebrações e sons de vitória | No seu dispositivo | Não |
 | Totais do Mystery Box e progresso de prêmios | No seu dispositivo | Não |
 | Preferências de idioma, aparência, animação, confete e vibração | No seu dispositivo | Não |
+| Quantas das jogadas gratuitas você já usou | No seu dispositivo | Não |
 | Qualquer outra configuração ou opção de jogo por modo que você altere | No seu dispositivo | Não |
 
 O app não transmite nenhuma dessa informação para nós nem para nenhuma outra
@@ -87,23 +89,37 @@ partir dele.
 
 ## Compras
 
-O Pickify é gratuito para baixar e inclui um **teste gratuito de 3 dias** que
-você mesmo inicia, ao tocar em **Start 3-Day Free Trial** na tela de
-desbloqueio do app. O teste é um item gratuito na App Store: não custa nada,
-nada é cobrado por ele, e não é um teste de assinatura. Quando os três dias
-terminam, uma única compra dentro do app desbloqueia o app permanentemente.
-Não há assinatura, nada é renovado, e nada dentro do app custa mais depois
-disso. Tanto o teste quanto o desbloqueio são administrados inteiramente pela
-**Apple** através da App Store, e cada um deixa um registro na sua Conta
-Apple, que a Apple mantém. O StoreKit se comunica com a Apple para obter o
-preço do desbloqueio na sua loja local, verificar se a Conta Apple atual já
-possui o teste ou o desbloqueio, ler a data em que o teste foi iniciado para
-que os três dias possam ser contados, e concluir ou restaurar uma compra.
-Nunca recebemos suas credenciais da Conta Apple, dados de pagamento, número do
-cartão ou endereço de cobrança, e não operamos nenhum servidor de compras. As
-respostas do StoreKit são usadas no dispositivo para decidir se o Pickify está
-desbloqueado e não são enviadas para nós. Nada é renovado e nada é cobrado
-automaticamente. O processamento pela Apple é regido por seu aviso de
+O Pickify é gratuito para baixar. Sem uma compra, você pode explorar a
+tela inicial e abrir um modo **5 vezes no total**; a contagem de jogadas
+gratuitas usadas fica guardada apenas no seu dispositivo. Depois disso, para
+jogar é preciso fazer uma de duas compras, e ambas desbloqueiam todos os modos:
+
+- **Pickify Premium**, uma **assinatura anual** com renovação automática. Novos
+  assinantes que estejam qualificados começam com um **teste gratuito de 7 dias**;
+  quando ele termina, a assinatura é renovada pelo preço anual exibido na tela de
+  assinatura na sua moeda local, e continua sendo renovada a cada ano até que
+  você a cancele. Você pode cancelar a qualquer momento nos ajustes de
+  assinaturas da sua Conta Apple, com pelo menos 24 horas de antecedência da
+  data de renovação para evitar a próxima cobrança.
+- **Lifetime Access**, uma **compra única** pelo preço exibido na mesma tela. Ele
+  desbloqueia o Pickify permanentemente, nunca é renovado e nunca é cobrado de
+  novo.
+
+O Lifetime Access comprado em uma versão anterior do Pickify continua valendo, e
+quem iniciou o antigo teste gratuito de 3 dias mantém o restante desses três
+dias.
+
+Todas as compras são administradas inteiramente pela **Apple** através da App
+Store, e cada uma deixa um registro na sua Conta Apple, que a Apple mantém. O
+StoreKit se comunica com a Apple para obter os preços da assinatura e do
+Lifetime Access na sua loja local e se você está qualificado para o teste
+gratuito, verificar se a Conta
+Apple atual possui uma assinatura ativa, o Lifetime Access ou o teste antigo, e
+concluir ou restaurar uma compra. Nunca recebemos suas credenciais da Conta
+Apple, dados de pagamento, número do cartão ou endereço de cobrança, e não
+operamos nenhum servidor de compras. As respostas do StoreKit são usadas no
+dispositivo para decidir se o Pickify está desbloqueado e não são enviadas para
+nós. O processamento pela Apple é regido por seu aviso de
 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/).
 As compras são regidas pelos
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/),
@@ -182,6 +198,8 @@ servidor. Os backups do iCloud ou do computador são controlados separadamente
 por você e pela Apple e podem continuar contendo dados do app; a Apple explica
 como
 [gerenciar backups do iCloud](https://support.apple.com/en-us/108922).
+Excluir o app não cancela uma assinatura: cancele-a nos ajustes de assinaturas
+da sua Conta Apple.
 
 Os e-mails de suporte são separados dos dados do app. Você pode solicitar a
 exclusão da correspondência de suporte conforme descrito acima, sujeito a

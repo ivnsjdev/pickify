@@ -2,7 +2,7 @@
 
 **Data wejścia w życie:** 6 września 2026
 
-**Ostatnia aktualizacja:** 17 września 2026
+**Ostatnia aktualizacja:** 6 grudnia 2026
 
 ## Wersja skrócona
 
@@ -10,9 +10,11 @@ Pickify nie zbiera ani nie przesyła nazw, list, wyników, ustawień ani
 postępów w grze, których używasz w aplikacji. Nie istnieje żaden serwer
 Pickify, żadna analityka (analytics), reklamy, śledzenie ani zewnętrzne
 zestawy SDK. Rozgrywka odbywa się na Twoim urządzeniu. StoreKit komunikuje
-się z Apple wyłącznie w celu rozpoczęcia bezpłatnego okresu próbnego oraz
-udostępnienia i zweryfikowania jednorazowego odblokowania, a Ty możesz
-opuścić aplikację poprzez wyraźnie oznaczone linki zewnętrzne.
+się z Apple wyłącznie w celu zaoferowania, rozpoczęcia i zweryfikowania
+rocznej subskrypcji i jej bezpłatnego okresu próbnego, sprzedania i
+zweryfikowania jednorazowego zakupu Lifetime Access oraz rozpoznania zakupów
+dokonanych we wcześniejszych wersjach. Możesz opuścić aplikację poprzez
+wyraźnie oznaczone linki zewnętrzne.
 
 ## Kim jesteśmy
 
@@ -36,6 +38,7 @@ systemu iOS. Nigdy ich nie otrzymujemy.
 | Założone i odblokowane skórki, celebracje i dźwięki zwycięstwa | Na Twoim urządzeniu | Nie |
 | Sumy Mystery Box i postęp nagród | Na Twoim urządzeniu | Nie |
 | Preferencje języka, wyglądu, animacji, konfetti i wibracji | Na Twoim urządzeniu | Nie |
+| Liczba wykorzystanych bezpłatnych uruchomień | Na Twoim urządzeniu | Nie |
 | Wszelkie inne ustawienia lub przełączniki gry dla poszczególnych trybów, które zmienisz | Na Twoim urządzeniu | Nie |
 
 Aplikacja nie przesyła żadnej z tych informacji do nas ani do żadnej innej
@@ -88,25 +91,39 @@ urządzenia ani niczego z niego nie wysyła.
 
 ## Zakupy
 
-Pickify jest bezpłatna do pobrania i zawiera **3-dniowy bezpłatny okres
-próbny**, który sam uruchamiasz, dotykając **Start 3-Day Free Trial** na
-ekranie odblokowania aplikacji. Okres próbny jest bezpłatnym elementem w App
-Store: nic nie kosztuje, nic nie jest za niego pobierane i nie jest to
-okres próbny subskrypcji. Po upływie trzech dni jednorazowy zakup w
-aplikacji odblokowuje ją na stałe. Nie ma subskrypcji, nic się nie odnawia
-i nic wewnątrz aplikacji nie kosztuje dodatkowo później. Zarówno okres
-próbny, jak i odblokowanie są obsługiwane w całości przez firmę **Apple** za
+Pickify jest bezpłatna do pobrania. Bez zakupu możesz przeglądać ekran
+główny i otworzyć tryb **łącznie 5 razy**; liczba wykorzystanych bezpłatnych
+uruchomień jest przechowywana wyłącznie na Twoim urządzeniu. Później do gry
+potrzebny jest jeden z dwóch zakupów, z których każdy odblokowuje wszystkie
+tryby:
+
+- **Pickify Premium** — automatycznie odnawiana **subskrypcja roczna**. Nowi
+  subskrybenci, którzy są do tego uprawnieni, zaczynają od **7-dniowego
+  bezpłatnego okresu próbnego**; po jego zakończeniu subskrypcja odnawia się
+  według ceny rocznej podanej na ekranie subskrypcji w Twojej lokalnej
+  walucie i odnawia się co roku, dopóki jej nie anulujesz. Możesz ją
+  anulować w dowolnym momencie w ustawieniach subskrypcji swojego konta
+  Apple, co najmniej 24 godziny przed datą odnowienia, aby uniknąć kolejnej
+  opłaty.
+- **Lifetime Access** — pojedynczy **jednorazowy zakup** w cenie podanej na
+  tym samym ekranie. Odblokowuje Pickify na stałe, nigdy się nie odnawia i
+  nigdy więcej nie jest za niego pobierana opłata.
+
+Lifetime Access kupiony we wcześniejszej wersji Pickify nadal się liczy, a
+każdy, kto rozpoczął wcześniejszy bezpłatny 3-dniowy okres próbny, zachowuje
+pozostałą część tych trzech dni.
+
+Wszystkie zakupy są obsługiwane w całości przez firmę **Apple** za
 pośrednictwem App Store, a każdy z nich pozostawia zapis na Twoim koncie
 Apple, który Apple przechowuje. StoreKit komunikuje się z Apple, aby pobrać
-cenę odblokowania w Twoim lokalnym sklepie, sprawdzić, czy bieżące konto
-Apple ma już okres próbny lub odblokowanie, odczytać datę rozpoczęcia okresu
-próbnego, aby móc policzyć trzy dni, oraz ukończyć lub przywrócić zakup.
-Nigdy nie otrzymujemy Twoich danych logowania do konta Apple, danych
-płatności, numeru karty ani adresu rozliczeniowego, i nie prowadzimy żadnego
-serwera zakupów. Odpowiedzi StoreKit są używane na urządzeniu do decydowania,
-czy Pickify jest odblokowana, i nie są do nas wysyłane. Nic się nie odnawia
-i nic nie jest pobierane automatycznie. Przetwarzanie danych przez Apple
-jest objęte jej informacją
+ceny subskrypcji i Lifetime Access w Twoim lokalnym sklepie i sprawdzić, czy
+przysługuje Ci bezpłatny okres próbny, sprawdzić, czy bieżące konto Apple ma
+aktywną subskrypcję, Lifetime Access lub wcześniejszy okres próbny, oraz
+ukończyć lub przywrócić zakup. Nigdy nie otrzymujemy Twoich danych logowania
+do konta Apple, danych płatności, numeru karty ani adresu rozliczeniowego, i
+nie prowadzimy żadnego serwera zakupów. Odpowiedzi StoreKit są używane na
+urządzeniu do decydowania, czy Pickify jest odblokowana, i nie są do nas
+wysyłane. Przetwarzanie danych przez Apple jest objęte jej informacją
 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/).
 Zakupy podlegają
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/),
@@ -188,6 +205,8 @@ kopii na serwerze. Kopie zapasowe iCloud lub komputera są kontrolowane
 oddzielnie przez Ciebie i Apple i mogą nadal zawierać dane aplikacji; Apple
 wyjaśnia, jak
 [zarządzać kopiami zapasowymi iCloud](https://support.apple.com/en-us/108922).
+Usunięcie aplikacji nie anuluje subskrypcji: anuluj ją w ustawieniach
+subskrypcji swojego konta Apple.
 
 Wiadomości e-mail pomocy technicznej są niezależne od danych aplikacji.
 Możesz zażądać usunięcia korespondencji pomocy technicznej zgodnie z opisem

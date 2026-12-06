@@ -2,17 +2,18 @@
 
 **Yürürlük tarihi:** 6 Eylül 2026
 
-**Son güncelleme:** 17 Eylül 2026
+**Son güncelleme:** 6 Aralık 2026
 
 ## Kısa özet
 
 Pickify, uygulamada kullandığın isimleri, listeleri, sonuçları, ayarları veya
 oyun ilerlemesini toplamaz ya da iletmez. Pickify sunucusu, analitik, reklam,
 izleme veya üçüncü taraf SDK'sı yoktur. Oyun tamamen cihazında gerçekleşir.
-StoreKit, Apple ile yalnızca ücretsiz deneme süresini başlatmak ve tek
-seferlik kilit açmayı sağlamak ve doğrulamak için iletişim kurar; uygulamadan
-açıkça etiketlenmiş harici bağlantılar aracılığıyla ayrılmayı istediğin zaman
-seçebilirsin.
+StoreKit, Apple ile yalnızca yıllık aboneliği ve ücretsiz deneme süresini
+sunmak, başlatmak ve doğrulamak, tek seferlik Lifetime Access satın alımını
+satmak ve doğrulamak ve önceki sürümlerde yapılan satın alımları tanımak için
+iletişim kurar. Uygulamadan açıkça etiketlenmiş harici bağlantılar aracılığıyla
+ayrılmayı seçebilirsin.
 
 ## Biz kimiz
 
@@ -36,6 +37,7 @@ asla almayız.
 | Takılan ve açılan skinler, kutlamalar ve kazanma sesleri | Cihazında | Hayır |
 | Mystery Box toplamları ve ödül ilerlemesi | Cihazında | Hayır |
 | Dil, görünüm, animasyon, konfeti ve titreşim tercihleri | Cihazında | Hayır |
+| Kullandığın ücretsiz oynama hakkı sayısı | Cihazında | Hayır |
 | Değiştirdiğin diğer mod başına oyun ayarı veya anahtarı | Cihazında | Hayır |
 
 Uygulama bu bilgilerin hiçbirini bize veya başka bir şirkete iletmez. Bunu
@@ -85,24 +87,36 @@ göndermez.
 
 ## Satın Alımlar
 
-Pickify indirmesi ücretsizdir ve uygulamanın kilit açma ekranında **Start
-3-Day Free Trial** düğmesine dokunarak kendi başlattığın **3 günlük ücretsiz
-deneme** içerir. Deneme, App Store'da ücretsiz bir öğedir: hiçbir ücret
-alınmaz, hiçbir şey tahsil edilmez ve bu bir abonelik denemesi değildir. Üç
-gün dolduğunda, tek seferlik bir uygulama içi satın alma uygulamanın kilidini
-kalıcı olarak açar. Abonelik yoktur, hiçbir şey yenilenmez ve uygulama
-içindeki hiçbir şey sonrasında ekstra ücrete tabi değildir. Hem deneme hem de
-kilit açma tamamen App Store aracılığıyla **Apple** tarafından yönetilir ve
-her biri Apple'ın sakladığı Apple Hesabında bir kayıt bırakır. StoreKit,
-kilit açmanın mağaza fiyatını almak, mevcut Apple Hesabının denemeye veya
-kilit açmaya zaten sahip olup olmadığını kontrol etmek, üç günün
-sayılabilmesi için denemenin başladığı tarihi okumak ve bir satın almayı
-tamamlamak veya geri yüklemek için Apple ile iletişim kurar. Apple Hesabı
-bilgilerini, ödeme bilgilerini, kart numaranı veya fatura adresini asla
-almayız ve bir satın alma sunucusu işletmeyiz. StoreKit yanıtları,
-Pickify'ın kilidinin açık olup olmadığına karar vermek için cihazda
-kullanılır ve bize gönderilmez. Hiçbir şey yenilenmez ve hiçbir şey otomatik
-olarak tahsil edilmez. Apple'ın işlemesi, kendi
+Pickify indirmesi ücretsizdir. Satın alma yapmadan ana ekrana göz atabilir ve
+bir modu **toplam 5 kez** açabilirsin; kullanılan ücretsiz oynama hakkı sayısı
+yalnızca cihazında tutulur. Bundan sonra oynamak için, ikisi de her modun
+kilidini açan iki satın alımdan biri gerekir:
+
+- **Pickify Premium**, otomatik olarak yenilenen bir **yıllık abonelik**. Uygun
+  olan yeni aboneler **7 günlük ücretsiz deneme** ile başlar; deneme bittiğinde
+  abonelik, abonelik ekranında yerel para biriminde gösterilen yıllık fiyattan
+  yenilenir ve iptal edene kadar her yıl yenilenmeye devam eder. Apple Hesabının
+  abonelik ayarlarından istediğin zaman iptal edebilirsin; bir sonraki
+  ücretlendirmeden kaçınmak için yenileme tarihinden en az 24 saat önce iptal et.
+- **Lifetime Access**, aynı ekranda gösterilen fiyattan yapılan tek bir **tek
+  seferlik satın alım**. Pickify'ın kilidini kalıcı olarak açar, asla yenilenmez
+  ve bir daha asla ücretlendirilmez.
+
+Pickify'ın önceki bir sürümünde satın alınan Lifetime Access hâlâ geçerlidir ve
+önceki 3 günlük ücretsiz denemeyi başlatmış olan herkes bu üç günün kalanını
+korur.
+
+Tüm satın alımlar tamamen App Store aracılığıyla **Apple** tarafından yönetilir
+ve her biri Apple'ın sakladığı Apple Hesabında bir kayıt bırakır. StoreKit,
+aboneliğin ve Lifetime Access'in mağaza fiyatlarını ve ücretsiz deneme için
+uygun olup olmadığını almak, mevcut Apple Hesabının etkin bir aboneliğe,
+Lifetime Access'e veya önceki denemeye sahip olup olmadığını kontrol etmek ve
+bir satın almayı tamamlamak veya
+geri yüklemek için Apple ile iletişim kurar. Apple Hesabı bilgilerini, ödeme
+bilgilerini, kart numaranı veya fatura adresini asla almayız ve bir satın alma
+sunucusu işletmeyiz. StoreKit yanıtları, Pickify'ın kilidinin açık olup
+olmadığına karar vermek için cihazda kullanılır ve bize gönderilmez. Apple'ın
+işlemesi, kendi
 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/)
 bildirimi kapsamındadır. Satın alımlar
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/)
@@ -176,7 +190,8 @@ listelerini, tercihlerini, yerel oyun ilerlemeni ve o cihazdaki açılmış
 iCloud veya bilgisayar cihaz yedeklemeleri ayrı olarak sen ve Apple
 tarafından kontrol edilir ve yine de uygulama verisi içerebilir; Apple,
 [iCloud yedeklemelerini nasıl yöneteceğini](https://support.apple.com/en-us/108922)
-açıklar.
+açıklar. Uygulamayı silmek bir aboneliği iptal etmez: aboneliği Apple Hesabının
+abonelik ayarlarından iptal et.
 
 Destek e-postaları uygulama verilerinden ayrıdır. Yasal, güvenlik veya kayıt
 tutma nedenleriyle saklamamız gereken bilgilere tabi olarak, yukarıda

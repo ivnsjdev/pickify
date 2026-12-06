@@ -1,13 +1,13 @@
 # Pickifyn tuki
 
-**Viimeksi päivitetty:** 17. syyskuuta 2026
+**Viimeksi päivitetty:** 6. joulukuuta 2026
 
 Pickify on yksityinen satunnaistaja iPhonelle ja iPadille, jossa on 18 tapaa valita
 nimi, jakaa joukkue, pelata nopea peli tai tehdä päätös. Sen pelit toimivat
 laitteellasi ilman Pickify-tiliä, kehittäjän ylläpitämää palvelinta, mainontaa,
 analytiikkaa tai seurantaa. Internetyhteyttä käytetään vain, kun Applen palveluja
-tarvitaan ilmaisen kokeilujakson aloittamiseen tai kertaluonteisen lukituksen
-avaamisen ostamiseen, sekä kun päätät avata ulkoisen linkin.
+tarvitaan ilmaisen kokeilujakson aloittamiseen, tilaamiseen, Lifetime Access -oikeuden
+ostamiseen tai oston palauttamiseen, sekä kun päätät avata ulkoisen linkin.
 
 <a id="contact"></a>
 
@@ -44,59 +44,78 @@ kummassa tahansa vaakasuunnassa iPhonella sekä kaikissa neljässä suunnassa iP
 
 ### Täytyykö minun maksaa ennen kuin voin kokeilla Pickifyä?
 
-Ei. Pickify on ladattavissa ilmaiseksi ja siihen kuuluu **3 ilmaista päivää** — mutta
-ne eivät käynnisty itsestään. Ensimmäinen asia, jonka sovellus näyttää, on
-lukituksenavausnäyttö, jossa on painike **Start 3-Day Free Trial**. Napauta sitä, ja
-koko sovellus avautuu: jokainen tila ja jokainen asetus, mitään ei pidätetä.
-Kokeilujakso on App Storen ilmainen tuote, joten se ei maksa mitään eikä korttia
-tarvita.
+Ei. Pickify on ladattavissa ilmaiseksi, ja voit avata tilan **5 kertaa** maksamatta
+mitään. Tilausnäyttö tulee esiin, kun sovellus avautuu; napauta sen oikeassa
+yläkulmassa olevaa **X**-painiketta sulkeaksesi sen ja katsellaksesi kotinäyttöä. Joka
+kerta kun avaat tilan, käytetään yksi ilmainen pelikerta — useampien kierrosten
+pelaaminen kyseisessä tilassa ei maksa mitään lisää. Kun kaikki 5 on käytetty, tilan
+avaaminen näyttää tilausnäytön uudelleen.
 
-Tämä ensimmäinen näyttö on pääsisäänkäynti, ei mainos, jonka voi ohittaa — sen
-takana ei ole karsittua ilmaisversiota — ja se kertoo sinulle, kuinka kauan
-kokeilujakso kestää ja mitä kertaluonteinen lukituksen avaus maksaa ennen kuin
-aloitat. Jos olet jo ostanut Pickifyn, napauta sen sijaan samalla näytöllä
-**Restore Purchase**.
-
-Kun kolme päivää on kulunut, lukituksenavausnäyttö palaa takaisin, ja sovellus
-avautuu jälleen heti, kun avaat lukituksen.
+Tällä näytöllä oikeutetut uudet tilaajat voivat napauttaa **Start 7-Day Free Trial**
+-painiketta ja saada koko sovelluksen viikoksi käyttöönsä: jokainen tila ja jokainen
+asetus, mitään ei pidätetä. Jos haluat mieluummin maksaa kerran, valitse
+**Lifetime Access** ja napauta **Unlock Now**.
 
 ### Paljonko Pickify maksaa?
 
-Pickify on ladattavissa ilmaiseksi, ja 3 päivän kokeilujakso ei maksa mitään. Kun se
-päättyy, lukituksen avaamiseen tarvitaan **yksi kertaluonteinen sovelluksen sisäinen
-osto**, ja se maksu on koko hinta: tilausta, kuukausimaksua tai toista ostoa ei ole,
-eikä mikään sovelluksen sisällä maksa myöhemmin lisää.
+Ilmaisten pelikertojen jälkeen Pickify vaatii jommankumman kahdesta ostosta, ja
+tilausnäyttö näyttää molemmat hinnat omassa valuutassasi ennen kuin valitset:
 
-### Veloitetaanko minulta automaattisesti, kun ilmaiset päivät loppuvat?
+- **Annual Plan** — **Pickify Premium**, vuositilaus. Oikeutetut uudet tilaajat
+  aloittavat 7 päivän ilmaisella kokeilujaksolla, ja tilaus uusiutuu kerran vuodessa,
+  kunnes peruutat sen.
+- **Lifetime Access** — **yksittäinen kertaosto**. Maksat kerran, se ei koskaan
+  uusiudu, ja Pickifyn lukitus pysyy avattuna lopullisesti.
 
-Ei. Mikään ei voi veloittaa sinulta automaattisesti, koska tilausta ei ole eikä
-mitään ole koskaan asetettu laskuttamaan — kolme ilmaista päivää eivät ole
-laskutusjärjestely, eikä mitään ole peruutettavana. Kun ne loppuvat, sovellus
-yksinkertaisesti kysyy, haluatko avata sen lukituksen, ja jos et koskaan napauta
-Unlock, sinulta ei koskaan veloiteta senttiäkään.
+Molemmat avaavat täsmälleen samat asiat — jokaisen tilan ja jokaisen asetuksen — eikä
+mikään sovelluksen sisällä maksa lisää.
 
-### Miten tiedän, kuinka paljon aikaa minulla on jäljellä?
+### Veloitetaanko minulta, kun ilmainen kokeilujakso päättyy?
 
-Napauta kruunupainiketta kotinäytön oikeassa yläkulmassa. Lukituksenavausnäyttö
-näyttää jäljellä olevat päivät ja mitä kertaluonteinen lukituksen avaus maksaa omassa
-valuutassasi.
+Kyllä, ellet peruuta. 7 päivän ilmainen kokeilujakso on vuositilauksen alku: kun se
+päättyy, Apple veloittaa vuosihinnan, ja tilaus uusiutuu sen jälkeen joka vuosi. Jotta
+sinulta ei veloiteta, peruuta vähintään 24 tuntia ennen kokeilujakson päättymistä.
+
+Lifetime Access -oikeudessa ei ole ilmaista kokeilujaksoa eikä mitään uusiutuvaa:
+sinulta veloitetaan kerran, kun napautat **Unlock Now** ja vahvistat oston, eikä
+koskaan uudelleen.
+
+### Miten peruutan tilaukseni?
+
+Avaa iPhonen tai iPadin **Asetukset**-sovellus, napauta nimeäsi, sitten **Tilaukset**,
+ja valitse Pickify. Tilauksia hallinnoi Apple, joten Pickifyn poistaminen ei peruuta
+tilausta. Kun olet peruuttanut tilauksen, Pickifyn lukitus pysyy avattuna sen jakson
+loppuun, josta olet jo maksanut.
+
+### Olen jo ostanut Lifetime Access -oikeuden
+
+Saat pitää sen, ostitpa sen tässä versiossa tai aiemmassa. Lifetime Access avaa
+kaiken, ilman tilausta ja ilman lisämaksuja. Jos Pickify pyytää sinua maksamaan,
+napauta **Restore Purchase** tilausnäytöllä tai Pickifyn asetuksissa. Jokainen, joka
+aloitti aiemman 3 päivän ilmaisen kokeilujakson, saa myös pitää loput niistä kolmesta
+päivästä.
+
+### Tilasin ja ostin sitten Lifetime Access -oikeuden
+
+Lifetime Access -oikeuden ostaminen ei peruuta tilausta puolestasi, koska Apple
+hallinnoi tilauksia erikseen. Peruuta tilaus yllä olevan kohdan
+**Miten peruutan tilaukseni?** ohjeiden mukaisesti, jotta se ei uusiudu. Lifetime
+Access pitää Pickifyn lukituksen avattuna tilauksen päätyttyä.
 
 ### Maksoin, mutta Pickify on yhä lukittu
 
-Napauta **Restore Purchase** — se löytyy lukituksenavausnäytöltä ja Pickifyn
-asetuksista. Lukituksen avaus on sidottu Apple-tiliisi, joten se palautuu millä
-tahansa laitteella, joka on kirjautunut samalle tilille, ilman lisäkustannuksia.
+Napauta **Restore Purchase** — se löytyy tilausnäytöltä ja Pickifyn asetuksista.
+Tilauksesi tai Lifetime Access -oikeutesi on sidottu Apple-tiliisi, joten se palautuu
+millä tahansa laitteella, joka on kirjautunut samalle tilille, ilman lisäkustannuksia.
 
 Jos palauttaminen ei toimi, varmista, että olet kirjautunut App Storeen sillä
 Apple-tilillä, jota käytit ostoon, ja lähetä meille sitten sähköpostia.
 
-### Asensin Pickifyn uudelleen — saanko toiset 3 päivää?
+### Saanko ilmaisen kokeilujakson uudelleen, jos asennan sovelluksen uudelleen?
 
-Et. Kolme päivää kuluu siitä hetkestä, kun napautit **Start 3-Day Free Trial** -painiketta,
-ja tämä aloitus tallennetaan Apple-tilillesi eikä laitteelle — joten poistaminen ja
-uudelleenasennus tai kirjautuminen toiselle laitteelle jatkaa samoja kolmea päivää sen
-sijaan, että aloittaisi uudet. Jos uudelleenasennus ei jatka vielä käynnissä olevaa
-kokeilujaksoa, napauta **Restore Purchase**.
+Et. Apple tarjoaa ilmaisen kokeilujakson kerran Apple-tiliä kohden, joten Pickifyn
+poistaminen ja uudelleenasentaminen tai siirtyminen toiseen laitteeseen ei aloita
+uutta. Jo olemassa oleva tilauksesi palautuu **Restore Purchase** -toiminnolla.
 
 ### Miten saan hyvityksen?
 
@@ -108,9 +127,9 @@ osoitteessa [reportaproblem.apple.com](https://reportaproblem.apple.com).
 Kyllä. Pickifyllä ei ole palvelinta, analytiikkaa, mainoksia eikä kolmannen osapuolen
 SDK:ita. Se ei lähetä listojasi, tuloksiasi, asetuksiasi tai palkintojen edistymistä
 minnekään. Sen pelit toimivat offline-tilassa. StoreKit on yhteydessä Appleen
-näyttääkseen paikallisen hinnan, aloittaakseen ilmaisen kokeilujakson sekä
-tarkistaakseen tai palauttaakseen kertaluonteisen lukituksen avauksen; Pickify ei
-vastaanota Apple-tiliäsi eikä maksutietojasi. Katso
+näyttääkseen paikallisen hinnan, aloittaakseen ilmaisen kokeilujakson tai tilauksen,
+ostaakseen Lifetime Access -oikeuden sekä tarkistaakseen tai palauttaakseen oston;
+Pickify ei vastaanota Apple-tiliäsi eikä maksutietojasi. Katso
 [tietosuojakäytäntö](../../privacy/fi/) saadaksesi täydet tiedot.
 
 ### Sopiiko Pickify lapsille ja luokkahuoneisiin?
@@ -223,7 +242,7 @@ kerroinpainikkeella.
 
 ### Missä näen ja otan käyttöön voittamani?
 
-Kotinäytön palettipainike avaa skin-kokoelmasi; ota skin käyttöön sen tilan sisällä
+Kotinäytön taikasauvapainike avaa kokoelmasi; ota skin käyttöön sen tilan sisällä
 olevasta valitsimesta, joka käyttää sitä. Juhlinnat ja voittoäänet valitaan Pickifyn
 asetuksissa, ja niiden galleriat näyttävät, mitä olet voittanut ja mikä on vielä
 lukittuna.
@@ -233,8 +252,8 @@ lukittuna.
 Avatut palkinnot tallennetaan sovelluksen paikallisiin tietoihin — Pickify-tiliä tai
 iCloud-synkronointia ei ole. Sovelluksen poistaminen yleensä poistaa ne, vaikka iOS
 saattaa palauttaa ne, kun palautat laitevarmuuskopion, joka sisältää Pickifyn
-sovellustiedot. Maksettu lukituksen avaus on erillinen: se on sidottu Apple-tiliisi ja
-palaa **Restore Purchase** -toiminnolla.
+sovellustiedot. Tilauksesi tai Lifetime Access -oikeutesi on erillinen: se on sidottu
+Apple-tiliisi ja palaa **Restore Purchase** -toiminnolla.
 
 ## Asetukset ja saavutettavuus
 
@@ -296,7 +315,7 @@ hyödyllisimpiä, ja ominaisuuspyynnöt luetaan todella.
 Pickifyllä on käyttöoikeus Applen sovelluksia koskevan vakiokäyttöoikeussopimuksen
 mukaisesti,
 [Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-Lukituksen avauksen myy Apple, ja sitä säätelevät lisäksi
+Tilauksen ja Lifetime Access -oikeuden myy Apple, ja niitä säätelevät lisäksi
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Tietosuojakäytäntö

@@ -1,13 +1,13 @@
 # Pickify Support
 
-**Last updated:** 17 September 2026
+**Last updated:** 6 December 2026
 
 Pickify is a private randomizer for iPhone and iPad with 18 ways to pick a name,
 split a team, play a quick game, or settle a decision. Its games run on your
 device, with no Pickify account, developer-operated server, advertising,
 analytics, or tracking. An internet connection is used only when Apple services
-are needed to start the free trial or buy the one-time unlock, and when you
-choose to open an external link.
+are needed to start the free trial, subscribe, buy Lifetime Access, or restore a
+purchase, and when you choose to open an external link.
 
 ## Contact
 
@@ -43,56 +43,76 @@ landscape orientation on iPhone, and in all four orientations on iPad.
 
 ### Do I have to pay before I can try Pickify?
 
-No. Pickify is free to download and comes with **3 free days** — but they do not
-start on their own. The first thing the app shows is an unlock screen carrying a
-**Start 3-Day Free Trial** button. Tap it and the whole app opens: every mode
-and every setting, nothing held back. The trial is a free item on the App Store,
-so it costs nothing and no card is involved.
+No. Pickify is free to download, and you can open a mode **5 times** without
+paying anything. The subscription screen appears when the app opens; tap the
+**X** in its top-right corner to close it and look around the home screen. Each
+time you open a mode, one free play is used — playing more rounds inside that
+mode costs nothing extra. When all 5 are used, opening a mode shows the
+subscription screen again.
 
-That first screen is the front door rather than an advert you can dismiss —
-there is no cut-down free version behind it — and it tells you how long the trial
-runs and what the one-time unlock costs before you start. If you have already
-bought Pickify, tap **Restore Purchase** on that same screen instead.
-
-When the three days are up the unlock screen comes back, and the app opens again
-as soon as you unlock it.
+On that screen, eligible new subscribers can tap **Start 7-Day Free Trial** for a
+week of the whole app: every mode and every setting, nothing held back. If you
+would rather pay once, choose **Lifetime Access** and tap **Unlock Now**.
 
 ### How much does Pickify cost?
 
-Pickify is free to download, and the 3-day trial costs nothing. After it ends it
-takes a **single one-time in-app purchase** to unlock, and that payment is
-the whole price: there is no subscription, no monthly fee, no second purchase, and
-nothing inside the app costs extra afterwards.
+After the free plays, Pickify needs one of two purchases, and the subscription
+screen shows both prices in your own currency before you choose:
 
-### Will I be charged automatically when the free days end?
+- **Annual Plan** — **Pickify Premium**, a yearly subscription. Eligible new
+  subscribers start with a 7-day free trial, and it renews once a year until you
+  cancel.
+- **Lifetime Access** — a **single one-time purchase**. You pay once, it never
+  renews, and Pickify stays unlocked for good.
 
-No. Nothing can charge you automatically, because there is no subscription and
-nothing was ever set up to bill — the three free days are not a billing
-arrangement, and there is nothing to cancel. When they are up the app simply asks
-whether you want to unlock it, and if you never tap Unlock you are never charged
-a penny.
+Both unlock exactly the same things — every mode and every setting — and nothing
+inside the app costs extra.
 
-### How do I know how long I have left?
+### Will I be charged when the free trial ends?
 
-Tap the crown button at the top right of the home screen. The unlock screen shows
-the days you have left and what the one-time unlock costs in your own currency.
+Yes, unless you cancel. The 7-day free trial is the start of the yearly
+subscription: when it ends, Apple charges the yearly price and the subscription
+renews each year after that. To avoid being charged, cancel at least 24 hours
+before the trial ends.
+
+Lifetime Access has no free trial and nothing to renew: you are charged once, when
+you tap **Unlock Now** and confirm the purchase, and never again.
+
+### How do I cancel my subscription?
+
+Open the **Settings** app on your iPhone or iPad, tap your name, then
+**Subscriptions**, and choose Pickify. Subscriptions are managed by Apple, so
+deleting Pickify does not cancel one. After you cancel, Pickify stays unlocked
+until the end of the period you have already paid for.
+
+### I already bought Lifetime Access
+
+You keep it, whether you bought it in this version or an earlier one. Lifetime
+Access unlocks everything, with no subscription and nothing more to pay. If
+Pickify asks you to pay, tap **Restore Purchase** on the subscription screen or in
+Pickify's settings. Anyone who started the earlier free 3-day trial also keeps the
+rest of those three days.
+
+### I subscribed, then bought Lifetime Access
+
+Buying Lifetime Access does not cancel the subscription for you, because Apple
+manages subscriptions separately. Cancel it as described under **How do I cancel
+my subscription?** above, so it does not renew. Lifetime Access keeps Pickify unlocked after the subscription ends.
 
 ### I paid but Pickify is still locked
 
-Tap **Restore Purchase** — it is on the unlock screen, and in Pickify's settings.
-The unlock is tied to your Apple Account, so it comes back on any device signed
-in with the same account, at no extra cost.
+Tap **Restore Purchase** — it is on the subscription screen, and in Pickify's
+settings. Your subscription or Lifetime Access is tied to your Apple Account, so
+it comes back on any device signed in with the same account, at no extra cost.
 
 If restoring does not work, make sure you are signed into the App Store with the
 Apple Account you used to buy, then email us.
 
-### I reinstalled Pickify — do I get another 3 days?
+### Do I get the free trial again if I reinstall?
 
-No. The three days run from the moment you tapped **Start 3-Day Free Trial**, and
-that start is recorded against your Apple Account rather than on the device — so
-deleting and reinstalling, or signing in on another device, picks the same three
-days back up rather than starting new ones. If a reinstall does not pick up a
-trial that is still running, tap **Restore Purchase**.
+No. The free trial is offered once per Apple Account, by Apple, so deleting and
+reinstalling Pickify or moving to another device does not start a new one. A
+subscription you already have comes back with **Restore Purchase**.
 
 ### How do I get a refund?
 
@@ -104,8 +124,8 @@ Request one at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 Yes. Pickify has no server, no analytics, no ads, and no third-party SDKs. It
 does not send your lists, results, settings, or prize progress anywhere. Its
 games work offline. StoreKit communicates with Apple to show the local price,
-start the free trial, and check or restore the one-time unlock; Pickify does not
-receive your Apple Account or payment details. See the [Privacy Policy](../privacy/)
+start the free trial or subscription, buy Lifetime Access, and check or restore a
+purchase; Pickify does not receive your Apple Account or payment details. See the [Privacy Policy](../privacy/)
 for full detail.
 
 ### Is Pickify suitable for children and classrooms?
@@ -212,7 +232,7 @@ screen.
 
 ### Where do I see and equip what I have won?
 
-The palette button on the home screen opens your skin collection; equip a skin
+The wand button on the home screen opens your collection; equip a skin
 from the picker inside the mode that wears it. Celebrations and win sounds are
 chosen in Pickify's settings, and their galleries show what you have won and what
 is still locked.
@@ -221,9 +241,9 @@ is still locked.
 
 Unlocked prizes are stored in the app's local data — there is no Pickify account
 or iCloud sync. Deleting the app normally removes them, although iOS may restore
-them when you restore a device backup that contains Pickify's app data. The paid
-unlock is separate: it is tied to your Apple Account and comes back with
-**Restore Purchase**.
+them when you restore a device backup that contains Pickify's app data. Your
+subscription or Lifetime Access is separate: it is tied to your Apple Account and
+comes back with **Restore Purchase**.
 
 ## Settings and accessibility
 
@@ -282,7 +302,7 @@ are genuinely read.
 
 Pickify is licensed under Apple's standard licence agreement for apps, the
 [Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-The unlock is sold by Apple and is additionally governed by the
+The subscription and Lifetime Access are sold by Apple and are additionally governed by the
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Privacy Policy

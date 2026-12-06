@@ -1,14 +1,14 @@
 # Pickify-support
 
-**Sist oppdatert:** 17. september 2026
+**Sist oppdatert:** 6. desember 2026
 
-Pickify er en privat tilfeldighetsgenerator for iPhone og iPad med 18
-måter å velge et navn, dele et lag, spille et raskt spill eller avgjøre
-en beslutning på. Spillene kjører på enheten din, uten Pickify-konto,
-uten utviklerdrevet server, reklame, analyse eller sporing. En
-internettforbindelse brukes bare når Apples tjenester trengs for å
-starte den gratis prøveperioden eller kjøpe engangslåsen opp, og når du
-velger å åpne en ekstern lenke.
+Pickify er en privat tilfeldighetsgenerator for iPhone og iPad med 18 måter å
+velge et navn, dele et lag, spille et raskt spill eller avgjøre en beslutning
+på. Spillene kjører på enheten din, uten Pickify-konto, uten utviklerdrevet
+server, reklame, analyse eller sporing. En internettforbindelse brukes bare når
+Apples tjenester trengs for å starte den gratis prøveperioden, abonnere, kjøpe
+Lifetime Access eller gjenopprette et kjøp, og når du velger å åpne en ekstern
+lenke.
 
 <a id="contact"></a>
 
@@ -49,63 +49,83 @@ iPad.
 
 ### Må jeg betale før jeg kan prøve Pickify?
 
-Nei. Pickify er gratis å laste ned og kommer med **3 gratis dager** —
-men de starter ikke av seg selv. Det første appen viser, er en
-opplåsingsskjerm med en knapp for **Start 3-Day Free Trial**. Trykk på
-den, og hele appen åpnes: hver modus og hver innstilling, ingenting
-holdes tilbake. Prøveperioden er en gratis vare i App Store, så den
-koster ingenting, og ingen kort er involvert.
+Nei. Pickify er gratis å laste ned, og du kan åpne en modus **5 ganger** uten
+å betale noe. Abonnementsskjermen vises når appen åpnes; trykk på **X** øverst
+til høyre på den for å lukke den og se deg rundt på hjemskjermen. Hver gang du
+åpner en modus, brukes én gratis spillomgang — å spille flere runder inne i
+den modusen koster ikke noe ekstra. Når alle 5 er brukt, vises
+abonnementsskjermen igjen når du åpner en modus.
 
-Den første skjermen er inngangsdøren snarere enn en annonse du kan
-avvise — det finnes ingen nedstrippet gratisversjon bak den — og den
-forteller deg hvor lenge prøveperioden varer og hva engangsopplåsingen
-koster før du starter. Hvis du allerede har kjøpt Pickify, trykker du i
-stedet på **Restore Purchase** på samme skjerm.
-
-Når de tre dagene er over, kommer opplåsingsskjermen tilbake, og appen
-åpnes igjen så snart du låser den opp.
+På den skjermen kan kvalifiserte nye abonnenter trykke på
+**Start 7-Day Free Trial** for en uke med hele appen: hver modus og hver
+innstilling, ingenting holdes tilbake. Hvis du heller vil betale én gang, velger
+du **Lifetime Access** og trykker på **Unlock Now**.
 
 ### Hvor mye koster Pickify?
 
-Pickify er gratis å laste ned, og den 3-dagers prøveperioden koster
-ingenting. Når den slutter, kreves det et **enkelt engangskjøp i
-appen** for å låse den opp, og den betalingen er hele prisen: det
-finnes ingen abonnement, ingen månedlig avgift, ikke noe annet kjøp, og
-ingenting i appen koster ekstra etterpå.
+Etter de gratis spillomgangene trenger Pickify ett av to kjøp, og
+abonnementsskjermen viser begge prisene i din egen valuta før du velger:
 
-### Blir jeg belastet automatisk når de gratis dagene tar slutt?
+- **Annual Plan** — **Pickify Premium**, et årsabonnement. Kvalifiserte nye
+  abonnenter starter med en 7-dagers gratis prøveperiode, og det fornyes én gang
+  i året til du sier det opp.
+- **Lifetime Access** — ett **enkelt engangskjøp**. Du betaler én gang, det
+  fornyes aldri, og Pickify forblir låst opp for godt.
 
-Nei. Ingenting kan belaste deg automatisk, fordi det ikke finnes noe
-abonnement, og ingenting noensinne ble satt opp for fakturering — de tre
-gratis dagene er ikke en faktureringsavtale, og det er ingenting å si
-opp. Når de er over, spør appen ganske enkelt om du vil låse den opp, og
-hvis du aldri trykker på Unlock, blir du aldri belastet en krone.
+Begge låser opp nøyaktig de samme tingene — hver modus og hver innstilling — og
+ingenting i appen koster ekstra.
 
-### Hvordan vet jeg hvor mye tid jeg har igjen?
+### Blir jeg belastet når den gratis prøveperioden tar slutt?
 
-Trykk på kroneknappen øverst til høyre på hjemskjermen. Opplåsingsskjermen
-viser hvor mange dager du har igjen, og hva engangsopplåsingen koster i
-din egen valuta.
+Ja, med mindre du sier opp. Den 7-dagers gratis prøveperioden er starten på
+årsabonnementet: når den slutter, belaster Apple årsprisen, og abonnementet
+fornyes hvert år etter det. For å unngå å bli belastet må du si opp minst 24
+timer før prøveperioden slutter.
+
+Lifetime Access har ingen gratis prøveperiode og ingenting som fornyes: du blir
+belastet én gang, når du trykker på **Unlock Now** og bekrefter kjøpet, og aldri
+igjen.
+
+### Hvordan sier jeg opp abonnementet mitt?
+
+Åpne **Innstillinger**-appen på iPhone eller iPad, trykk på navnet ditt og
+deretter på **Abonnementer**, og velg Pickify. Abonnementer administreres av
+Apple, så sletting av Pickify sier ikke opp et abonnement. Etter at du har
+sagt opp, forblir Pickify låst opp til slutten av perioden du allerede har
+betalt for.
+
+### Jeg har allerede kjøpt Lifetime Access
+
+Den beholder du, enten du kjøpte den i denne versjonen eller i en tidligere.
+Lifetime Access låser opp alt, uten abonnement og uten mer å betale. Hvis
+Pickify ber deg om å betale, trykker du på **Restore Purchase** på
+abonnementsskjermen eller i Pickifys innstillinger. Alle som startet den
+tidligere 3-dagers gratis prøveperioden, beholder også resten av de tre dagene.
+
+### Jeg abonnerte og kjøpte deretter Lifetime Access
+
+Å kjøpe Lifetime Access sier ikke opp abonnementet for deg, fordi Apple
+administrerer abonnementer separat. Si det opp som beskrevet under
+**Hvordan sier jeg opp abonnementet mitt?** ovenfor, slik at det ikke fornyes.
+Lifetime Access holder Pickify låst opp etter at abonnementet er avsluttet.
 
 ### Jeg har betalt, men Pickify er fortsatt låst
 
-Trykk på **Restore Purchase** — den finnes på opplåsingsskjermen og i
-Pickifys innstillinger. Opplåsingen er knyttet til Apple-kontoen din, så
-den kommer tilbake på enhver enhet som er logget inn med samme konto,
-uten ekstra kostnad.
+Trykk på **Restore Purchase** — den finnes på abonnementsskjermen og i
+Pickifys innstillinger. Abonnementet ditt eller Lifetime Access er knyttet til
+Apple-kontoen din, så det kommer tilbake på enhver enhet som er logget inn med
+samme konto, uten ekstra kostnad.
 
-Hvis gjenoppretting ikke fungerer, må du sørge for at du er logget inn
-på App Store med Apple-kontoen du brukte til å kjøpe, og deretter sende
-oss en e-post.
+Hvis gjenoppretting ikke fungerer, må du sørge for at du er logget inn på App
+Store med Apple-kontoen du brukte til å kjøpe, og deretter sende oss en
+e-post.
 
-### Jeg installerte Pickify på nytt — får jeg 3 dager til?
+### Får jeg den gratis prøveperioden igjen hvis jeg installerer på nytt?
 
-Nei. De tre dagene løper fra det øyeblikket du trykket på **Start
-3-Day Free Trial**, og den starten registreres mot Apple-kontoen din
-snarere enn på enheten — så sletting og ny installasjon, eller innlogging
-på en annen enhet, plukker opp igjen de samme tre dagene i stedet for å
-starte nye. Hvis en ny installasjon ikke plukker opp en prøveperiode som
-fortsatt pågår, trykker du på **Restore Purchase**.
+Nei. Den gratis prøveperioden tilbys én gang per Apple-konto, av Apple, så
+sletting og ny installasjon av Pickify eller bytte til en annen enhet starter
+ikke en ny. Et abonnement du allerede har, kommer tilbake med
+**Restore Purchase**.
 
 ### Hvordan får jeg refusjon?
 
@@ -116,11 +136,11 @@ selv. Be om en på
 ### Er Pickify privat?
 
 Ja. Pickify har ingen server, ingen analyse, ingen annonser og ingen
-tredjeparts-SDK-er. Den sender ikke listene, resultatene, innstillingene
-eller premiefremgangen din noe sted. Spillene fungerer uten
-internettforbindelse. StoreKit kommuniserer med Apple for å vise den
-lokale prisen, starte den gratis prøveperioden, og sjekke eller
-gjenopprette engangsopplåsingen; Pickify mottar ikke Apple-kontoen eller
+tredjeparts-SDK-er. Den sender ikke listene, resultatene, innstillingene eller
+premiefremgangen din noe sted. Spillene fungerer uten internettforbindelse.
+StoreKit kommuniserer med Apple for å vise den lokale prisen, starte den gratis
+prøveperioden eller abonnementet, kjøpe Lifetime Access, og sjekke eller
+gjenopprette et kjøp; Pickify mottar ikke Apple-kontoen eller
 betalingsopplysningene dine. Se
 [Personvernerklæringen](../../privacy/nb/) for fullstendige detaljer.
 
@@ -238,19 +258,19 @@ Box-skjermen.
 
 ### Hvor ser og utstyrer jeg det jeg har vunnet?
 
-Palett-knappen på hjemskjermen åpner skin-samlingen din; utstyr en skin
-fra velgeren inne i modusen som bruker den. Feiringer og seierslyder
-velges i Pickifys innstillinger, og galleriene deres viser hva du har
-vunnet, og hva som fortsatt er låst.
+Tryllestav-knappen på hjemskjermen åpner samlingen din; utstyr en skin fra
+velgeren inne i modusen som bruker den. Feiringer og seierslyder velges i
+Pickifys innstillinger, og galleriene deres viser hva du har vunnet, og hva
+som fortsatt er låst.
 
 ### Jeg slettet eller installerte appen på nytt, og premiene mine er borte
 
-Opplåste premier lagres i appens lokale data — det finnes ingen
-Pickify-konto eller iCloud-synkronisering. Sletting av appen fjerner
-normalt disse, selv om iOS kan gjenopprette dem når du gjenoppretter en
-sikkerhetskopi av enheten som inneholder Pickifys appdata. Den betalte
-opplåsingen er separat: den er knyttet til Apple-kontoen din og kommer
-tilbake med **Restore Purchase**.
+Opplåste premier lagres i appens lokale data — det finnes ingen Pickify-konto
+eller iCloud-synkronisering. Sletting av appen fjerner normalt disse, selv om
+iOS kan gjenopprette dem når du gjenoppretter en sikkerhetskopi av enheten som
+inneholder Pickifys appdata. Abonnementet ditt eller Lifetime Access er
+separat: det er knyttet til Apple-kontoen din og kommer tilbake med
+**Restore Purchase**.
 
 ## Innstillinger og tilgjengelighet
 
@@ -313,7 +333,7 @@ funksjonsønsker blir faktisk lest.
 
 Pickify er lisensiert under Apples standard lisensavtale for apper,
 [Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-Opplåsingen selges av Apple og er i tillegg underlagt
+Abonnementet og Lifetime Access selges av Apple og er i tillegg underlagt
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Personvernerklæring

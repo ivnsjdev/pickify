@@ -2,17 +2,18 @@
 
 **Ikrafttredelsesdato:** 6. september 2026
 
-**Sist oppdatert:** 17. september 2026
+**Sist oppdatert:** 6. desember 2026
 
 ## Kortversjonen
 
 Pickify samler ikke inn eller overfører navnene, listene, resultatene,
 innstillingene eller spillfremgangen du bruker i appen. Det finnes ingen
 Pickify-server, ingen analyse, ingen reklame, ingen sporing og ingen
-tredjeparts-SDK-er. Spillingen skjer på enheten din. StoreKit
-kommuniserer med Apple bare for å starte den gratis prøveperioden og for
-å levere og verifisere engangslåsen opp, og du kan selv velge å forlate
-appen via tydelig merkede eksterne lenker.
+tredjeparts-SDK-er. Spillingen skjer på enheten din. StoreKit kommuniserer med
+Apple bare for å tilby, starte og verifisere årsabonnementet og den tilhørende
+gratis prøveperioden, for å selge og verifisere engangskjøpet Lifetime Access,
+og for å gjenkjenne kjøp gjort i tidligere versjoner. Du kan selv velge å
+forlate appen via tydelig merkede eksterne lenker.
 
 ## Hvem vi er
 
@@ -36,6 +37,7 @@ appinnstillinger. Vi mottar den aldri.
 | Utstyrte og opplåste skins, feiringer og seierslyder | På enheten din | Nei |
 | Mystery Box-summer og premiefremgang | På enheten din | Nei |
 | Innstillinger for språk, utseende, animasjon, konfetti og haptikk | På enheten din | Nei |
+| Hvor mange av de gratis spillomgangene du har brukt | På enheten din | Nei |
 | Enhver annen spillinnstilling eller bryter per modus du endrer | På enheten din | Nei |
 
 Appen overfører ingen av denne informasjonen til oss eller til noe annet
@@ -86,25 +88,35 @@ Ingen av delene leser noe fra enheten din eller sender noe fra den.
 
 ## Kjøp
 
-Pickify er gratis å laste ned og inkluderer en **3-dagers gratis
-prøveperiode** som du selv starter ved å trykke på **Start 3-Day Free
-Trial** på appens opplåsingsskjerm. Prøveperioden er en gratis vare i
-App Store: den koster ingenting, ingenting belastes for den, og det er
-ikke en abonnementsprøve. Når de tre dagene er over, låser et enkelt
-engangskjøp i appen den opp permanent. Det finnes ingen abonnement,
-ingenting fornyes, og ingenting i appen koster ekstra etterpå. Både
-prøveperioden og opplåsingen håndteres fullt ut av **Apple** gjennom
-App Store, og hver av dem etterlater en post på Apple-kontoen din som
-Apple oppbevarer. StoreKit kommuniserer med Apple for å hente
-opplåsingens pris i din lokale butikk, sjekke om gjeldende Apple-konto
-allerede har prøveperioden eller opplåsingen, lese datoen prøveperioden
-ble startet slik at de tre dagene kan telles, og fullføre eller
-gjenopprette et kjøp. Vi mottar aldri Apple-kontoopplysningene dine,
-betalingsopplysninger, kortnummer eller faktureringsadresse, og vi
-driver ingen kjøpsserver. StoreKits svar brukes på enheten til å
-avgjøre om Pickify er låst opp, og sendes ikke til oss. Ingenting
-fornyes, og ingenting belastes automatisk. Apples behandling dekkes av
-deres varsel
+Pickify er gratis å laste ned. Uten et kjøp kan du se deg rundt på hjemskjermen
+og åpne en modus **5 ganger totalt**; antallet brukte gratis spillomganger
+lagres bare på enheten din. Etter det krever spilling ett av to kjøp, og begge
+låser opp alle moduser:
+
+- **Pickify Premium**, et automatisk fornyende **årsabonnement**. Nye abonnenter
+  som er kvalifisert, starter med en **7-dagers gratis prøveperiode**; når den
+  slutter, fornyes abonnementet til årsprisen som vises på abonnementsskjermen i
+  din lokale valuta, og det fortsetter å fornyes hvert år til du sier det opp.
+  Du kan si opp når som helst i abonnementsinnstillingene for Apple-kontoen din,
+  minst 24 timer før fornyelsesdatoen for å unngå neste belastning.
+- **Lifetime Access**, ett enkelt **engangskjøp** til prisen som vises på samme
+  skjerm. Det låser opp Pickify permanent, fornyes aldri og belastes aldri
+  igjen.
+
+Lifetime Access kjøpt i en tidligere versjon av Pickify gjelder fortsatt, og
+alle som startet den tidligere 3-dagers gratis prøveperioden, beholder resten av
+de tre dagene.
+
+Alle kjøp håndteres fullt ut av **Apple** gjennom App Store, og hvert av dem
+etterlater en post på Apple-kontoen din som Apple oppbevarer. StoreKit
+kommuniserer med Apple for å hente prisene i din lokale butikk for abonnementet
+og Lifetime Access og om du er kvalifisert for den gratis prøveperioden, sjekke
+om gjeldende Apple-konto har et aktivt abonnement, Lifetime Access eller den
+tidligere prøveperioden, og fullføre eller gjenopprette et kjøp. Vi mottar aldri
+Apple-kontoopplysningene dine, betalingsopplysninger, kortnummer eller
+faktureringsadresse, og vi driver ingen kjøpsserver. StoreKits svar brukes på
+enheten til å avgjøre om Pickify er låst opp, og sendes ikke til oss. Apples
+behandling dekkes av deres varsel
 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/).
 Kjøp reguleres av
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/),
@@ -180,6 +192,8 @@ server. iCloud- eller datamaskinbaserte sikkerhetskopier styres separat
 av deg og Apple, og kan fortsatt inneholde appdata; Apple forklarer
 hvordan du
 [administrerer iCloud-sikkerhetskopier](https://support.apple.com/en-us/108922).
+Sletting av appen sier ikke opp et abonnement: si det opp i
+abonnementsinnstillingene for Apple-kontoen din.
 
 Support-e-poster er atskilt fra appdata. Du kan be om sletting av
 supportkorrespondanse som beskrevet ovenfor, med forbehold om

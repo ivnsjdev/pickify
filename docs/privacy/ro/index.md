@@ -2,16 +2,18 @@
 
 **Data intrării în vigoare:** 6 septembrie 2026
 
-**Ultima actualizare:** 17 septembrie 2026
+**Ultima actualizare:** 6 decembrie 2026
 
 ## Versiunea pe scurt
 
 Pickify nu colectează și nu transmite numele, listele, rezultatele, setările sau
 progresul din joc pe care le folosiți în aplicație. Nu există niciun server Pickify,
 nicio analiză (analytics), publicitate, urmărire sau SDK terț. Jocul se desfășoară pe
-dispozitivul dvs. StoreKit comunică cu Apple doar pentru a începe perioada de probă
-gratuită și pentru a furniza și verifica deblocarea unică, iar dvs. puteți alege să
-părăsiți aplicația prin linkuri externe etichetate clar.
+dispozitivul dvs. StoreKit comunică cu Apple doar pentru a oferi, a începe și a
+verifica abonamentul anual și perioada sa de probă gratuită, pentru a vinde și a
+verifica achiziția unică Lifetime Access, precum și pentru a recunoaște achizițiile
+făcute în versiunile anterioare. Puteți alege să părăsiți aplicația prin linkuri
+externe etichetate clar.
 
 ## Cine suntem
 
@@ -35,6 +37,7 @@ Noi nu le primim niciodată.
 | Skinuri, sărbătoriri și sunete de victorie echipate și deblocate | Pe dispozitivul dvs. | Nu |
 | Totalurile Mystery Box și progresul premiilor | Pe dispozitivul dvs. | Nu |
 | Preferințe de limbă, aspect, animație, confetti și feedback haptic | Pe dispozitivul dvs. | Nu |
+| Câte dintre utilizările gratuite ați folosit | Pe dispozitivul dvs. | Nu |
 | Orice altă setare sau comutator de joc pe mod pe care îl modificați | Pe dispozitivul dvs. | Nu |
 
 Aplicația nu transmite niciuna dintre aceste informații către noi sau către altă
@@ -84,23 +87,35 @@ de pe acesta.
 
 ## Achiziții
 
-Pickify este gratuit de descărcat și include o **perioadă de probă gratuită de 3
-zile** pe care o inițiați dvs. înșivă, atingând **Start 3-Day Free Trial** pe ecranul
-de deblocare al aplicației. Perioada de probă este un articol gratuit pe App Store: nu
-costă nimic, nu se percepe nicio taxă pentru aceasta și nu este o perioadă de probă a
-unui abonament. Când trec cele trei zile, o singură achiziție unică în aplicație
-deblochează definitiv aplicația. Nu există abonament, nimic nu se reînnoiește și nimic
-din aplicație nu costă în plus ulterior. Atât perioada de probă, cât și deblocarea sunt
-gestionate în întregime de **Apple** prin App Store, iar fiecare lasă o înregistrare în
-Contul dvs. Apple, pe care Apple îl păstrează. StoreKit comunică cu Apple pentru a
-obține prețul de deblocare din magazinul local, a verifica dacă Contul Apple curent
-deține deja perioada de probă sau deblocarea, a citi data la care a început perioada de
-probă, pentru a putea fi numărate cele trei zile, și pentru a finaliza sau restaura o
-achiziție. Nu primim niciodată acreditările Contului dvs. Apple, detaliile de plată,
-numărul cardului sau adresa de facturare, și nu operăm niciun server de achiziții.
-Răspunsurile StoreKit sunt folosite pe dispozitiv pentru a decide dacă Pickify este
-deblocat și nu ne sunt trimise nouă. Nimic nu se reînnoiește și nimic nu este taxat
-automat. Procesarea de către Apple este acoperită de notificarea sa
+Pickify este gratuit de descărcat. Fără o achiziție, puteți răsfoi ecranul principal și
+puteți deschide un mod de **5 ori în total**; numărul de utilizări gratuite folosite
+este păstrat doar pe dispozitivul dvs. După aceea, pentru a juca aveți nevoie de una
+dintre cele două achiziții, fiecare dintre ele deblocând toate modurile:
+
+- **Pickify Premium**, un **abonament anual** cu reînnoire automată. Abonații noi
+  eligibili încep cu o **perioadă de probă gratuită de 7 zile**; când aceasta se
+  încheie, abonamentul se reînnoiește la prețul anual afișat pe ecranul abonamentului
+  în moneda dvs. locală și continuă să se reînnoiască în fiecare an până când îl
+  anulați. Îl puteți anula oricând din setările de abonamente ale Contului dvs. Apple,
+  cu cel puțin 24 de ore înainte de data reînnoirii, pentru a evita următoarea taxare.
+- **Lifetime Access**, o **achiziție unică**, plătită o singură dată, la prețul afișat
+  pe același ecran. Deblochează Pickify permanent, nu se reînnoiește niciodată și nu
+  mai este taxată niciodată.
+
+Lifetime Access cumpărat într-o versiune anterioară a Pickify este în continuare
+valabil, iar oricine a început vechea perioadă de probă gratuită de 3 zile păstrează
+restul celor trei zile.
+
+Toate achizițiile sunt gestionate în întregime de **Apple** prin App Store, iar fiecare
+lasă o înregistrare în Contul dvs. Apple, pe care Apple îl păstrează. StoreKit comunică
+cu Apple pentru a obține prețurile abonamentului și ale Lifetime Access din magazinul
+local și dacă sunteți eligibil pentru perioada de probă gratuită, a verifica dacă
+Contul Apple curent are un abonament activ, Lifetime Access sau vechea perioadă de
+probă, și pentru a finaliza sau restaura o achiziție. Nu primim niciodată acreditările
+Contului dvs. Apple, detaliile de plată, numărul cardului sau adresa de facturare, și
+nu operăm niciun server de achiziții. Răspunsurile StoreKit sunt folosite pe dispozitiv
+pentru a decide dacă Pickify este deblocat și nu ne sunt trimise nouă. Procesarea de
+către Apple este acoperită de notificarea sa
 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/).
 Achizițiile sunt guvernate de
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/),
@@ -174,6 +189,8 @@ deblocate de pe acel dispozitiv. Pickify în sine nu păstrează nicio copie pe 
 Copiile de rezervă iCloud sau de pe computer sunt controlate separat de dvs. și de
 Apple și pot conține în continuare date ale aplicației; Apple explică cum să
 [gestionați copiile de rezervă iCloud](https://support.apple.com/en-us/108922).
+Ștergerea aplicației nu anulează un abonament: anulați-l din setările de abonamente
+ale Contului dvs. Apple.
 
 E-mailurile de suport sunt separate de datele aplicației. Puteți solicita ștergerea
 corespondenței de suport conform descrierii de mai sus, sub rezerva oricăror informații

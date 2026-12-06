@@ -1,13 +1,13 @@
 # Podpora Pickify
 
-**Poslední aktualizace:** 17. září 2026
+**Poslední aktualizace:** 6. prosince 2026
 
 Pickify je soukromý nástroj pro náhodný výběr pro iPhone a iPad s 18 způsoby, jak
 vybrat jméno, rozdělit tým, zahrát si rychlou hru nebo se rozhodnout. Jeho hry běží na
 vašem zařízení, bez účtu Pickify, serveru provozovaného vývojářem, reklamy, analytiky
-nebo sledování. Internetové připojení se používá pouze tehdy, když jsou potřeba
-služby Apple k zahájení bezplatné zkušební verze nebo koupi jednorázového odemknutí, a
-když se rozhodnete otevřít externí odkaz.
+nebo sledování. Internetové připojení se používá pouze tehdy, když jsou potřeba služby
+Apple k zahájení bezplatné zkušební verze, sjednání předplatného, koupi Lifetime
+Access nebo obnovení nákupu, a když se rozhodnete otevřít externí odkaz.
 
 <a id="contact"></a>
 
@@ -44,56 +44,79 @@ na šířku na iPhonu a ve všech čtyřech orientacích na iPadu.
 
 ### Musím zaplatit, než si Pickify mohu vyzkoušet?
 
-Ne. Pickify je zdarma ke stažení a obsahuje **3 dny zdarma** — ty ale nezačínají samy
-od sebe. Aplikace nejprve zobrazí obrazovku odemknutí s tlačítkem **Start 3-Day Free
-Trial**. Klepněte na něj a otevře se celá aplikace: každý režim a každé nastavení, nic
-se nezatajuje. Zkušební verze je bezplatná položka v App Store, takže nic nestojí a
-není potřeba žádná karta.
+Ne. Pickify je zdarma ke stažení a režim můžete otevřít **5krát**, aniž byste cokoli
+platili. Při spuštění aplikace se zobrazí obrazovka předplatného; klepnutím na **X** v
+jejím pravém horním rohu ji zavřete a můžete si prohlédnout domovskou obrazovku. Při
+každém otevření režimu se spotřebuje jedno bezplatné spuštění — další kola uvnitř
+tohoto režimu už nic nestojí. Jakmile vyčerpáte všech 5, otevření režimu znovu zobrazí
+obrazovku předplatného.
 
-Tato první obrazovka je hlavní vstup, ne reklama, kterou lze zavřít — za ní se
-neskrývá žádná okleštěná bezplatná verze — a předtím, než začnete, vám sdělí, jak
-dlouho zkušební verze trvá a kolik stojí jednorázové odemknutí. Pokud jste již Pickify
-zakoupili, klepněte místo toho na téže obrazovce na **Restore Purchase**.
-
-Po uplynutí tří dnů se obrazovka odemknutí znovu zobrazí a aplikace se znovu otevře,
-jakmile ji odemknete.
+Na této obrazovce mohou noví předplatitelé, kteří na to mají nárok, klepnout na
+**Start 7-Day Free Trial** a získat týden celé aplikace: každý režim a každé
+nastavení, nic se nezatajuje. Pokud byste raději zaplatili jednou, zvolte **Lifetime
+Access** a klepněte na **Unlock Now**.
 
 ### Kolik Pickify stojí?
 
-Pickify je zdarma ke stažení a 3denní zkušební verze nic nestojí. Po jejím skončení
-je k odemknutí potřeba **jediný jednorázový nákup v aplikaci**, a tato platba je celá
-cena: neexistuje žádné předplatné, žádný měsíční poplatek, žádný druhý nákup a nic v
-aplikaci potom nestojí navíc.
+Po vyčerpání bezplatných spuštění Pickify vyžaduje jeden ze dvou nákupů a obrazovka
+předplatného zobrazí obě ceny ve vaší vlastní měně dříve, než si vyberete:
 
-### Bude mi automaticky naúčtován poplatek, až skončí dny zdarma?
+- **Annual Plan** — **Pickify Premium**, roční předplatné. Noví předplatitelé, kteří
+  na to mají nárok, začínají 7denní bezplatnou zkušební verzí a předplatné se obnovuje
+  jednou ročně, dokud ho nezrušíte.
+- **Lifetime Access** — **jediný jednorázový nákup**. Zaplatíte jednou, nikdy se
+  neobnovuje a Pickify zůstane odemčené natrvalo.
 
-Ne. Nic vás nemůže automaticky naúčtovat, protože neexistuje žádné předplatné a
-nikdy nebylo nic nastaveno k fakturaci — tři dny zdarma nejsou fakturační ujednání a
-není co rušit. Když skončí, aplikace se prostě zeptá, zda ji chcete odemknout, a
-pokud nikdy neklepnete na Unlock, nikdy vám není naúčtován ani cent.
+Obě možnosti odemykají přesně totéž — každý režim a každé nastavení — a nic v aplikaci
+nestojí navíc.
 
-### Jak zjistím, kolik času mi zbývá?
+### Bude mi po skončení bezplatné zkušební verze účtován poplatek?
 
-Klepněte na tlačítko s korunou v pravém horním rohu domovské obrazovky. Obrazovka
-odemknutí zobrazuje počet zbývajících dnů a kolik jednorázové odemknutí stojí ve vaší
-vlastní měně.
+Ano, pokud předplatné nezrušíte. 7denní bezplatná zkušební verze je začátkem ročního
+předplatného: po jejím skončení Apple naúčtuje roční cenu a předplatné se poté
+obnovuje každý rok. Abyste se platbě vyhnuli, zrušte předplatné nejpozději 24 hodin
+před koncem zkušební verze.
+
+Lifetime Access nemá bezplatnou zkušební verzi a nic se u něj neobnovuje: platba se
+vám naúčtuje jednou, když klepnete na **Unlock Now** a potvrdíte nákup, a už nikdy
+znovu.
+
+### Jak zruším předplatné?
+
+Otevřete na iPhonu nebo iPadu aplikaci **Nastavení**, klepněte na své jméno, potom na
+**Předplatné** a vyberte Pickify. Předplatná spravuje Apple, takže odstraněním
+Pickify se předplatné nezruší. Po zrušení zůstane Pickify odemčené až do konce
+období, které jste již zaplatili.
+
+### Lifetime Access už jsem si koupil
+
+Zůstává vám, ať jste si ho koupili v této verzi, nebo v některé dřívější. Lifetime
+Access odemyká vše, bez předplatného a bez dalších plateb. Pokud vás Pickify vyzve k
+platbě, klepněte na **Restore Purchase** na obrazovce předplatného nebo v nastavení
+aplikace Pickify. Kdo zahájil dřívější bezplatnou 3denní zkušební verzi, má také
+zbývající část těchto tří dnů.
+
+### Sjednal jsem si předplatné a pak koupil Lifetime Access
+
+Koupě Lifetime Access za vás předplatné nezruší, protože Apple spravuje předplatná
+samostatně. Zrušte ho postupem popsaným výše v části **Jak zruším předplatné?**, aby
+se neobnovilo. Lifetime Access ponechá Pickify odemčené i po skončení předplatného.
 
 ### Zaplatil jsem, ale Pickify je stále uzamčené
 
-Klepněte na **Restore Purchase** — je na obrazovce odemknutí a v nastavení aplikace
-Pickify. Odemknutí je vázáno na váš Apple Account, takže se objeví na jakémkoli
-zařízení přihlášeném ke stejnému účtu, bez dalších nákladů.
+Klepněte na **Restore Purchase** — je na obrazovce předplatného a v nastavení
+aplikace Pickify. Vaše předplatné nebo Lifetime Access jsou vázány na váš Apple
+Account, takže se objeví na jakémkoli zařízení přihlášeném ke stejnému účtu, bez
+dalších nákladů.
 
 Pokud obnovení nefunguje, ujistěte se, že jste přihlášeni do App Store pod Apple
 Account, který jste použili k nákupu, a poté nám napište e-mail.
 
-### Přeinstaloval jsem Pickify — dostanu další 3 dny?
+### Dostanu po přeinstalaci znovu bezplatnou zkušební verzi?
 
-Ne. Tři dny běží od okamžiku, kdy jste klepli na **Start 3-Day Free Trial**, a tento
-začátek je zaznamenán u vašeho Apple Account, nikoli na zařízení — takže odstranění a
-přeinstalace nebo přihlášení na jiném zařízení navazuje na stejné tři dny, místo aby
-začínalo nové. Pokud přeinstalace nenaváže na zkušební verzi, která stále běží,
-klepněte na **Restore Purchase**.
+Ne. Bezplatnou zkušební verzi nabízí Apple jednou na každý Apple Account, takže
+odstranění a přeinstalace Pickify ani přechod na jiné zařízení novou nezahájí.
+Předplatné, které již máte, se vrátí pomocí **Restore Purchase**.
 
 ### Jak získám vrácení peněz?
 
@@ -105,8 +128,8 @@ o něj na [reportaproblem.apple.com](https://reportaproblem.apple.com).
 Ano. Pickify nemá server, analytiku, reklamy ani SDK třetích stran. Nikam neodesílá
 vaše seznamy, výsledky, nastavení ani postup v cenách. Jeho hry fungují offline.
 StoreKit komunikuje s Apple, aby zobrazil místní cenu, zahájil bezplatnou zkušební
-verzi a zkontroloval nebo obnovil jednorázové odemknutí; Pickify nedostává váš Apple
-Account ani platební údaje. Úplné podrobnosti najdete v
+verzi nebo předplatné, koupil Lifetime Access a zkontroloval nebo obnovil nákup;
+Pickify nedostává váš Apple Account ani platební údaje. Úplné podrobnosti najdete v
 [Zásadách ochrany osobních údajů](../../privacy/cs/).
 
 ### Je Pickify vhodné pro děti a třídy?
@@ -211,7 +234,7 @@ být součástí hry.
 
 ### Kde vidím a vybavuji to, co jsem vyhrál?
 
-Tlačítko palety na domovské obrazovce otevře vaši sbírku skinů; vybavte skin z
+Tlačítko s kouzelnou hůlkou na domovské obrazovce otevře vaši sbírku; vybavte skin z
 výběru uvnitř režimu, který ho nosí. Oslavy a vítězné zvuky se vybírají v nastavení
 Pickify a jejich galerie ukazují, co jste vyhráli a co je ještě uzamčené.
 
@@ -219,9 +242,9 @@ Pickify a jejich galerie ukazují, co jste vyhráli a co je ještě uzamčené.
 
 Odemčené ceny jsou uloženy v místních datech aplikace — neexistuje žádný účet Pickify
 ani synchronizace s iCloud. Odstranění aplikace je obvykle odstraní, i když iOS je
-může obnovit, když obnovíte zálohu zařízení obsahující data aplikace Pickify. Placené
-odemknutí je oddělené: je vázáno na váš Apple Account a vrátí se pomocí **Restore
-Purchase**.
+může obnovit, když obnovíte zálohu zařízení obsahující data aplikace Pickify. Vaše
+předplatné nebo Lifetime Access jsou oddělené: jsou vázány na váš Apple Account a
+vrátí se pomocí **Restore Purchase**.
 
 ## Nastavení a přístupnost
 
@@ -279,7 +302,7 @@ podrobnostmi uvedenými v části [Kontakt](#contact) výše, a žádosti o funk
 
 Pickify je licencováno podle standardní licenční smlouvy Apple pro aplikace,
 [Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-Odemknutí prodává Apple a dále se řídí
+Předplatné a Lifetime Access prodává Apple a dále se na ně vztahují
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Zásady ochrany osobních údajů

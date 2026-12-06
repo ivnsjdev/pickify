@@ -2,7 +2,7 @@
 
 **Hatálybalépés dátuma:** 2026. szeptember 6.
 
-**Utolsó frissítés:** 2026. szeptember 17.
+**Utolsó frissítés:** 2026. december 6.
 
 ## Röviden
 
@@ -10,9 +10,11 @@ A Pickify nem gyűjti és nem továbbítja az alkalmazásban használt neveket, 
 eredményeket, beállításokat vagy a játék előrehaladását. Nincs Pickify-szerver,
 elemzés (analytics), reklám, nyomkövetés vagy harmadik féltől származó SDK. A
 játékmenet az Ön eszközén zajlik. A StoreKit kizárólag azért lép kapcsolatba az
-Apple-lel, hogy elindítsa az ingyenes próbaidőszakot, valamint biztosítsa és
-ellenőrizze az egyszeri feloldást, és Ön dönthet úgy, hogy egyértelműen jelölt külső
-linkeken keresztül elhagyja az alkalmazást.
+Apple-lel, hogy felkínálja, elindítsa és ellenőrizze az éves előfizetést és annak
+ingyenes próbaidőszakát, hogy értékesítse és ellenőrizze az egyszeri Lifetime Access
+vásárlást, valamint hogy felismerje a korábbi verziókban történt vásárlásokat. Ön
+dönthet úgy, hogy egyértelműen jelölt külső linkeken keresztül elhagyja az
+alkalmazást.
 
 ## Kik vagyunk
 
@@ -36,6 +38,7 @@ Mi soha nem kapjuk meg azokat.
 | Felszerelt és feloldott skinek, ünneplések és győzelmi hangok | Az Ön eszközén | Nem |
 | A Mystery Box összegei és a nyeremények előrehaladása | Az Ön eszközén | Nem |
 | Nyelvi, megjelenési, animációs, konfetti és haptikus beállítások | Az Ön eszközén | Nem |
+| Hány ingyenes játékot használt már fel | Az Ön eszközén | Nem |
 | Bármely más módonkénti játékbeállítás vagy kapcsoló, amelyet módosít | Az Ön eszközén | Nem |
 
 Az alkalmazás ezen információk egyikét sem továbbítja hozzánk vagy más vállalathoz.
@@ -85,23 +88,35 @@ használja. Egyik sem olvas semmit az eszközéről, és nem küld el semmit onn
 
 ## Vásárlások
 
-A Pickify letöltése ingyenes, és tartalmaz egy **3 napos ingyenes
-próbaidőszakot**, amelyet Ön saját maga indít el az alkalmazás feloldási képernyőjén
-található **Start 3-Day Free Trial** gombra koppintva. A próbaidőszak ingyenes tétel
-az App Store-ban: semmibe nem kerül, semmit nem számítanak fel érte, és nem egy
-előfizetés próbaidőszaka. A három nap letelte után egyetlen egyszeri alkalmazáson
-belüli vásárlás véglegesen feloldja az alkalmazást. Nincs előfizetés, semmi nem
-újul meg, és semmi az alkalmazáson belül nem kerül extra pénzbe utólag. Mind a
-próbaidőszakot, mind a feloldást teljes egészében az **Apple** kezeli az App Store-on
-keresztül, és mindkettő nyomot hagy az Ön Apple-fiókjában, amelyet az Apple megőriz.
-A StoreKit kapcsolatba lép az Apple-lel, hogy lekérje a feloldás helyi áruházi árát,
-ellenőrizze, hogy a jelenlegi Apple-fiók már rendelkezik-e a próbaidőszakkal vagy a
-feloldással, beolvassa a próbaidőszak kezdési dátumát, hogy a három napot számolni
-lehessen, és befejezze vagy visszaállítsa a vásárlást. Soha nem kapjuk meg az Apple-
-fiókja hitelesítő adatait, fizetési adatait, kártyaszámát vagy számlázási címét, és
-nem üzemeltetünk vásárlási szervert. A StoreKit válaszait az eszközön használják
-annak eldöntésére, hogy a Pickify fel van-e oldva, és nem küldik el nekünk. Semmi
-nem újul meg, és semmit nem számítanak fel automatikusan. Az Apple feldolgozására az
+A Pickify letöltése ingyenes. Vásárlás nélkül böngészheti a kezdőképernyőt, és
+**összesen 5 alkalommal** nyithat meg egy módot; a felhasznált ingyenes játékok
+számát csak az Ön eszköze tárolja. Ezt követően a játékhoz két vásárlás egyikére van
+szükség, és mindkettő minden módot felold:
+
+- **Pickify Premium**, egy automatikusan megújuló **éves előfizetés**. A jogosult új
+  előfizetők **7 napos ingyenes próbaidőszakkal** kezdenek; ennek végén az
+  előfizetés az előfizetési képernyőn az Ön helyi pénznemében feltüntetett éves áron
+  megújul, és minden évben tovább újul, amíg le nem mondja. Bármikor lemondhatja
+  Apple-fiókja előfizetési beállításaiban, legalább 24 órával a megújítás dátuma
+  előtt, hogy elkerülje a következő terhelést.
+- **Lifetime Access**, egyetlen **egyszeri vásárlás** az ugyanezen a képernyőn
+  feltüntetett áron. Véglegesen feloldja a Pickify-t, soha nem újul meg, és soha
+  többé nem számolnak fel érte díjat.
+
+A Pickify egy korábbi verziójában vásárolt Lifetime Access továbbra is érvényes, és
+aki elindította a korábbi 3 napos ingyenes próbaidőszakot, megtartja a három napból
+hátralévő időt.
+
+Minden vásárlást teljes egészében az **Apple** kezel az App Store-on keresztül, és
+mindegyik nyomot hagy az Ön Apple-fiókjában, amelyet az Apple megőriz. A StoreKit
+kapcsolatba lép az Apple-lel, hogy lekérje az előfizetés és a Lifetime Access helyi
+áruházi árát és azt, hogy Ön jogosult-e az ingyenes próbaidőszakra, ellenőrizze,
+hogy a jelenlegi Apple-fiók rendelkezik-e aktív előfizetéssel, Lifetime Access
+hozzáféréssel vagy a korábbi próbaidőszakkal, és befejezze vagy visszaállítsa a
+vásárlást. Soha nem kapjuk meg az Apple-fiókja hitelesítő adatait, fizetési adatait,
+kártyaszámát vagy számlázási címét, és nem üzemeltetünk vásárlási szervert. A
+StoreKit válaszait az eszközön használják annak eldöntésére, hogy a Pickify fel
+van-e oldva, és nem küldik el nekünk. Az Apple feldolgozására az
 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/)
 értesítése vonatkozik. A vásárlásokra az
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/)
@@ -179,6 +194,8 @@ másolatot. Az iCloud- vagy számítógépes biztonsági mentéseket Ön és az 
 külön-külön vezérli, és ezek továbbra is tartalmazhatnak alkalmazásadatokat; az
 Apple elmagyarázza, hogyan
 [kezelheti az iCloud biztonsági mentéseit](https://support.apple.com/en-us/108922).
+Az alkalmazás törlése nem mondja le az előfizetést: azt Apple-fiókja előfizetési
+beállításaiban mondhatja le.
 
 Az ügyfélszolgálati e-mailek elkülönülnek az alkalmazás adataitól. Kérheti az
 ügyfélszolgálati levelezés törlését a fent leírtak szerint, azon információk

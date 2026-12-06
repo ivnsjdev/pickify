@@ -1,15 +1,15 @@
 # Dukungan Pickify
 
-**Terakhir diperbarui:** 17 September 2026
+**Terakhir diperbarui:** 6 Desember 2026
 
 Pickify adalah alat pengacak pribadi untuk iPhone dan iPad dengan 18 cara
 untuk memilih nama, membagi tim, memainkan permainan cepat, atau
 menyelesaikan sebuah keputusan. Permainannya berjalan di perangkat Anda,
 tanpa akun Pickify, tanpa server yang dioperasikan pengembang, tanpa iklan,
 analitik (analytics), atau pelacakan. Koneksi internet hanya digunakan saat
-layanan Apple diperlukan untuk memulai uji coba gratis atau membeli
-pembukaan kunci satu kali, dan saat Anda memilih untuk membuka tautan
-eksternal.
+layanan Apple diperlukan untuk memulai uji coba gratis, berlangganan, membeli
+Lifetime Access, atau memulihkan pembelian, dan saat Anda memilih untuk membuka
+tautan eksternal.
 
 <a id="contact"></a>
 
@@ -48,66 +48,85 @@ dalam keempat orientasi di iPad.
 
 ### Apakah saya harus membayar sebelum bisa mencoba Pickify?
 
-Tidak. Pickify gratis untuk diunduh dan dilengkapi dengan **3 hari gratis**
-— tetapi hari-hari tersebut tidak dimulai dengan sendirinya. Hal pertama
-yang ditampilkan aplikasi adalah layar pembukaan kunci dengan tombol
-**Start 3-Day Free Trial**. Ketuk tombol itu dan seluruh aplikasi akan
-terbuka: setiap mode dan setiap pengaturan, tanpa ada yang ditahan. Uji
-coba ini adalah item gratis di App Store, sehingga tidak ada biaya dan
-tidak melibatkan kartu apa pun.
+Tidak. Pickify gratis untuk diunduh, dan Anda dapat membuka mode **5 kali**
+tanpa membayar apa pun. Layar langganan muncul saat aplikasi dibuka; ketuk
+**X** di pojok kanan atasnya untuk menutupnya dan melihat-lihat layar utama.
+Setiap kali Anda membuka mode, satu jatah main gratis terpakai — memainkan
+lebih banyak ronde di dalam mode itu tidak dikenakan biaya tambahan. Setelah
+kelima jatah terpakai, membuka mode akan menampilkan layar langganan lagi.
 
-Layar pertama itu adalah pintu masuk, bukan iklan yang dapat Anda tutup —
-tidak ada versi gratis yang dipotong di baliknya — dan memberi tahu Anda
-berapa lama uji coba berlangsung serta berapa biaya pembukaan kunci satu
-kali sebelum Anda mulai. Jika Anda sudah membeli Pickify, ketuk **Restore
-Purchase** pada layar yang sama tersebut sebagai gantinya.
-
-Setelah tiga hari berakhir, layar pembukaan kunci akan muncul kembali, dan
-aplikasi terbuka lagi segera setelah Anda membuka kuncinya.
+Di layar itu, pelanggan baru yang memenuhi syarat dapat mengetuk **Start 7-Day
+Free Trial** untuk menikmati seluruh aplikasi selama seminggu: setiap mode dan
+setiap pengaturan, tanpa ada yang ditahan. Jika Anda lebih suka membayar
+sekali, pilih **Lifetime Access** dan ketuk **Unlock Now**.
 
 ### Berapa harga Pickify?
 
-Pickify gratis untuk diunduh, dan uji coba 3 hari tidak dikenakan biaya
-apa pun. Setelah berakhir, diperlukan **satu kali pembelian dalam
-aplikasi** untuk membukanya, dan pembayaran itu adalah harga penuhnya:
-tidak ada langganan, tidak ada biaya bulanan, tidak ada pembelian kedua,
-dan tidak ada apa pun di dalam aplikasi yang dikenakan biaya tambahan
-setelahnya.
+Setelah jatah main gratis habis, Pickify memerlukan salah satu dari dua
+pembelian, dan layar langganan menampilkan kedua harganya dalam mata uang Anda
+sendiri sebelum Anda memilih:
 
-### Apakah saya akan dikenakan biaya secara otomatis saat hari-hari gratis berakhir?
+- **Annual Plan** — **Pickify Premium**, sebuah langganan tahunan. Pelanggan
+  baru yang memenuhi syarat memulai dengan uji coba gratis 7 hari, dan
+  langganan diperpanjang setahun sekali hingga Anda membatalkannya.
+- **Lifetime Access** — sebuah **pembelian satu kali saja**. Anda membayar
+  sekali, pembelian ini tidak pernah diperpanjang, dan Pickify tetap terbuka
+  untuk selamanya.
 
-Tidak. Tidak ada apa pun yang dapat mengenakan biaya kepada Anda secara
-otomatis, karena tidak ada langganan dan tidak pernah ada apa pun yang
-diatur untuk penagihan — tiga hari gratis bukanlah perjanjian penagihan,
-dan tidak ada yang perlu dibatalkan. Saat berakhir, aplikasi hanya
-menanyakan apakah Anda ingin membuka kuncinya, dan jika Anda tidak pernah
-mengetuk Unlock, Anda tidak akan pernah dikenakan biaya sedikit pun.
+Keduanya membuka hal yang persis sama — setiap mode dan setiap pengaturan — dan
+tidak ada apa pun di dalam aplikasi yang dikenakan biaya tambahan.
 
-### Bagaimana saya tahu berapa lama waktu yang tersisa?
+### Apakah saya akan dikenakan biaya saat uji coba gratis berakhir?
 
-Ketuk tombol mahkota di kanan atas layar utama. Layar pembukaan kunci
-menampilkan jumlah hari yang tersisa dan berapa biaya pembukaan kunci
-satu kali dalam mata uang Anda sendiri.
+Ya, kecuali Anda membatalkannya. Uji coba gratis 7 hari adalah awal dari
+langganan tahunan: saat uji coba berakhir, Apple menagih harga tahunan dan
+langganan diperpanjang setiap tahun setelahnya. Agar tidak dikenakan biaya,
+batalkan setidaknya 24 jam sebelum uji coba berakhir.
+
+Lifetime Access tidak memiliki uji coba gratis dan tidak ada yang perlu
+diperpanjang: Anda ditagih satu kali, saat Anda mengetuk **Unlock Now** dan
+mengonfirmasi pembelian, dan tidak pernah ditagih lagi.
+
+### Bagaimana cara membatalkan langganan saya?
+
+Buka app **Settings** (Pengaturan) di iPhone atau iPad Anda, ketuk nama Anda,
+lalu **Subscriptions** (Langganan), dan pilih Pickify. Langganan dikelola oleh
+Apple, jadi menghapus Pickify tidak membatalkan langganan. Setelah Anda
+membatalkan, Pickify tetap terbuka hingga akhir periode yang sudah Anda bayar.
+
+### Saya sudah membeli Lifetime Access
+
+Anda tetap memilikinya, baik Anda membelinya di versi ini maupun di versi
+sebelumnya. Lifetime Access membuka semuanya, tanpa langganan dan tanpa perlu
+membayar apa pun lagi. Jika Pickify meminta Anda untuk membayar, ketuk
+**Restore Purchase** di layar langganan atau di pengaturan Pickify. Siapa pun
+yang telah memulai uji coba gratis 3 hari sebelumnya juga tetap mendapatkan
+sisa dari tiga hari tersebut.
+
+### Saya berlangganan, lalu membeli Lifetime Access
+
+Membeli Lifetime Access tidak membatalkan langganan untuk Anda, karena Apple
+mengelola langganan secara terpisah. Batalkan langganan seperti yang dijelaskan
+di **Bagaimana cara membatalkan langganan saya?** di atas, agar tidak
+diperpanjang. Lifetime Access tetap membuka Pickify setelah langganan berakhir.
 
 ### Saya sudah membayar, tetapi Pickify masih terkunci
 
-Ketuk **Restore Purchase** — tombol ini ada di layar pembukaan kunci dan
-di pengaturan Pickify. Pembukaan kunci terkait dengan Akun Apple Anda,
-sehingga akan muncul kembali di perangkat mana pun yang masuk dengan akun
-yang sama, tanpa biaya tambahan.
+Ketuk **Restore Purchase** — tombol ini ada di layar langganan dan di
+pengaturan Pickify. Langganan atau Lifetime Access Anda terkait dengan Akun
+Apple Anda, sehingga akan muncul kembali di perangkat mana pun yang masuk
+dengan akun yang sama, tanpa biaya tambahan.
 
 Jika pemulihan tidak berhasil, pastikan Anda sudah masuk ke App Store
 dengan Akun Apple yang Anda gunakan untuk membeli, lalu kirim email kepada
 kami.
 
-### Saya menginstal ulang Pickify — apakah saya mendapatkan 3 hari lagi?
+### Apakah saya mendapatkan uji coba gratis lagi jika menginstal ulang?
 
-Tidak. Tiga hari dihitung sejak saat Anda mengetuk **Start 3-Day Free
-Trial**, dan awal tersebut dicatat pada Akun Apple Anda, bukan pada
-perangkat, sehingga menghapus dan menginstal ulang, atau masuk di
-perangkat lain, akan melanjutkan tiga hari yang sama alih-alih memulai
-yang baru. Jika penginstalan ulang tidak melanjutkan uji coba yang masih
-berjalan, ketuk **Restore Purchase**.
+Tidak. Uji coba gratis ditawarkan satu kali per Akun Apple, oleh Apple,
+sehingga menghapus dan menginstal ulang Pickify atau berpindah ke perangkat
+lain tidak memulai uji coba baru. Langganan yang sudah Anda miliki akan
+kembali dengan **Restore Purchase**.
 
 ### Bagaimana saya mendapatkan pengembalian dana?
 
@@ -120,9 +139,10 @@ mengeluarkan pengembalian dana sendiri. Ajukan permintaan di
 Ya. Pickify tidak memiliki server, analitik (analytics), iklan, atau SDK
 pihak ketiga. Aplikasi tidak mengirimkan daftar, hasil, pengaturan, atau
 progres hadiah Anda ke mana pun. Permainannya berfungsi secara offline.
-StoreKit berkomunikasi dengan Apple untuk menampilkan harga lokal, memulai
-uji coba gratis, dan memeriksa atau memulihkan pembukaan kunci satu kali;
-Pickify tidak menerima Akun Apple atau data pembayaran Anda. Lihat
+StoreKit berkomunikasi dengan Apple untuk menampilkan harga lokal, memulai uji
+coba gratis atau langganan, membeli Lifetime Access, dan memeriksa atau
+memulihkan pembelian; Pickify tidak menerima Akun Apple atau data pembayaran
+Anda. Lihat
 [Kebijakan Privasi](../../privacy/id/) untuk detail lengkap.
 
 ### Apakah Pickify cocok untuk anak-anak dan ruang kelas?
@@ -245,7 +265,7 @@ layar Mystery Box.
 
 ### Di mana saya melihat dan memasang apa yang telah saya menangkan?
 
-Tombol palet di layar utama membuka koleksi skin Anda; pasang skin dari
+Tombol tongkat ajaib di layar utama membuka koleksi Anda; pasang skin dari
 pemilih di dalam mode yang menggunakannya. Perayaan dan suara kemenangan
 dipilih di pengaturan Pickify, dan galerinya menunjukkan apa yang telah
 Anda menangkan dan apa yang masih terkunci.
@@ -255,8 +275,8 @@ Anda menangkan dan apa yang masih terkunci.
 Hadiah yang terbuka disimpan dalam data lokal aplikasi — tidak ada akun
 Pickify atau sinkronisasi iCloud. Menghapus aplikasi biasanya menghapusnya
 juga, meskipun iOS dapat memulihkannya saat Anda memulihkan pencadangan
-perangkat yang berisi data aplikasi Pickify. Pembukaan kunci berbayar
-terpisah: terkait dengan Akun Apple Anda dan kembali dengan **Restore
+perangkat yang berisi data aplikasi Pickify. Langganan atau Lifetime Access
+Anda terpisah: terkait dengan Akun Apple Anda dan kembali dengan **Restore
 Purchase**.
 
 ## Pengaturan dan aksesibilitas
@@ -323,7 +343,7 @@ dan permintaan fitur benar-benar dibaca.
 Pickify dilisensikan berdasarkan perjanjian lisensi standar Apple untuk
 aplikasi,
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-Pembukaan kunci dijual oleh Apple dan diatur lebih lanjut oleh
+Langganan dan Lifetime Access dijual oleh Apple dan diatur lebih lanjut oleh
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Kebijakan Privasi

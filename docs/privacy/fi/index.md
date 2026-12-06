@@ -2,16 +2,18 @@
 
 **Voimaantulopäivä:** 6. syyskuuta 2026
 
-**Viimeksi päivitetty:** 17. syyskuuta 2026
+**Viimeksi päivitetty:** 6. joulukuuta 2026
 
 ## Lyhyt versio
 
-Pickify ei kerää eikä lähetä nimiä, listoja, tuloksia, asetuksia tai pelin edistymistä,
-joita käytät sovelluksessa. Pickifyllä ei ole omaa palvelinta, analytiikkaa,
-mainontaa, seurantaa tai kolmannen osapuolen SDK:ita. Peli tapahtuu laitteellasi.
-StoreKit on yhteydessä Appleen vain aloittaakseen ilmaisen kokeilujakson sekä
-tarjotakseen ja vahvistaakseen kertaluonteisen lukituksen avaamisen, ja voit halutessasi
-poistua sovelluksesta selkeästi merkittyjen ulkoisten linkkien kautta.
+Pickify ei kerää eikä lähetä nimiä, listoja, tuloksia, asetuksia tai pelin
+edistymistä, joita käytät sovelluksessa. Pickifyllä ei ole omaa palvelinta,
+analytiikkaa, mainontaa, seurantaa tai kolmannen osapuolen SDK:ita. Peli tapahtuu
+laitteellasi. StoreKit on yhteydessä Appleen vain tarjotakseen, aloittaakseen ja
+vahvistaakseen vuositilauksen ja sen ilmaisen kokeilujakson, myydäkseen ja
+vahvistaakseen kertaostona hankittavan Lifetime Access -oikeuden sekä tunnistaakseen
+aiemmissa versioissa tehdyt ostot. Voit halutessasi poistua sovelluksesta selkeästi
+merkittyjen ulkoisten linkkien kautta.
 
 ## Keitä olemme
 
@@ -34,6 +36,7 @@ sovellusasetusten tallennustilalla. Emme koskaan vastaanota niitä.
 | Käytössä olevat ja avatut skinit, juhlinnat ja voittoäänet | Laitteellasi | Ei |
 | Mystery Boxin summat ja palkintojen edistyminen | Laitteellasi | Ei |
 | Kieli-, ulkoasu-, animaatio-, konfetti- ja haptiikka-asetukset | Laitteellasi | Ei |
+| Kuinka monta ilmaista pelikertaa olet käyttänyt | Laitteellasi | Ei |
 | Mikä tahansa muu tilakohtainen peliasetus tai kytkin, jota muutat | Laitteellasi | Ei |
 
 Sovellus ei lähetä mitään näistä tiedoista meille eikä muille yrityksille. Emme kerää,
@@ -80,23 +83,34 @@ mitään laitteeltasi eikä lähetä mitään siitä.
 
 ## Ostokset
 
-Pickify on ladattavissa ilmaiseksi, ja siihen sisältyy **3 päivän ilmainen
-kokeilujakso**, jonka aloitat itse napauttamalla sovelluksen lukituksenavausnäytöllä
-olevaa painiketta **Start 3-Day Free Trial**. Kokeilujakso on App Storen ilmainen
-tuote: se ei maksa mitään, siitä ei veloiteta mitään, eikä se ole tilauksen
-kokeilujakso. Kun kolme päivää on kulunut, yksi kertaluonteinen sovelluksen sisäinen
-osto avaa sovelluksen lukituksen pysyvästi. Tilausta ei ole, mikään ei uusiudu eikä
-mikään sovelluksen sisällä maksa myöhemmin lisää. Sekä kokeilujakson että lukituksen
-avaamisen hoitaa kokonaan **Apple** App Storen kautta, ja kumpikin jättää merkinnän
-Apple-tilillesi, jonka Apple säilyttää. StoreKit on yhteydessä Appleen hakeakseen
-lukituksen avaamisen hinnan paikallisesta kaupasta, tarkistaakseen, onko nykyisellä
-Apple-tilillä jo kokeilujakso tai lukituksen avaus, lukeakseen päivämäärän, jolloin
-kokeilujakso aloitettiin, jotta kolme päivää voidaan laskea, sekä viimeistelläkseen
-tai palauttaakseen oston. Emme koskaan vastaanota Apple-tilisi tunnuksia,
-maksutietoja, korttinumeroa tai laskutusosoitetta, emmekä ylläpidä ostopalvelinta.
-StoreKitin vastauksia käytetään laitteella päättämään, onko Pickifyn lukitus avattu,
-eikä niitä lähetetä meille. Mikään ei uusiudu eikä mistään veloiteta automaattisesti.
-Applen käsittely kuuluu sen
+Pickify on ladattavissa ilmaiseksi. Ilman ostoa voit selata kotinäyttöä ja avata tilan
+**yhteensä 5 kertaa**; käytettyjen ilmaisten pelikertojen määrä säilytetään vain
+laitteellasi. Sen jälkeen pelaaminen edellyttää jompaakumpaa kahdesta ostosta, jotka
+kumpikin avaavat kaikki tilat:
+
+- **Pickify Premium**, automaattisesti uusiutuva **vuositilaus**. Uudet tilaajat,
+  jotka ovat oikeutettuja, aloittavat **7 päivän ilmaisella kokeilujaksolla**; kun se
+  päättyy, tilaus uusiutuu tilausnäytöllä paikallisessa valuutassasi näytettyyn
+  vuosihintaan ja uusiutuu edelleen joka vuosi, kunnes peruutat sen. Voit peruuttaa
+  milloin tahansa Apple-tilisi tilausasetuksissa, vähintään 24 tuntia ennen
+  uusiutumispäivää välttääksesi seuraavan veloituksen.
+- **Lifetime Access**, yksittäinen **kertaosto** samalla näytöllä näytettyyn hintaan.
+  Se avaa Pickifyn pysyvästi, ei koskaan uusiudu, eikä siitä koskaan veloiteta
+  uudelleen.
+
+Pickifyn aiemmassa versiossa ostettu Lifetime Access on edelleen voimassa, ja
+jokainen, joka aloitti aiemman 3 päivän ilmaisen kokeilujakson, saa pitää loput niistä
+kolmesta päivästä.
+
+Kaikki ostot hoitaa kokonaan **Apple** App Storen kautta, ja jokainen niistä jättää
+merkinnän Apple-tilillesi, jonka Apple säilyttää. StoreKit on yhteydessä Appleen
+hakeakseen tilauksen ja Lifetime Access -oikeuden hinnat paikallisesta kaupasta ja
+tiedon siitä, oletko oikeutettu ilmaiseen kokeilujaksoon, tarkistaakseen, onko
+nykyisellä Apple-tilillä aktiivinen tilaus, Lifetime Access tai aiempi kokeilujakso,
+sekä viimeistelläkseen tai palauttaakseen oston. Emme koskaan vastaanota Apple-tilisi
+tunnuksia, maksutietoja, korttinumeroa tai laskutusosoitetta, emmekä ylläpidä
+ostopalvelinta. StoreKitin vastauksia käytetään laitteella päättämään, onko Pickifyn
+lukitus avattu, eikä niitä lähetetä meille. Applen käsittely kuuluu sen
 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/)
 -ilmoituksen piiriin. Ostoja säätelevät
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/)
@@ -167,6 +181,8 @@ kyseiseltä laitteelta. Pickify itse ei säilytä palvelinkopiota. iCloud- tai
 tietokonevarmuuskopiot hallitset erikseen sinä ja Apple, ja ne saattavat edelleen
 sisältää sovellustietoja; Apple selittää, miten
 [hallita iCloud-varmuuskopioita](https://support.apple.com/en-us/108922).
+Sovelluksen poistaminen ei peruuta tilausta: peruuta se Apple-tilisi
+tilausasetuksissa.
 
 Tukisähköpostit ovat erillään sovellustiedoista. Voit pyytää tukikirjeenvaihdon
 poistamista yllä kuvatulla tavalla, mikäli emme ole velvollisia säilyttämään sitä

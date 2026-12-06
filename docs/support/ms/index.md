@@ -1,14 +1,14 @@
 # Sokongan Pickify
 
-**Kemaskini terakhir:** 17 September 2026
+**Kemaskini terakhir:** 6 Disember 2026
 
 Pickify ialah alat rawak (randomizer) peribadi untuk iPhone dan iPad dengan 18 cara
 untuk memilih nama, membahagikan pasukan, bermain permainan pantas, atau membuat
 keputusan. Permainannya berjalan pada peranti anda, tanpa akaun Pickify, pelayan
 yang dikendalikan pembangun, pengiklanan, analitik, atau penjejakan. Sambungan
 internet hanya digunakan apabila perkhidmatan Apple diperlukan untuk memulakan
-percubaan percuma atau membeli pembukaan kunci sekali sahaja, dan apabila anda
-memilih untuk membuka pautan luaran.
+percubaan percuma, melanggan, membeli Lifetime Access, atau memulihkan pembelian,
+dan apabila anda memilih untuk membuka pautan luaran.
 
 <a id="contact"></a>
 
@@ -46,62 +46,83 @@ dan dalam kesemua empat orientasi pada iPad.
 
 ### Perlukah saya membayar sebelum boleh mencuba Pickify?
 
-Tidak. Pickify percuma untuk dimuat turun dan datang dengan **3 hari percuma** —
-tetapi ia tidak bermula dengan sendirinya. Perkara pertama yang dipaparkan oleh
-aplikasi ialah skrin pembukaan kunci dengan butang **Start 3-Day Free Trial**.
-Ketik butang tersebut dan keseluruhan aplikasi terbuka: setiap mod dan setiap
-tetapan, tiada apa-apa ditahan. Percubaan ini adalah item percuma di App Store,
-jadi ia tidak memerlukan bayaran dan tiada kad terlibat.
+Tidak. Pickify percuma untuk dimuat turun, dan anda boleh membuka mod **5 kali**
+tanpa membayar apa-apa. Skrin langganan muncul apabila aplikasi dibuka; ketik **X**
+di sudut kanan atasnya untuk menutupnya dan melihat-lihat skrin utama. Setiap kali
+anda membuka mod, satu main percuma digunakan — bermain lebih banyak pusingan dalam
+mod itu tidak dikenakan bayaran tambahan. Apabila kesemua 5 telah digunakan, membuka
+mod akan memaparkan skrin langganan semula.
 
-Skrin pertama itu adalah pintu utama dan bukannya iklan yang boleh anda tolak —
-tiada versi percuma yang dikurangkan di sebaliknya — dan ia memberitahu anda
-berapa lama percubaan berlangsung dan berapa kos pembukaan kunci sekali sahaja
-sebelum anda bermula. Jika anda sudah membeli Pickify, ketik **Restore Purchase**
-pada skrin yang sama sebaliknya.
-
-Apabila tiga hari tamat, skrin pembukaan kunci muncul semula, dan aplikasi terbuka
-semula sebaik sahaja anda membuka kuncinya.
+Pada skrin itu, pelanggan baharu yang layak boleh mengetik **Start 7-Day Free
+Trial** untuk seminggu menggunakan keseluruhan aplikasi: setiap mod dan setiap
+tetapan, tiada apa-apa ditahan. Jika anda lebih suka membayar sekali, pilih
+**Lifetime Access** dan ketik **Unlock Now**.
 
 ### Berapakah kos Pickify?
 
-Pickify percuma untuk dimuat turun, dan percubaan 3 hari tidak memerlukan bayaran.
-Selepas tamat, ia memerlukan **satu pembelian dalam aplikasi sekali sahaja** untuk
-membuka kunci, dan bayaran itu adalah keseluruhan harga: tiada langganan, tiada
-yuran bulanan, tiada pembelian kedua, dan tiada apa-apa dalam aplikasi yang
-dikenakan bayaran tambahan selepas itu.
+Selepas main percuma habis, Pickify memerlukan salah satu daripada dua pembelian,
+dan skrin langganan memaparkan kedua-dua harga dalam mata wang anda sendiri sebelum
+anda memilih:
 
-### Adakah saya akan dikenakan bayaran secara automatik apabila hari percuma tamat?
+- **Annual Plan** — **Pickify Premium**, iaitu langganan tahunan. Pelanggan baharu
+  yang layak bermula dengan percubaan percuma 7 hari, dan ia diperbaharui sekali
+  setahun sehingga anda membatalkannya.
+- **Lifetime Access** — **satu pembelian sekali sahaja**. Anda membayar sekali, ia
+  tidak sekali-kali diperbaharui, dan Pickify kekal dibuka kunci untuk selamanya.
 
-Tidak. Tiada apa-apa yang boleh mengenakan bayaran secara automatik kepada anda,
-kerana tiada langganan dan tiada apa-apa yang pernah disediakan untuk pengebilan
-— tiga hari percuma bukan susunan pengebilan, dan tiada apa-apa untuk dibatalkan.
-Apabila ia tamat, aplikasi hanya bertanya sama ada anda mahu membuka kuncinya, dan
-jika anda tidak pernah mengetik Unlock, anda tidak sekali-kali dikenakan bayaran
-walau sesen pun.
+Kedua-duanya membuka kunci perkara yang sama sepenuhnya — setiap mod dan setiap
+tetapan — dan tiada apa-apa dalam aplikasi yang dikenakan bayaran tambahan.
 
-### Bagaimana saya tahu berapa banyak masa yang tinggal?
+### Adakah saya akan dikenakan bayaran apabila percubaan percuma tamat?
 
-Ketik butang mahkota di sudut kanan atas skrin utama. Skrin pembukaan kunci
-menunjukkan baki hari anda dan kos pembukaan kunci sekali sahaja dalam mata wang
-anda sendiri.
+Ya, melainkan anda membatalkannya. Percubaan percuma 7 hari ialah permulaan
+langganan tahunan: apabila ia tamat, Apple mengenakan caj harga tahunan dan
+langganan diperbaharui setiap tahun selepas itu. Untuk mengelakkan caj, batalkan
+sekurang-kurangnya 24 jam sebelum percubaan tamat.
+
+Lifetime Access tidak mempunyai percubaan percuma dan tiada apa-apa untuk
+diperbaharui: anda dicaj sekali, apabila anda mengetik **Unlock Now** dan
+mengesahkan pembelian, dan tidak sekali-kali lagi.
+
+### Bagaimana saya membatalkan langganan saya?
+
+Buka aplikasi **Tetapan** pada iPhone atau iPad anda, ketik nama anda, kemudian
+**Langganan**, dan pilih Pickify. Langganan diuruskan oleh Apple, jadi memadam
+Pickify tidak membatalkan langganan. Selepas anda membatalkannya, Pickify kekal
+dibuka kunci sehingga akhir tempoh yang telah anda bayar.
+
+### Saya sudah membeli Lifetime Access
+
+Anda mengekalkannya, sama ada anda membelinya dalam versi ini atau versi terdahulu.
+Lifetime Access membuka kunci segala-galanya, tanpa langganan dan tiada apa-apa lagi
+untuk dibayar. Jika Pickify meminta anda membayar, ketik **Restore Purchase** pada
+skrin langganan atau dalam tetapan Pickify. Sesiapa yang telah memulakan percubaan
+percuma 3 hari terdahulu juga mengekalkan baki tiga hari tersebut.
+
+### Saya melanggan, kemudian membeli Lifetime Access
+
+Membeli Lifetime Access tidak membatalkan langganan untuk anda, kerana Apple
+menguruskan langganan secara berasingan. Batalkan langganan seperti yang diterangkan
+dalam **Bagaimana saya membatalkan langganan saya?** di atas, supaya ia tidak
+diperbaharui. Lifetime Access mengekalkan Pickify dibuka kunci selepas langganan
+tamat.
 
 ### Saya sudah membayar tetapi Pickify masih berkunci
 
-Ketik **Restore Purchase** — ia terdapat pada skrin pembukaan kunci, dan dalam
-tetapan Pickify. Pembukaan kunci terikat kepada Akaun Apple anda, jadi ia kembali
-pada mana-mana peranti yang dilog masuk dengan akaun yang sama, tanpa kos
+Ketik **Restore Purchase** — ia terdapat pada skrin langganan, dan dalam tetapan
+Pickify. Langganan atau Lifetime Access anda terikat kepada Akaun Apple anda, jadi
+ia kembali pada mana-mana peranti yang dilog masuk dengan akaun yang sama, tanpa kos
 tambahan.
 
 Jika pemulihan tidak berfungsi, pastikan anda telah log masuk ke App Store dengan
 Akaun Apple yang anda gunakan untuk membeli, kemudian hantar e-mel kepada kami.
 
-### Saya memasang semula Pickify — adakah saya mendapat 3 hari lagi?
+### Adakah saya mendapat percubaan percuma sekali lagi jika saya memasang semula?
 
-Tidak. Tiga hari bermula dari saat anda mengetik **Start 3-Day Free Trial**, dan
-permulaan ini direkodkan pada Akaun Apple anda dan bukan pada peranti — jadi
-memadam dan memasang semula, atau log masuk pada peranti lain, meneruskan tiga
-hari yang sama dan bukannya memulakan yang baharu. Jika pemasangan semula tidak
-meneruskan percubaan yang masih berjalan, ketik **Restore Purchase**.
+Tidak. Percubaan percuma ditawarkan sekali bagi setiap Akaun Apple, oleh Apple, jadi
+memadam dan memasang semula Pickify atau berpindah ke peranti lain tidak memulakan
+percubaan baharu. Langganan yang sudah anda miliki kembali dengan **Restore
+Purchase**.
 
 ### Bagaimana saya mendapatkan bayaran balik?
 
@@ -114,9 +135,9 @@ bayaran balik sendiri. Buat permintaan di
 Ya. Pickify tidak mempunyai pelayan, analitik, iklan, atau SDK pihak ketiga. Ia
 tidak menghantar senarai, keputusan, tetapan, atau kemajuan hadiah anda ke
 mana-mana. Permainannya berfungsi secara luar talian. StoreKit berkomunikasi
-dengan Apple untuk memaparkan harga tempatan, memulakan percubaan percuma, dan
-menyemak atau memulihkan pembukaan kunci sekali sahaja; Pickify tidak menerima
-Akaun Apple atau butiran pembayaran anda. Lihat
+dengan Apple untuk memaparkan harga tempatan, memulakan percubaan percuma atau
+langganan, membeli Lifetime Access, dan menyemak atau memulihkan pembelian; Pickify
+tidak menerima Akaun Apple atau butiran pembayaran anda. Lihat
 [Dasar Privasi](../../privacy/ms/) untuk butiran lengkap.
 
 ### Adakah Pickify sesuai untuk kanak-kanak dan bilik darjah?
@@ -234,7 +255,7 @@ peluang pada skrin Mystery Box.
 
 ### Di manakah saya melihat dan memakai apa yang saya menangi?
 
-Butang palet pada skrin utama membuka koleksi skin anda; pakai skin daripada
+Butang tongkat sakti pada skrin utama membuka koleksi anda; pakai skin daripada
 pemilih dalam mod yang memakainya. Sambutan dan bunyi kemenangan dipilih dalam
 tetapan Pickify, dan galeri mereka menunjukkan apa yang anda telah menangi dan
 apa yang masih berkunci.
@@ -244,8 +265,9 @@ apa yang masih berkunci.
 Hadiah yang dibuka kunci disimpan dalam data tempatan aplikasi — tiada akaun
 Pickify atau penyegerakan iCloud. Memadam aplikasi biasanya mengalih keluarnya,
 walaupun iOS mungkin memulihkannya apabila anda memulihkan sandaran peranti yang
-mengandungi data aplikasi Pickify. Pembukaan kunci berbayar adalah berasingan: ia
-terikat kepada Akaun Apple anda dan kembali dengan **Restore Purchase**.
+mengandungi data aplikasi Pickify. Langganan atau Lifetime Access anda adalah
+berasingan: ia terikat kepada Akaun Apple anda dan kembali dengan **Restore
+Purchase**.
 
 ## Tetapan dan kebolehcapaian
 
@@ -307,7 +329,7 @@ berguna, dan permintaan ciri sememangnya dibaca.
 
 Pickify dilesenkan di bawah perjanjian lesen standard Apple untuk aplikasi,
 [Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-Pembukaan kunci dijual oleh Apple dan ditadbir tambahan pula oleh
+Langganan dan Lifetime Access dijual oleh Apple dan ditadbir tambahan pula oleh
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Dasar Privasi

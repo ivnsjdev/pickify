@@ -2,7 +2,7 @@
 
 **Tanggal berlaku:** 6 September 2026
 
-**Terakhir diperbarui:** 17 September 2026
+**Terakhir diperbarui:** 6 Desember 2026
 
 ## Versi singkat
 
@@ -10,9 +10,11 @@ Pickify tidak mengumpulkan atau mengirimkan nama, daftar, hasil, pengaturan,
 atau progres permainan yang Anda gunakan dalam aplikasi. Tidak ada server
 Pickify, analitik (analytics), iklan, pelacakan, atau SDK pihak ketiga.
 Permainan berlangsung di perangkat Anda. StoreKit berkomunikasi dengan Apple
-hanya untuk memulai uji coba gratis serta menyediakan dan memverifikasi
-pembukaan kunci satu kali, dan Anda dapat memilih untuk keluar dari aplikasi
-melalui tautan eksternal yang diberi label dengan jelas.
+hanya untuk menawarkan, memulai, dan memverifikasi langganan tahunan beserta
+uji coba gratisnya, untuk menjual dan memverifikasi pembelian satu kali
+Lifetime Access, serta untuk mengenali pembelian yang dilakukan di versi
+sebelumnya. Anda dapat memilih untuk keluar dari aplikasi melalui tautan
+eksternal yang diberi label dengan jelas.
 
 ## Siapa kami
 
@@ -36,6 +38,7 @@ standar iOS. Kami tidak pernah menerimanya.
 | Skin yang dipasang dan terbuka, perayaan, dan suara kemenangan | Di perangkat Anda | Tidak |
 | Total Mystery Box dan progres hadiah | Di perangkat Anda | Tidak |
 | Preferensi bahasa, tampilan, animasi, confetti, dan getaran | Di perangkat Anda | Tidak |
+| Berapa banyak jatah main gratis yang telah Anda gunakan | Di perangkat Anda | Tidak |
 | Pengaturan atau sakelar permainan per mode lainnya yang Anda ubah | Di perangkat Anda | Tidak |
 
 Aplikasi tidak mengirimkan informasi apa pun ini kepada kami atau perusahaan
@@ -88,26 +91,38 @@ darinya.
 
 ## Pembelian
 
-Pickify gratis untuk diunduh dan menyertakan **uji coba gratis 3 hari** yang
-Anda mulai sendiri, dengan mengetuk **Start 3-Day Free Trial** di layar
-pembukaan kunci aplikasi. Uji coba ini adalah item gratis di App Store:
-tidak ada biaya apa pun, tidak ada yang dikenakan biaya untuknya, dan ini
-bukan uji coba langganan. Setelah tiga hari berakhir, satu kali pembelian
-dalam aplikasi akan membuka kunci aplikasi secara permanen. Tidak ada
-langganan, tidak ada yang diperbarui secara otomatis, dan tidak ada apa pun
-di dalam aplikasi yang dikenakan biaya tambahan setelahnya. Baik uji coba
-maupun pembukaan kunci ditangani sepenuhnya oleh **Apple** melalui App
-Store, dan masing-masing meninggalkan catatan di Akun Apple Anda yang
-disimpan oleh Apple. StoreKit berkomunikasi dengan Apple untuk mengambil
-harga pembukaan kunci sesuai toko lokal Anda, memeriksa apakah Akun Apple
-saat ini sudah memiliki uji coba atau pembukaan kunci, membaca tanggal
-dimulainya uji coba agar tiga hari dapat dihitung, dan menyelesaikan atau
-memulihkan pembelian. Kami tidak pernah menerima kredensial Akun Apple,
-detail pembayaran, nomor kartu, atau alamat penagihan Anda, dan kami tidak
-mengoperasikan server pembelian apa pun. Jawaban StoreKit digunakan di
-perangkat untuk menentukan apakah Pickify sudah dibuka kuncinya dan tidak
-dikirimkan kepada kami. Tidak ada yang diperbarui secara otomatis dan
-tidak ada yang ditagih secara otomatis. Pemrosesan oleh Apple dicakup oleh
+Pickify gratis untuk diunduh. Tanpa pembelian, Anda dapat menjelajahi layar
+utama dan membuka mode **sebanyak 5 kali secara total**; jumlah jatah main
+gratis yang telah digunakan hanya disimpan di perangkat Anda. Setelah itu,
+untuk bermain diperlukan salah satu dari dua pembelian, yang keduanya membuka
+semua mode:
+
+- **Pickify Premium**, sebuah **langganan tahunan** yang diperpanjang secara
+  otomatis. Pelanggan baru yang memenuhi syarat memulai dengan **uji coba
+  gratis 7 hari**; saat uji coba berakhir, langganan diperpanjang dengan harga
+  tahunan yang ditampilkan di layar langganan dalam mata uang lokal Anda, dan
+  terus diperpanjang setiap tahun hingga Anda membatalkannya. Anda dapat
+  membatalkan kapan saja di pengaturan langganan Akun Apple Anda, setidaknya
+  24 jam sebelum tanggal perpanjangan untuk menghindari tagihan berikutnya.
+- **Lifetime Access**, sebuah **pembelian satu kali** dengan harga yang
+  ditampilkan di layar yang sama. Pembelian ini membuka Pickify secara
+  permanen, tidak pernah diperpanjang, dan tidak pernah ditagih lagi.
+
+Lifetime Access yang dibeli di versi Pickify sebelumnya tetap berlaku, dan
+siapa pun yang telah memulai uji coba gratis 3 hari sebelumnya tetap
+mendapatkan sisa dari tiga hari tersebut.
+
+Semua pembelian ditangani sepenuhnya oleh **Apple** melalui App Store, dan
+masing-masing meninggalkan catatan di Akun Apple Anda yang disimpan oleh
+Apple. StoreKit berkomunikasi dengan Apple untuk mengambil harga langganan dan
+Lifetime Access sesuai toko lokal Anda dan apakah Anda memenuhi syarat untuk
+uji coba gratis, memeriksa apakah Akun Apple saat ini memiliki langganan aktif, Lifetime
+Access, atau uji coba sebelumnya, dan menyelesaikan atau memulihkan pembelian.
+Kami tidak pernah menerima kredensial Akun Apple, detail pembayaran, nomor
+kartu, atau alamat penagihan Anda, dan kami tidak mengoperasikan server
+pembelian apa pun. Jawaban StoreKit digunakan di perangkat untuk menentukan
+apakah Pickify sudah dibuka kuncinya dan tidak dikirimkan kepada kami.
+Pemrosesan oleh Apple dicakup oleh
 pemberitahuan
 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/)
 mereka. Pembelian diatur oleh
@@ -186,6 +201,8 @@ apa pun di server. Pencadangan iCloud atau komputer dikontrol secara
 terpisah oleh Anda dan Apple dan mungkin masih berisi data aplikasi; Apple
 menjelaskan cara
 [mengelola pencadangan iCloud](https://support.apple.com/en-us/108922).
+Menghapus aplikasi tidak membatalkan langganan: batalkan langganan di pengaturan
+langganan Akun Apple Anda.
 
 Email dukungan terpisah dari data aplikasi. Anda dapat meminta penghapusan
 korespondensi dukungan seperti yang dijelaskan di atas, dengan tunduk pada

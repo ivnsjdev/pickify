@@ -2,11 +2,11 @@
 
 **Wirksam ab:** 6. September 2026
 
-**Zuletzt aktualisiert:** 17. September 2026
+**Zuletzt aktualisiert:** 6. Dezember 2026
 
 ## Kurzfassung
 
-Pickify sammelt oder überträgt keine Namen, Listen, Ergebnisse, Einstellungen oder den Spielfortschritt, die Sie in der App verwenden. Es gibt keinen Pickify-Server, keine Analyse-, Werbe- oder Tracking-Dienste und keine Drittanbieter-SDKs. Das Spielgeschehen findet auf Ihrem Gerät statt. StoreKit kommuniziert nur mit Apple, um die kostenlose Testphase zu starten und die einmalige Freischaltung bereitzustellen und zu überprüfen, und Sie können die App über deutlich gekennzeichnete externe Links jederzeit verlassen.
+Pickify sammelt oder überträgt keine Namen, Listen, Ergebnisse, Einstellungen oder den Spielfortschritt, die Sie in der App verwenden. Es gibt keinen Pickify-Server, keine Analyse-, Werbe- oder Tracking-Dienste und keine Drittanbieter-SDKs. Das Spielgeschehen findet auf Ihrem Gerät statt. StoreKit kommuniziert nur mit Apple, um das Jahresabo und seine kostenlose Testphase anzubieten, zu starten und zu überprüfen, um Lifetime Access als einmaligen Kauf zu verkaufen und zu überprüfen und um Käufe aus früheren Versionen zu erkennen. Sie können die App über deutlich gekennzeichnete externe Links jederzeit verlassen.
 
 ## Wer wir sind
 
@@ -30,6 +30,7 @@ erhalten sie niemals.
 | Ausgerüstete und freigeschaltete Skins, Feiereffekte und Gewinn-Sounds | Auf Ihrem Gerät | Nein |
 | Mystery-Box-Gesamtzahlen und Preisfortschritt | Auf Ihrem Gerät | Nein |
 | Sprach-, Erscheinungsbild-, Animations-, Konfetti- und Vibrationseinstellungen | Auf Ihrem Gerät | Nein |
+| Wie viele der kostenlosen Spielstarts Sie bereits genutzt haben | Auf Ihrem Gerät | Nein |
 | Jede andere modusspezifische Spieleinstellung oder Option, die Sie ändern | Auf Ihrem Gerät | Nein |
 
 Die App überträgt keine dieser Informationen an uns oder an ein anderes Unternehmen. Wir
@@ -77,24 +78,35 @@ liest etwas von Ihrem Gerät oder sendet etwas davon.
 
 ## Käufe
 
-Pickify kann kostenlos heruntergeladen werden und beinhaltet eine **3-tägige kostenlose
-Testphase**, die Sie selbst starten, indem Sie auf dem Freischaltbildschirm der App auf
-**Start 3-Day Free Trial** tippen. Die Testphase ist ein kostenloser Artikel im App Store:
-Sie kostet nichts, es wird nichts dafür berechnet, und es handelt sich nicht um eine
-Abonnement-Testphase. Nach Ablauf der drei Tage schaltet ein einziger einmaliger In-App-Kauf
-die App dauerhaft frei. Es gibt kein Abonnement, nichts verlängert sich automatisch, und
-nichts innerhalb der App kostet danach zusätzlich. Sowohl die Testphase als auch die
-Freischaltung werden vollständig von **Apple** über den App Store abgewickelt, und jede
+Pickify kann kostenlos heruntergeladen werden. Ohne Kauf können Sie den Startbildschirm
+durchsehen und **insgesamt 5 Mal** einen Modus öffnen; die Anzahl der genutzten kostenlosen
+Spielstarts wird nur auf Ihrem Gerät gespeichert. Danach ist zum Spielen einer von zwei
+Käufen erforderlich, die beide jeden Modus freischalten:
+
+- **Pickify Premium**, ein sich automatisch verlängerndes **Jahresabo**. Berechtigte
+  Neuabonnenten beginnen mit einer **7-tägigen kostenlosen Testphase**; nach deren Ende
+  verlängert sich das Abo zum Jahrespreis, der auf dem Abo-Bildschirm in Ihrer Landeswährung
+  angezeigt wird, und verlängert sich weiterhin jedes Jahr, bis Sie kündigen. Sie können
+  jederzeit in den Abo-Einstellungen Ihres Apple Accounts kündigen, mindestens 24 Stunden vor
+  dem Verlängerungsdatum, um die nächste Abbuchung zu vermeiden.
+- **Lifetime Access**, ein **einmaliger Kauf** zu dem Preis, der auf demselben Bildschirm
+  angezeigt wird. Er schaltet Pickify dauerhaft frei, verlängert sich nie und wird nie wieder
+  berechnet.
+
+In einer früheren Version von Pickify gekaufter Lifetime Access zählt weiterhin, und wer die
+frühere kostenlose 3-tägige Testphase gestartet hat, behält den Rest dieser drei Tage.
+
+Alle Käufe werden vollständig von **Apple** über den App Store abgewickelt, und jeder
 hinterlässt einen Eintrag in Ihrem Apple Account, den Apple aufbewahrt. StoreKit
-kommuniziert mit Apple, um den Storefront-Preis der Freischaltung abzurufen, zu prüfen, ob
-der aktuelle Apple Account bereits die Testphase oder die Freischaltung besitzt, das
-Startdatum der Testphase zu lesen, damit die drei Tage gezählt werden können, und um einen
-Kauf abzuschließen oder wiederherzustellen. Wir erhalten niemals Ihre
+kommuniziert mit Apple, um die Storefront-Preise des Abos und von Lifetime Access abzurufen
+und festzustellen, ob Sie
+für die kostenlose Testphase berechtigt sind, um zu prüfen, ob der aktuelle Apple Account ein
+aktives Abo, Lifetime Access oder die frühere Testphase besitzt, und um einen Kauf
+abzuschließen oder wiederherzustellen. Wir erhalten niemals Ihre
 Apple-Account-Zugangsdaten, Zahlungsdetails, Kartennummer oder Rechnungsadresse, und wir
 betreiben keinen Kaufserver. Die StoreKit-Antworten werden auf dem Gerät verwendet, um zu
-entscheiden, ob Pickify freigeschaltet ist, und werden nicht an uns gesendet. Nichts
-verlängert sich automatisch, und nichts wird automatisch berechnet. Apples Verarbeitung
-unterliegt dem Hinweis
+entscheiden, ob Pickify freigeschaltet ist, und werden nicht an uns gesendet. Apples
+Verarbeitung unterliegt dem Hinweis
 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/).
 Käufe unterliegen den
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/),
@@ -163,6 +175,8 @@ diesem Gerät entfernt. Pickify selbst bewahrt keine Serverkopie auf. iCloud- od
 Computer-Geräte-Backups werden separat von Ihnen und Apple gesteuert und können weiterhin
 App-Daten enthalten; Apple erklärt, wie Sie
 [iCloud-Backups verwalten](https://support.apple.com/en-us/108922).
+Das Löschen der App kündigt kein Abo: Kündigen Sie es in den Abo-Einstellungen Ihres
+Apple Accounts.
 
 Support-E-Mails sind von App-Daten getrennt. Sie können die Löschung von
 Support-Korrespondenz wie oben beschrieben beantragen, vorbehaltlich etwaiger Informationen,

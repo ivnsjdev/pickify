@@ -2,7 +2,7 @@
 
 **Ngày có hiệu lực:** 6 tháng 9 năm 2026
 
-**Cập nhật lần cuối:** 17 tháng 9 năm 2026
+**Cập nhật lần cuối:** 6 tháng 12 năm 2026
 
 ## Phiên bản ngắn gọn
 
@@ -10,9 +10,10 @@ Pickify không thu thập hay truyền tải tên, danh sách, kết quả, cài
 tiến trình chơi mà bạn sử dụng trong ứng dụng. Không có máy chủ Pickify,
 không có phân tích (analytics), quảng cáo, theo dõi hay SDK của bên thứ ba
 nào. Trò chơi diễn ra trên thiết bị của bạn. StoreKit chỉ liên lạc với Apple
-để bắt đầu bản dùng thử miễn phí và để cung cấp cũng như xác minh lượt mở
-khóa một lần, và bạn có thể chọn rời khỏi ứng dụng thông qua các liên kết
-bên ngoài được ghi nhãn rõ ràng.
+để cung cấp, bắt đầu và xác minh gói đăng ký theo năm cùng bản dùng thử miễn
+phí của gói, để bán và xác minh giao dịch mua Lifetime Access một lần, và để
+nhận diện các giao dịch mua đã thực hiện trong các phiên bản trước. Bạn có
+thể chọn rời khỏi ứng dụng thông qua các liên kết bên ngoài được ghi nhãn rõ ràng.
 
 ## Chúng tôi là ai
 
@@ -36,6 +37,7 @@ chuẩn của iOS. Chúng tôi không bao giờ nhận được thông tin đó.
 | Skin đã trang bị và mở khóa, hiệu ứng ăn mừng và âm thanh chiến thắng | Trên thiết bị của bạn | Không |
 | Tổng số Mystery Box và tiến trình phần thưởng | Trên thiết bị của bạn | Không |
 | Tùy chọn ngôn ngữ, giao diện, hoạt ảnh, hiệu ứng confetti và rung | Trên thiết bị của bạn | Không |
+| Số lượt chơi miễn phí bạn đã dùng | Trên thiết bị của bạn | Không |
 | Bất kỳ cài đặt hoặc công tắc trò chơi nào khác theo từng chế độ mà bạn thay đổi | Trên thiết bị của bạn | Không |
 
 Ứng dụng không truyền bất kỳ thông tin nào trong số này cho chúng tôi hay
@@ -87,24 +89,37 @@ bạn hay gửi bất cứ điều gì từ đó.
 
 ## Mua hàng
 
-Pickify miễn phí tải xuống và bao gồm **bản dùng thử miễn phí 3 ngày** mà
-chính bạn bắt đầu, bằng cách nhấn **Start 3-Day Free Trial** trên màn hình
-mở khóa của ứng dụng. Bản dùng thử là một mục miễn phí trên App Store:
-không tốn phí gì, không có khoản phí nào bị tính cho nó, và đây không phải
-là bản dùng thử của gói đăng ký. Khi ba ngày kết thúc, một lượt mua trong
-ứng dụng một lần duy nhất sẽ mở khóa ứng dụng vĩnh viễn. Không có gói đăng
-ký, không có gì gia hạn, và không có gì trong ứng dụng tốn thêm phí sau đó.
-Cả bản dùng thử và lượt mở khóa đều được **Apple** xử lý hoàn toàn thông
-qua App Store, và mỗi lượt đều để lại một bản ghi trên Tài khoản Apple của
-bạn mà Apple lưu giữ. StoreKit liên lạc với Apple để lấy giá mở khóa theo
-khu vực cửa hàng của bạn, kiểm tra xem Tài khoản Apple hiện tại đã có bản
-dùng thử hoặc lượt mở khóa hay chưa, đọc ngày bắt đầu bản dùng thử để có
-thể đếm ba ngày, và hoàn tất hoặc khôi phục một giao dịch mua. Chúng tôi
-không bao giờ nhận được thông tin đăng nhập Tài khoản Apple, chi tiết thanh
-toán, số thẻ hay địa chỉ thanh toán của bạn, và chúng tôi không vận hành
-bất kỳ máy chủ mua hàng nào. Các phản hồi của StoreKit được sử dụng trên
-thiết bị để quyết định liệu Pickify đã được mở khóa hay chưa và không được
-gửi cho chúng tôi. Không có gì gia hạn và không có gì bị tính phí tự động.
+Pickify miễn phí tải xuống. Khi chưa mua gì, bạn có thể xem màn hình chính
+và mở một chế độ **tổng cộng 5 lần**; số lượt chơi miễn phí đã dùng chỉ được
+lưu trên thiết bị của bạn. Sau đó, để chơi bạn cần một trong hai giao dịch
+mua, cả hai đều mở khóa mọi chế độ:
+
+- **Pickify Premium**, một **gói đăng ký theo năm** tự động gia hạn. Người
+  đăng ký mới đủ điều kiện sẽ bắt đầu với **bản dùng thử miễn phí 7 ngày**;
+  khi bản dùng thử kết thúc, gói đăng ký sẽ gia hạn với mức giá theo năm
+  hiển thị trên màn hình đăng ký bằng đơn vị tiền tệ địa phương của bạn, và
+  tiếp tục gia hạn mỗi năm cho đến khi bạn hủy. Bạn có thể hủy bất cứ lúc
+  nào trong phần cài đặt đăng ký của Tài khoản Apple, ít nhất 24 giờ trước
+  ngày gia hạn để tránh lần tính phí tiếp theo.
+- **Lifetime Access**, một **giao dịch mua một lần** duy nhất với mức giá
+  hiển thị trên cùng màn hình đó. Gói này mở khóa Pickify vĩnh viễn, không
+  bao giờ gia hạn và không bao giờ bị tính phí lại.
+
+Lifetime Access đã mua trong một phiên bản Pickify trước đây vẫn có hiệu
+lực, và bất kỳ ai đã bắt đầu bản dùng thử miễn phí 3 ngày trước đây vẫn giữ
+phần còn lại của ba ngày đó.
+
+Mọi giao dịch mua đều được **Apple** xử lý hoàn toàn thông qua App Store, và
+mỗi giao dịch đều để lại một bản ghi trên Tài khoản Apple của bạn mà Apple
+lưu giữ. StoreKit liên lạc với Apple để lấy giá của gói đăng ký và Lifetime
+Access theo khu vực cửa hàng của bạn và xem bạn có đủ điều kiện nhận bản
+dùng thử miễn phí hay không, kiểm tra xem Tài khoản Apple hiện tại có gói
+đăng ký đang hoạt động, Lifetime Access hoặc bản dùng thử trước đây hay
+không, và hoàn tất hoặc khôi phục một giao dịch mua. Chúng tôi không bao giờ
+nhận được thông tin đăng nhập Tài khoản Apple, chi tiết thanh toán, số thẻ
+hay địa chỉ thanh toán của bạn, và chúng tôi không vận hành bất kỳ máy chủ
+mua hàng nào. Các phản hồi của StoreKit được sử dụng trên thiết bị để quyết
+định liệu Pickify đã được mở khóa hay chưa và không được gửi cho chúng tôi.
 Việc xử lý của Apple được quy định trong thông báo
 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/)
 của họ. Việc mua hàng được điều chỉnh bởi
@@ -182,6 +197,8 @@ giữ bất kỳ bản sao nào trên máy chủ. Các bản sao lưu iCloud ho�
 được bạn và Apple kiểm soát riêng và vẫn có thể chứa dữ liệu ứng dụng;
 Apple giải thích cách
 [quản lý bản sao lưu iCloud](https://support.apple.com/en-us/108922).
+Việc xóa ứng dụng không hủy gói đăng ký: hãy hủy gói trong phần cài đặt
+đăng ký của Tài khoản Apple.
 
 Email hỗ trợ tách biệt với dữ liệu ứng dụng. Bạn có thể yêu cầu xóa thư từ
 hỗ trợ như đã mô tả ở trên, tùy thuộc vào bất kỳ thông tin nào chúng tôi

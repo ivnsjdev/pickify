@@ -2,7 +2,7 @@
 
 **Date d'entrée en vigueur :** 6 septembre 2026
 
-**Dernière mise à jour :** 17 septembre 2026
+**Dernière mise à jour :** 6 décembre 2026
 
 ## En bref
 
@@ -10,9 +10,10 @@ Pickify ne collecte ni ne transmet les noms, listes, résultats, paramètres ou
 progression de jeu que vous utilisez dans l'application. Il n'existe aucun
 serveur Pickify, aucun outil d'analyse, de publicité, de suivi ou de SDK tiers.
 Le jeu se déroule sur votre appareil. StoreKit communique avec Apple uniquement
-pour démarrer l'essai gratuit et pour fournir et vérifier le déverrouillage à
-usage unique, et vous pouvez choisir de quitter l'application via des liens
-externes clairement identifiés.
+pour proposer, démarrer et vérifier l'abonnement annuel et son essai gratuit,
+pour vendre et vérifier l'achat unique de Lifetime Access, et pour reconnaître
+les achats effectués dans des versions antérieures. Vous pouvez choisir de
+quitter l'application via des liens externes clairement identifiés.
 
 ## Qui nous sommes
 
@@ -36,6 +37,7 @@ des préférences d'application d'iOS. Nous ne les recevons jamais.
 | Skins équipés et déverrouillés, célébrations et sons de victoire | Sur votre appareil | Non |
 | Totaux de Mystery Box et progression des prix | Sur votre appareil | Non |
 | Préférences de langue, d'apparence, d'animation, de confettis et de vibrations | Sur votre appareil | Non |
+| Nombre de parties gratuites que vous avez utilisées | Sur votre appareil | Non |
 | Tout autre réglage ou interrupteur de jeu propre à un mode que vous modifiez | Sur votre appareil | Non |
 
 L'application ne transmet aucune de ces informations à nous ni à une autre
@@ -89,25 +91,38 @@ ni n'envoie quoi que ce soit depuis celui-ci.
 
 ## Achats
 
-Pickify est gratuite au téléchargement et comprend un **essai gratuit de 3
-jours** que vous démarrez vous-même, en appuyant sur **Start 3-Day Free Trial**
-sur l'écran de déverrouillage de l'application. L'essai est un article gratuit
-sur l'App Store : il ne coûte rien, rien ne vous est facturé pour celui-ci, et
-il ne s'agit pas d'un essai d'abonnement. Une fois les trois jours écoulés, un
-unique achat intégré ponctuel déverrouille l'application de façon permanente.
-Il n'y a pas d'abonnement, rien ne se renouvelle, et rien dans l'application ne
-coûte davantage par la suite. L'essai comme le déverrouillage sont entièrement
-gérés par **Apple** via l'App Store, et chacun laisse une trace sur votre compte
-Apple que Apple conserve. StoreKit communique avec Apple pour récupérer le prix
-du déverrouillage sur votre marché local, vérifier si le compte Apple actuel
-dispose déjà de l'essai ou du déverrouillage, lire la date à laquelle l'essai a
-commencé afin de comptabiliser les trois jours, et finaliser ou restaurer un
-achat. Nous ne recevons jamais vos identifiants de compte Apple, vos
-informations de paiement, votre numéro de carte ni votre adresse de
-facturation, et nous n'exploitons aucun serveur d'achat. Les réponses de
-StoreKit sont utilisées sur l'appareil pour déterminer si Pickify est
-déverrouillée et ne nous sont pas envoyées. Rien ne se renouvelle et rien n'est
-facturé automatiquement. Le traitement effectué par Apple est couvert par sa
+Pickify est gratuite au téléchargement. Sans achat, vous pouvez parcourir
+l'écran d'accueil et ouvrir un mode **5 fois au total** ; le nombre de parties
+gratuites utilisées est conservé uniquement sur votre appareil. Ensuite, jouer
+nécessite l'un des deux achats suivants, qui déverrouillent chacun tous les
+modes :
+
+- **Pickify Premium**, un **abonnement annuel** à renouvellement automatique.
+  Les nouveaux abonnés éligibles commencent par un **essai gratuit de 7 jours** ;
+  à la fin de celui-ci, l'abonnement se renouvelle au prix annuel affiché sur
+  l'écran d'abonnement dans votre devise locale, et continue de se renouveler
+  chaque année jusqu'à ce que vous le résiliiez. Vous pouvez le résilier à tout
+  moment dans les réglages d'abonnement de votre compte Apple, au moins
+  24 heures avant la date de renouvellement pour éviter le prélèvement suivant.
+- **Lifetime Access**, un **achat unique** au prix affiché sur le même écran. Il
+  déverrouille Pickify définitivement, ne se renouvelle jamais et n'est jamais
+  facturé à nouveau.
+
+Lifetime Access acheté dans une version antérieure de Pickify reste valable, et
+toute personne ayant démarré l'ancien essai gratuit de 3 jours conserve le reste
+de ces trois jours.
+
+Tous les achats sont entièrement gérés par **Apple** via l'App Store, et chacun
+laisse une trace sur votre compte Apple que Apple conserve. StoreKit communique
+avec Apple pour récupérer les prix de l'abonnement et de Lifetime Access sur
+votre marché local et savoir si vous êtes éligible à l'essai gratuit, vérifier
+si le compte Apple actuel dispose d'un abonnement actif, de Lifetime Access ou de l'ancien essai,
+et finaliser ou restaurer un achat. Nous ne recevons jamais vos identifiants de
+compte Apple, vos informations de paiement, votre numéro de carte ni votre
+adresse de facturation, et nous n'exploitons aucun serveur d'achat. Les
+réponses de StoreKit sont utilisées sur l'appareil pour déterminer si Pickify
+est déverrouillée et ne nous sont pas envoyées. Le traitement effectué par
+Apple est couvert par sa
 notice [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/).
 Les achats sont régis par les
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/),
@@ -186,6 +201,8 @@ conserve aucune copie serveur. Les sauvegardes iCloud ou sur ordinateur sont
 contrôlées séparément par vous et par Apple et peuvent toujours contenir des
 données de l'application ; Apple explique comment
 [gérer les sauvegardes iCloud](https://support.apple.com/en-us/108922).
+Supprimer l'application ne résilie pas un abonnement : résiliez-le dans les
+réglages d'abonnement de votre compte Apple.
 
 Les e-mails d'assistance sont distincts des données de l'application. Vous
 pouvez demander la suppression de la correspondance d'assistance comme décrit

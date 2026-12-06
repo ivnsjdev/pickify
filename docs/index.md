@@ -6,7 +6,8 @@ straw, or put everyone's finger on the screen and let the app choose.
 
 Its games run on your device. There is no account, no advertising, no analytics, and no
 tracking, and an internet connection is only needed when Apple services are used to start
-the free trial or buy the one-time unlock, or when you choose to open an external link.
+the free trial, subscribe, buy Lifetime Access, or restore a purchase, or when you choose
+to open an external link.
 
 - **[Support and FAQ](support/)** — how the modes work, purchases and restoring, the
   Mystery Box, settings and accessibility, and how to reach us.

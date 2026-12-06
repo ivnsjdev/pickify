@@ -2,17 +2,18 @@
 
 **Ingangsdatum:** 6 september 2026
 
-**Laatst bijgewerkt:** 17 september 2026
+**Laatst bijgewerkt:** 6 december 2026
 
 ## De korte versie
 
 Pickify verzamelt of verzendt de namen, lijsten, resultaten, instellingen of
 spelvoortgang die je in de app gebruikt niet. Er is geen Pickify-server, geen
 analytics, geen advertenties, geen tracking en geen SDK's van derden. Het spel
-speelt zich af op je apparaat. StoreKit communiceert alleen met Apple om de
-gratis proefperiode te starten en om de eenmalige ontgrendeling te leveren en
-te verifiëren, en je kunt er zelf voor kiezen de app te verlaten via duidelijk
-gelabelde externe links.
+speelt zich af op je apparaat. StoreKit communiceert alleen met Apple om het
+jaarabonnement en de bijbehorende gratis proefperiode aan te bieden, te starten
+en te verifiëren, om de eenmalige aankoop van Lifetime Access te verkopen en te
+verifiëren, en om aankopen uit eerdere versies te herkennen. Je kunt er zelf
+voor kiezen de app te verlaten via duidelijk gelabelde externe links.
 
 ## Wie wij zijn
 
@@ -36,6 +37,7 @@ van iOS. Wij ontvangen deze nooit.
 | Uitgeruste en ontgrendelde skins, vieringen en winstgeluiden | Op je apparaat | Nee |
 | Totalen van Mystery Box en prijsvoortgang | Op je apparaat | Nee |
 | Voorkeuren voor taal, uiterlijk, animatie, confetti en trilling | Op je apparaat | Nee |
+| Hoeveel van de gratis spelbeurten je hebt gebruikt | Op je apparaat | Nee |
 | Elke andere spelinstelling of schakelaar per modus die je wijzigt | Op je apparaat | Nee |
 
 De app verzendt niets van deze informatie naar ons of naar een ander bedrijf.
@@ -87,25 +89,38 @@ ervandaan.
 
 ## Aankopen
 
-Pickify is gratis te downloaden en bevat een **gratis proefperiode van 3
-dagen** die je zelf start door op **Start 3-Day Free Trial** te tikken op het
-ontgrendelscherm van de app. De proefperiode is een gratis item in de App
-Store: deze kost niets, er wordt niets voor in rekening gebracht en het is
-geen abonnementsproef. Wanneer de drie dagen voorbij zijn, ontgrendelt één
-eenmalige in-app-aankoop de app permanent. Er is geen abonnement, niets
-wordt verlengd en niets binnen de app kost daarna extra. Zowel de proefperiode
-als de ontgrendeling worden volledig door **Apple** afgehandeld via de App
-Store, en beide laten een registratie achter in je Apple-account die Apple
-bewaart. StoreKit communiceert met Apple om de winkelprijs van de
-ontgrendeling op te halen, te controleren of het huidige Apple-account al de
-proefperiode of de ontgrendeling heeft, de datum te lezen waarop de
-proefperiode is gestart zodat de drie dagen kunnen worden geteld, en om een
-aankoop te voltooien of te herstellen. Wij ontvangen nooit je
-Apple-accountgegevens, betaalgegevens, kaartnummer of factuuradres, en wij
-beheren geen aankoopserver. De StoreKit-antwoorden worden op het apparaat
-gebruikt om te bepalen of Pickify is ontgrendeld en worden niet naar ons
-verzonden. Niets wordt verlengd en er wordt nooit automatisch iets in rekening
-gebracht. De verwerking door Apple valt onder hun kennisgeving
+Pickify is gratis te downloaden. Zonder aankoop kun je het beginscherm bekijken
+en **in totaal 5 keer** een modus openen; het aantal gebruikte gratis
+spelbeurten wordt alleen op je apparaat bijgehouden. Daarna is voor spelen een
+van twee aankopen nodig, die allebei elke modus ontgrendelen:
+
+- **Pickify Premium**, een automatisch verlengend **jaarabonnement**. Nieuwe
+  abonnees die daarvoor in aanmerking komen, beginnen met een
+  **gratis proefperiode van 7 dagen**; wanneer die afloopt, wordt het abonnement
+  verlengd tegen de jaarprijs die op het abonnementsscherm in je lokale valuta
+  wordt getoond, en het wordt elk jaar opnieuw verlengd totdat je opzegt. Je
+  kunt op elk moment opzeggen in de abonnementsinstellingen van je
+  Apple-account, ten minste 24 uur vóór de verlengingsdatum om de volgende
+  afschrijving te voorkomen.
+- **Lifetime Access**, een enkele **eenmalige aankoop** tegen de prijs die op
+  hetzelfde scherm wordt getoond. Het ontgrendelt Pickify permanent, wordt nooit
+  verlengd en wordt nooit opnieuw in rekening gebracht.
+
+Lifetime Access die in een eerdere versie van Pickify is gekocht, blijft gelden,
+en iedereen die de eerdere gratis proefperiode van 3 dagen is gestart, houdt de
+rest van die drie dagen.
+
+Alle aankopen worden volledig door **Apple** afgehandeld via de App Store, en
+elke aankoop laat een registratie achter in je Apple-account die Apple bewaart.
+StoreKit communiceert met Apple om de winkelprijzen van het abonnement en
+Lifetime Access op te halen en na te gaan of je in aanmerking komt voor de
+gratis proefperiode, te controleren of het huidige Apple-account een actief
+abonnement, Lifetime Access of de eerdere proefperiode heeft, en om een aankoop
+te voltooien of te herstellen. Wij ontvangen nooit je Apple-accountgegevens,
+betaalgegevens, kaartnummer of factuuradres, en wij beheren geen aankoopserver.
+De StoreKit-antwoorden worden op het apparaat gebruikt om te bepalen of Pickify
+is ontgrendeld en worden niet naar ons verzonden. De verwerking door Apple valt
+onder hun kennisgeving
 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/).
 Aankopen vallen onder de
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/),
@@ -181,6 +196,8 @@ ontgrendelde prijzen van dat apparaat. Pickify zelf bewaart geen kopie op een
 server. Back-ups via iCloud of computer worden apart beheerd door jou en
 Apple en kunnen nog steeds app-gegevens bevatten; Apple legt uit hoe je
 [iCloud-back-ups beheert](https://support.apple.com/en-us/108922).
+Het verwijderen van de app zegt een abonnement niet op: zeg het op in de
+abonnementsinstellingen van je Apple-account.
 
 Support-e-mails staan los van app-gegevens. Je kunt verwijdering van
 supportcorrespondentie aanvragen zoals hierboven beschreven, onder voorbehoud

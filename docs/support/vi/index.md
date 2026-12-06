@@ -1,14 +1,15 @@
 # Hỗ trợ Pickify
 
-**Cập nhật lần cuối:** 17 tháng 9 năm 2026
+**Cập nhật lần cuối:** 6 tháng 12 năm 2026
 
 Pickify là một công cụ ngẫu nhiên riêng tư dành cho iPhone và iPad với 18
 cách để chọn một cái tên, chia đội, chơi một ván nhanh hoặc đưa ra quyết
 định. Các trò chơi của ứng dụng chạy trên thiết bị của bạn, không có tài
-khoản Pickify, không có máy chủ do nhà phát triển vận hành, không quảng
-cáo, không phân tích (analytics) hay theo dõi. Kết nối internet chỉ được
-sử dụng khi cần dịch vụ của Apple để bắt đầu bản dùng thử miễn phí hoặc mua
-lượt mở khóa một lần, và khi bạn chọn mở một liên kết bên ngoài.
+khoản Pickify, không có máy chủ do nhà phát triển vận hành, không quảng cáo,
+không phân tích (analytics) hay theo dõi. Kết nối internet chỉ được sử dụng
+khi cần dịch vụ của Apple để bắt đầu bản dùng thử miễn phí, đăng ký, mua
+Lifetime Access hoặc khôi phục giao dịch mua, và khi bạn chọn mở một liên
+kết bên ngoài.
 
 <a id="contact"></a>
 
@@ -46,62 +47,83 @@ và cả hai hướng ngang trên iPhone, và ở cả bốn hướng trên iPad
 
 ### Tôi có phải trả tiền trước khi có thể dùng thử Pickify không?
 
-Không. Pickify miễn phí tải xuống và đi kèm **3 ngày miễn phí** — nhưng
-chúng không tự bắt đầu. Điều đầu tiên ứng dụng hiển thị là một màn hình mở
-khóa có nút **Start 3-Day Free Trial**. Nhấn vào đó và toàn bộ ứng dụng sẽ
-mở ra: mọi chế độ và mọi cài đặt, không giữ lại điều gì. Bản dùng thử là
-một mục miễn phí trên App Store, vì vậy không tốn phí gì và không liên quan
-đến bất kỳ thẻ nào.
+Không. Pickify miễn phí tải xuống, và bạn có thể mở một chế độ **5 lần** mà
+không phải trả bất cứ khoản nào. Màn hình đăng ký xuất hiện khi ứng dụng mở;
+nhấn **X** ở góc trên bên phải để đóng màn hình đó và xem quanh màn hình
+chính. Mỗi lần bạn mở một chế độ, một lượt chơi miễn phí sẽ được dùng — chơi
+thêm các vòng bên trong chế độ đó không tốn thêm lượt nào. Khi đã dùng hết
+cả 5 lượt, việc mở một chế độ sẽ hiển thị lại màn hình đăng ký.
 
-Màn hình đầu tiên đó là cửa chính chứ không phải một quảng cáo mà bạn có
-thể bỏ qua — không có phiên bản miễn phí rút gọn nào ẩn phía sau nó — và nó
-cho bạn biết bản dùng thử kéo dài bao lâu và lượt mở khóa một lần tốn bao
-nhiêu trước khi bạn bắt đầu. Nếu bạn đã mua Pickify rồi, hãy nhấn **Restore
-Purchase** trên cùng màn hình đó thay vào đó.
-
-Khi ba ngày kết thúc, màn hình mở khóa sẽ xuất hiện trở lại, và ứng dụng mở
-ra lại ngay khi bạn mở khóa nó.
+Trên màn hình đó, người đăng ký mới đủ điều kiện có thể nhấn **Start 7-Day
+Free Trial** để dùng toàn bộ ứng dụng trong một tuần: mọi chế độ và mọi cài
+đặt, không giữ lại điều gì. Nếu bạn muốn trả tiền một lần, hãy chọn
+**Lifetime Access** và nhấn **Unlock Now**.
 
 ### Pickify có giá bao nhiêu?
 
-Pickify miễn phí tải xuống, và bản dùng thử 3 ngày không tốn phí gì. Sau
-khi kết thúc, cần một **lượt mua trong ứng dụng một lần duy nhất** để mở
-khóa, và khoản thanh toán đó là toàn bộ giá: không có gói đăng ký, không
-có phí hàng tháng, không có lượt mua thứ hai, và không có gì trong ứng dụng
-tốn thêm phí sau đó.
+Sau các lượt chơi miễn phí, Pickify cần một trong hai giao dịch mua, và màn
+hình đăng ký hiển thị cả hai mức giá bằng đơn vị tiền tệ của bạn trước khi
+bạn chọn:
 
-### Tôi có bị tính phí tự động khi những ngày miễn phí kết thúc không?
+- **Annual Plan** — **Pickify Premium**, một gói đăng ký theo năm. Người
+  đăng ký mới đủ điều kiện sẽ bắt đầu với bản dùng thử miễn phí 7 ngày, và
+  gói gia hạn mỗi năm một lần cho đến khi bạn hủy.
+- **Lifetime Access** — **một giao dịch mua một lần duy nhất**. Bạn trả tiền
+  một lần, gói không bao giờ gia hạn, và Pickify được mở khóa mãi mãi.
 
-Không. Không có gì có thể tự động tính phí bạn, vì không có gói đăng ký và
-chưa từng có gì được thiết lập để lập hóa đơn — ba ngày miễn phí không phải
-là một thỏa thuận thanh toán, và không có gì để hủy. Khi chúng kết thúc,
-ứng dụng chỉ đơn giản hỏi bạn có muốn mở khóa hay không, và nếu bạn không
-bao giờ nhấn Unlock, bạn sẽ không bao giờ bị tính một khoản phí nào.
+Cả hai đều mở khóa chính xác những thứ giống nhau — mọi chế độ và mọi cài
+đặt — và không có gì trong ứng dụng tốn thêm phí.
 
-### Làm sao để biết tôi còn bao nhiêu thời gian?
+### Tôi có bị tính phí khi bản dùng thử miễn phí kết thúc không?
 
-Nhấn vào nút vương miện ở góc trên bên phải màn hình chính. Màn hình mở
-khóa hiển thị số ngày bạn còn lại và lượt mở khóa một lần tốn bao nhiêu
-theo tiền tệ của bạn.
+Có, trừ khi bạn hủy. Bản dùng thử miễn phí 7 ngày là khởi đầu của gói đăng
+ký theo năm: khi bản dùng thử kết thúc, Apple sẽ tính mức giá theo năm và
+gói đăng ký sẽ gia hạn mỗi năm sau đó. Để tránh bị tính phí, hãy hủy ít nhất
+24 giờ trước khi bản dùng thử kết thúc.
+
+Lifetime Access không có bản dùng thử miễn phí và không có gì để gia hạn:
+bạn chỉ bị tính phí một lần, khi bạn nhấn **Unlock Now** và xác nhận giao
+dịch mua, và không bao giờ bị tính phí lại.
+
+### Làm sao để hủy gói đăng ký của tôi?
+
+Mở ứng dụng **Settings** trên iPhone hoặc iPad, nhấn vào tên của bạn, sau đó
+nhấn **Subscriptions** và chọn Pickify. Gói đăng ký do Apple quản lý, vì vậy
+việc xóa Pickify không hủy gói đăng ký. Sau khi bạn hủy, Pickify vẫn được mở
+khóa cho đến hết kỳ mà bạn đã thanh toán.
+
+### Tôi đã mua Lifetime Access rồi
+
+Bạn vẫn giữ quyền đó, dù bạn đã mua trong phiên bản này hay một phiên bản
+trước đây. Lifetime Access mở khóa mọi thứ, không cần gói đăng ký và không
+phải trả thêm gì. Nếu Pickify yêu cầu bạn trả tiền, hãy nhấn **Restore
+Purchase** trên màn hình đăng ký hoặc trong cài đặt của Pickify. Bất kỳ ai
+đã bắt đầu bản dùng thử miễn phí 3 ngày trước đây cũng vẫn giữ phần còn lại
+của ba ngày đó.
+
+### Tôi đã đăng ký, rồi mua Lifetime Access
+
+Việc mua Lifetime Access không hủy gói đăng ký thay cho bạn, vì Apple quản
+lý gói đăng ký riêng. Hãy hủy gói theo hướng dẫn trong mục **Làm sao để hủy
+gói đăng ký của tôi?** ở trên để gói không gia hạn. Lifetime Access giữ cho
+Pickify được mở khóa sau khi gói đăng ký kết thúc.
 
 ### Tôi đã trả tiền, nhưng Pickify vẫn bị khóa
 
-Nhấn **Restore Purchase** — nút này có trên màn hình mở khóa và trong cài
-đặt của Pickify. Lượt mở khóa được gắn với Tài khoản Apple của bạn, vì vậy
-nó sẽ xuất hiện trở lại trên bất kỳ thiết bị nào đăng nhập cùng tài khoản
-đó, không tốn thêm phí.
+Nhấn **Restore Purchase** — nút này có trên màn hình đăng ký và trong cài
+đặt của Pickify. Gói đăng ký hoặc Lifetime Access của bạn được gắn với Tài
+khoản Apple của bạn, vì vậy nó sẽ xuất hiện trở lại trên bất kỳ thiết bị nào
+đăng nhập cùng tài khoản đó, không tốn thêm phí.
 
 Nếu khôi phục không hiệu quả, hãy đảm bảo bạn đã đăng nhập vào App Store
 bằng Tài khoản Apple mà bạn đã dùng để mua, sau đó gửi email cho chúng tôi.
 
-### Tôi đã cài đặt lại Pickify — tôi có được thêm 3 ngày nữa không?
+### Tôi có được dùng thử miễn phí lại nếu cài đặt lại không?
 
-Không. Ba ngày được tính từ thời điểm bạn nhấn **Start 3-Day Free Trial**,
-và thời điểm bắt đầu đó được ghi lại trên Tài khoản Apple của bạn thay vì
-trên thiết bị, vì vậy việc xóa và cài đặt lại, hoặc đăng nhập trên một
-thiết bị khác, sẽ tiếp tục cùng ba ngày đó thay vì bắt đầu những ngày mới.
-Nếu việc cài đặt lại không tiếp tục một bản dùng thử vẫn đang chạy, hãy
-nhấn **Restore Purchase**.
+Không. Bản dùng thử miễn phí được Apple cung cấp một lần cho mỗi Tài khoản
+Apple, vì vậy việc xóa và cài đặt lại Pickify hoặc chuyển sang thiết bị khác
+sẽ không bắt đầu một bản dùng thử mới. Gói đăng ký bạn đã có sẽ quay trở lại
+với **Restore Purchase**.
 
 ### Làm sao để được hoàn tiền?
 
@@ -114,11 +136,12 @@ tự mình phát hành khoản hoàn tiền. Yêu cầu hoàn tiền tại
 Có. Pickify không có máy chủ, không phân tích (analytics), không quảng cáo
 và không có SDK bên thứ ba. Ứng dụng không gửi danh sách, kết quả, cài đặt
 hay tiến trình phần thưởng của bạn đi bất cứ đâu. Các trò chơi của ứng dụng
-hoạt động ngoại tuyến. StoreKit liên lạc với Apple để hiển thị giá theo
-khu vực, bắt đầu bản dùng thử miễn phí, và kiểm tra hoặc khôi phục lượt mở
-khóa một lần; Pickify không nhận được Tài khoản Apple hay thông tin thanh
-toán của bạn. Xem [Chính sách quyền riêng tư](../../privacy/vi/) để biết
-chi tiết đầy đủ.
+hoạt động ngoại tuyến. StoreKit liên lạc với Apple để hiển thị giá theo khu
+vực, bắt đầu bản dùng thử miễn phí hoặc gói đăng ký, mua Lifetime Access, và
+kiểm tra hoặc khôi phục giao dịch mua; Pickify không nhận được Tài khoản
+Apple hay thông tin
+thanh toán của bạn. Xem [Chính sách quyền riêng tư](../../privacy/vi/) để
+biết chi tiết đầy đủ.
 
 ### Pickify có phù hợp với trẻ em và lớp học không?
 
@@ -234,19 +257,19 @@ Mystery Box.
 
 ### Tôi xem và trang bị những gì mình đã thắng ở đâu?
 
-Nút bảng màu trên màn hình chính mở bộ sưu tập skin của bạn; trang bị một
-skin từ bộ chọn bên trong chế độ sử dụng nó. Hiệu ứng ăn mừng và âm thanh
-chiến thắng được chọn trong cài đặt của Pickify, và các thư viện của chúng
-hiển thị những gì bạn đã thắng và những gì vẫn còn bị khóa.
+Nút đũa phép trên màn hình chính mở bộ sưu tập của bạn; trang bị một skin từ
+bộ chọn bên trong chế độ sử dụng nó. Hiệu ứng ăn mừng và âm thanh chiến
+thắng được chọn trong cài đặt của Pickify, và các thư viện của chúng hiển
+thị những gì bạn đã thắng và những gì vẫn còn bị khóa.
 
 ### Tôi đã xóa hoặc cài đặt lại ứng dụng và phần thưởng của tôi biến mất
 
 Phần thưởng đã mở khóa được lưu trữ trong dữ liệu cục bộ của ứng dụng —
 không có tài khoản Pickify hay đồng bộ hóa iCloud. Việc xóa ứng dụng thường
 sẽ xóa chúng, mặc dù iOS có thể khôi phục chúng khi bạn khôi phục một bản
-sao lưu thiết bị có chứa dữ liệu ứng dụng của Pickify. Lượt mở khóa đã trả
-phí là riêng biệt: nó được gắn với Tài khoản Apple của bạn và quay trở lại
-với **Restore Purchase**.
+sao lưu thiết bị có chứa dữ liệu ứng dụng của Pickify. Gói đăng ký hoặc
+Lifetime Access của bạn là riêng biệt: nó được gắn với Tài khoản Apple của
+bạn và quay trở lại với **Restore Purchase**.
 
 ## Cài đặt và trợ năng
 
@@ -309,7 +332,7 @@ nhất, và các yêu cầu tính năng đều thực sự được đọc.
 Pickify được cấp phép theo thỏa thuận cấp phép tiêu chuẩn của Apple dành
 cho ứng dụng,
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-Lượt mở khóa được Apple bán và chịu sự điều chỉnh bổ sung bởi
+Gói đăng ký và Lifetime Access được Apple bán và chịu sự điều chỉnh bổ sung bởi
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Chính sách quyền riêng tư

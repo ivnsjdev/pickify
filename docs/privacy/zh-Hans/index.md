@@ -2,11 +2,11 @@
 
 **生效日期：** 2026年9月6日
 
-**最近更新：** 2026年9月17日
+**最近更新：** 2026年12月6日
 
 ## 简要说明
 
-Pickify 不会收集或传输您在应用中使用的姓名、列表、结果、设置或游戏进度。Pickify 没有服务器，也不使用分析、广告、跟踪或第三方 SDK。游戏在您的设备上进行。StoreKit 仅与 Apple 通信以开始免费试用，以及提供和验证一次性解锁，您也可以通过明确标注的外部链接选择离开应用。
+Pickify 不会收集或传输您在应用中使用的姓名、列表、结果、设置或游戏进度。Pickify 没有服务器，也不使用分析、广告、跟踪或第三方 SDK。游戏在您的设备上进行。StoreKit 仅为提供、开始和验证年度订阅及其免费试用，销售和验证一次性购买的 Lifetime Access，以及识别在早期版本中进行的购买而与 Apple 通信。您可以通过明确标注的外部链接选择离开应用。
 
 ## 我们是谁
 
@@ -26,6 +26,7 @@ Pickify 是一个随机选择器：转盘、骰子、卡牌以及其他用于挑
 | 已装备和已解锁的皮肤、庆祝效果和获胜音效 | 存储在您的设备上 | 否 |
 | Mystery Box 的统计数据和奖品进度 | 存储在您的设备上 | 否 |
 | 语言、外观、动画、彩带和触觉反馈偏好设置 | 存储在您的设备上 | 否 |
+| 您已使用的免费游玩次数 | 存储在您的设备上 | 否 |
 | 您更改的任何其他单项模式游戏设置或开关 | 存储在您的设备上 | 否 |
 
 本应用不会将上述任何信息传输给我们或其他公司。我们不会收集、出售、出租或共享这些信息。下文所述的 StoreKit 请求和外部链接不包含您的列表、结果、设置或奖品进度。设备备份由操作系统控制，并非由 Pickify 发起。
@@ -52,7 +53,14 @@ Pickify 完全不请求任何系统权限。它不会访问您的摄像头、照
 
 ## 购买
 
-Pickify 可免费下载，并包含一个由您自行开始的 **3天免费试用**，方法是在应用的解锁屏幕上点按 **Start 3-Day Free Trial**。该试用是 App Store 上的一项免费项目：不收取任何费用，也不涉及任何扣款，且并非订阅试用。三天期满后，只需进行一次一次性应用内购买即可永久解锁应用。没有订阅，没有任何内容会自动续订，应用内此后也不会再产生额外费用。试用和解锁均完全由 **Apple** 通过 App Store 处理，且每一次操作都会在您的 Apple 账户上留下 Apple 保存的记录。StoreKit 会与 Apple 通信以获取解锁项目在当地商店的价格、检查当前 Apple 账户是否已拥有试用资格或解锁权限、读取试用开始的日期以便计算三天期限，以及完成或恢复购买。我们绝不会收到您的 Apple 账户凭据、付款详情、卡号或账单地址，我们也不运营任何购买服务器。StoreKit 返回的结果仅在设备上用于判断 Pickify 是否已解锁，不会发送给我们。没有任何内容会自动续订，也不会自动产生任何扣款。Apple 的处理过程遵循其 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/) 声明。购买行为受 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/) 约束，应用本身的使用则受 Apple 的 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) 约束。
+Pickify 可免费下载。无需购买，您即可浏览主屏幕并**总共打开模式 5 次**；已使用的免费游玩次数仅保存在您的设备上。此后，游玩需要以下两种购买之一，两者都能解锁所有模式：
+
+- **Pickify Premium**，一项自动续订的**年度订阅**。符合条件的新订阅者可先享受 **7天免费试用**；试用结束后，订阅将按订阅屏幕上以您当地货币显示的年度价格续订，并在您取消之前每年持续续订。您可以随时在 Apple 账户的订阅设置中取消订阅；若要避免下一次扣费，请在续订日期前至少 24 小时取消。
+- **Lifetime Access**，按同一屏幕上显示的价格进行的单笔**一次性购买**。它会永久解锁 Pickify，永不续订，也绝不会再次扣费。
+
+在早期版本的 Pickify 中购买的 Lifetime Access 依然有效；任何已开始早期 3 天免费试用的用户也会保留这三天中的剩余时间。
+
+所有购买均完全由 **Apple** 通过 App Store 处理，且每一次购买都会在您的 Apple 账户上留下 Apple 保存的记录。StoreKit 会与 Apple 通信以获取订阅和 Lifetime Access 在当地商店的价格以及您是否符合免费试用条件、检查当前 Apple 账户是否拥有有效订阅、Lifetime Access 或早期试用，以及完成或恢复购买。我们绝不会收到您的 Apple 账户凭据、付款详情、卡号或账单地址，我们也不运营任何购买服务器。StoreKit 返回的结果仅在设备上用于判断 Pickify 是否已解锁，不会发送给我们。Apple 的处理过程遵循其 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/) 声明。购买行为受 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/) 约束，应用本身的使用则受 Apple 的 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) 约束。
 
 ## 支持沟通
 
@@ -87,7 +95,7 @@ Pickify 的 App Store 隐私标签反映了这一点：**Data Not Collected（�
 
 ## 数据保留与删除
 
-**要删除 Pickify 的本地数据：** 请从您的设备中删除该应用。这将从该设备上移除其列表、偏好设置、本地游戏进度以及已解锁的奖品。Pickify 本身不保留任何服务器副本。iCloud 或电脑设备备份由您和 Apple 单独控制，其中可能仍包含应用数据；Apple 说明了如何[管理 iCloud 备份](https://support.apple.com/en-us/108922)。
+**要删除 Pickify 的本地数据：** 请从您的设备中删除该应用。这将从该设备上移除其列表、偏好设置、本地游戏进度以及已解锁的奖品。Pickify 本身不保留任何服务器副本。iCloud 或电脑设备备份由您和 Apple 单独控制，其中可能仍包含应用数据；Apple 说明了如何[管理 iCloud 备份](https://support.apple.com/en-us/108922)。删除应用并不会取消订阅：请在 Apple 账户的订阅设置中取消订阅。
 
 支持邮件与应用数据是分开的。您可以按照上文所述要求删除支持往来邮件，但须遵循我们因法律、安全或记录保存原因而必须保留的任何信息的限制。
 

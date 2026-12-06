@@ -1,14 +1,15 @@
 # Assistenza di Pickify
 
-**Ultimo aggiornamento:** 17 settembre 2026
+**Ultimo aggiornamento:** 6 dicembre 2026
 
 Pickify è un randomizzatore privato per iPhone e iPad con 18 modi per
 scegliere un nome, dividere una squadra, giocare una partita veloce o
 risolvere una decisione. I suoi giochi funzionano sul tuo dispositivo, senza
 account Pickify, senza server gestito dallo sviluppatore, senza pubblicità,
 analisi (analytics) o tracciamento. Una connessione a internet viene usata
-solo quando sono necessari i servizi Apple per avviare la prova gratuita o
-acquistare lo sblocco una tantum, e quando scegli di aprire un link esterno.
+solo quando sono necessari i servizi Apple per avviare la prova gratuita,
+abbonarti, acquistare Lifetime Access o ripristinare un acquisto, e quando
+scegli di aprire un link esterno.
 
 <a id="contact"></a>
 
@@ -49,63 +50,84 @@ orientamenti su iPad.
 
 ### Devo pagare prima di poter provare Pickify?
 
-No. Pickify è gratuita da scaricare e include **3 giorni gratuiti** — ma non
-iniziano da soli. La prima cosa che l'app mostra è una schermata di sblocco
-con un pulsante **Start 3-Day Free Trial**. Toccalo e l'intera app si apre:
-ogni modo e ogni impostazione, senza nulla di trattenuto. La prova è un
-articolo gratuito sull'App Store, quindi non costa nulla e non è coinvolta
-alcuna carta.
+No. Pickify è gratuita da scaricare, e puoi aprire un modo **5 volte** senza
+pagare nulla. La schermata dell'abbonamento appare all'apertura dell'app; tocca
+la **X** nell'angolo in alto a destra per chiuderla e dare un'occhiata alla
+schermata iniziale. Ogni volta che apri un modo, viene usata una partita
+gratuita — giocare altri round all'interno di quel modo non costa nulla in più.
+Quando le hai usate tutte e 5, aprire un modo mostra di nuovo la schermata
+dell'abbonamento.
 
-Quella prima schermata è la porta d'ingresso, non una pubblicità che puoi
-ignorare — non c'è alcuna versione gratuita ridotta dietro di essa — e ti
-indica quanto dura la prova e quanto costa lo sblocco una tantum prima di
-iniziare. Se hai già acquistato Pickify, tocca **Restore Purchase** su quella
-stessa schermata invece.
-
-Quando i tre giorni sono terminati, la schermata di sblocco riappare, e
-l'app si apre di nuovo non appena la sblocchi.
+In quella schermata, i nuovi abbonati idonei possono toccare
+**Start 7-Day Free Trial** per una settimana dell'intera app: ogni modo e ogni
+impostazione, senza nulla di trattenuto. Se preferisci pagare una sola volta,
+scegli **Lifetime Access** e tocca **Unlock Now**.
 
 ### Quanto costa Pickify?
 
-Pickify è gratuita da scaricare, e la prova di 3 giorni non costa nulla.
-Quando termina, serve un **singolo acquisto in-app una tantum** per
-sbloccarla, e quel pagamento è il prezzo totale: non c'è abbonamento, nessuna
-quota mensile, nessun secondo acquisto, e nulla all'interno dell'app costa
-extra in seguito.
+Dopo le partite gratuite, Pickify richiede uno dei due acquisti seguenti, e la
+schermata dell'abbonamento mostra entrambi i prezzi nella tua valuta prima che tu
+scelga:
 
-### Mi verrà addebitato automaticamente quando finiscono i giorni gratuiti?
+- **Annual Plan** — **Pickify Premium**, un abbonamento annuale. I nuovi
+  abbonati idonei iniziano con una prova gratuita di 7 giorni, e si rinnova una
+  volta all'anno finché non lo disdici.
+- **Lifetime Access** — un **unico acquisto una tantum**. Paghi una volta, non
+  si rinnova mai, e Pickify resta sbloccata per sempre.
 
-No. Nulla può addebitarti automaticamente, perché non c'è abbonamento e non
-è mai stato impostato nulla per fatturare — i tre giorni gratuiti non sono
-un accordo di fatturazione, e non c'è nulla da annullare. Quando terminano,
-l'app semplicemente chiede se vuoi sbloccarla, e se non tocchi mai Unlock,
-non ti viene mai addebitato nulla.
+Entrambi sbloccano esattamente le stesse cose — ogni modo e ogni impostazione — e
+nulla all'interno dell'app costa extra.
 
-### Come faccio a sapere quanto tempo mi rimane?
+### Mi verrà addebitato qualcosa quando finisce la prova gratuita?
 
-Tocca il pulsante della corona in alto a destra della schermata iniziale. La
-schermata di sblocco mostra i giorni rimasti e quanto costa lo sblocco una
-tantum nella tua valuta.
+Sì, a meno che tu non disdica. La prova gratuita di 7 giorni è l'inizio
+dell'abbonamento annuale: quando termina, Apple addebita il prezzo annuale e
+l'abbonamento si rinnova poi ogni anno. Per evitare l'addebito, disdici almeno
+24 ore prima della fine della prova.
+
+Lifetime Access non ha una prova gratuita né nulla da rinnovare: ti viene
+addebitato una sola volta, quando tocchi **Unlock Now** e confermi l'acquisto, e
+mai più.
+
+### Come disdico il mio abbonamento?
+
+Apri l'app **Impostazioni** sul tuo iPhone o iPad, tocca il tuo nome, poi
+**Abbonamenti**, e scegli Pickify. Gli abbonamenti sono gestiti da Apple,
+quindi eliminare Pickify non ne disdice uno. Dopo la disdetta, Pickify resta
+sbloccata fino alla fine del periodo che hai già pagato.
+
+### Ho già acquistato Lifetime Access
+
+Lo mantieni, sia che tu l'abbia acquistato in questa versione sia in una
+precedente. Lifetime Access sblocca tutto, senza abbonamento e senza altro da
+pagare. Se Pickify ti chiede di pagare, tocca **Restore Purchase** nella
+schermata dell'abbonamento o nelle impostazioni di Pickify. Chiunque abbia
+avviato la precedente prova gratuita di 3 giorni mantiene anche il resto di
+quei tre giorni.
+
+### Mi sono abbonato, poi ho acquistato Lifetime Access
+
+Acquistare Lifetime Access non disdice l'abbonamento per te, perché Apple
+gestisce gli abbonamenti separatamente. Disdicilo come descritto in
+**Come disdico il mio abbonamento?** qui sopra, così non si rinnova. Lifetime
+Access mantiene Pickify sbloccata dopo la fine dell'abbonamento.
 
 ### Ho pagato, ma Pickify è ancora bloccata
 
-Tocca **Restore Purchase** — si trova nella schermata di sblocco e nelle
-impostazioni di Pickify. Lo sblocco è collegato al tuo Account Apple, quindi
-riappare su qualsiasi dispositivo con l'accesso effettuato con lo stesso
+Tocca **Restore Purchase** — si trova nella schermata dell'abbonamento e nelle
+impostazioni di Pickify. Il tuo abbonamento o Lifetime Access è collegato al tuo
+Account Apple, quindi riappare su qualsiasi dispositivo con l'accesso effettuato con lo stesso
 account, senza costi aggiuntivi.
 
 Se il ripristino non funziona, assicurati di aver effettuato l'accesso
 all'App Store con l'Account Apple che hai usato per acquistare, poi scrivici
 via email.
 
-### Ho reinstallato Pickify, ottengo altri 3 giorni?
+### Ottengo di nuovo la prova gratuita se reinstallo l'app?
 
-No. I tre giorni decorrono dal momento in cui hai toccato **Start 3-Day Free
-Trial**, e quell'inizio viene registrato sul tuo Account Apple anziché sul
-dispositivo, quindi eliminare e reinstallare, o accedere su un altro
-dispositivo, riprende gli stessi tre giorni invece di iniziarne di nuovi. Se
-una reinstallazione non riprende una prova ancora in corso, tocca **Restore
-Purchase**.
+No. La prova gratuita viene offerta da Apple una sola volta per Account Apple,
+quindi eliminare e reinstallare Pickify o passare a un altro dispositivo non ne
+avvia una nuova. Un abbonamento che hai già torna con **Restore Purchase**.
 
 ### Come ottengo un rimborso?
 
@@ -118,8 +140,9 @@ rimborsi noi stessi. Richiedine uno su
 Sì. Pickify non ha server, analisi (analytics), pubblicità o SDK di terze
 parti. Non invia le tue liste, risultati, impostazioni o progressi dei premi
 da nessuna parte. I suoi giochi funzionano offline. StoreKit comunica con
-Apple per mostrare il prezzo locale, avviare la prova gratuita, e verificare
-o ripristinare lo sblocco una tantum; Pickify non riceve il tuo Account Apple
+Apple per mostrare il prezzo locale, avviare la prova gratuita o
+l'abbonamento, acquistare Lifetime Access, e verificare o ripristinare un
+acquisto; Pickify non riceve il tuo Account Apple
 o i dati di pagamento. Consulta l'
 [Informativa sulla Privacy](../../privacy/it/) per maggiori dettagli.
 
@@ -240,8 +263,8 @@ delle probabilità nella schermata di Mystery Box.
 
 ### Dove vedo ed equipaggio ciò che ho vinto?
 
-Il pulsante della tavolozza nella schermata iniziale apre la tua collezione
-di skin; equipaggia una skin dal selettore all'interno del modo che la
+Il pulsante della bacchetta nella schermata iniziale apre la tua collezione;
+equipaggia una skin dal selettore all'interno del modo che la
 indossa. Le celebrazioni e i suoni di vittoria si scelgono nelle
 impostazioni di Pickify, e le loro gallerie mostrano cosa hai vinto e cosa è
 ancora bloccato.
@@ -251,9 +274,9 @@ ancora bloccato.
 I premi sbloccati sono memorizzati nei dati locali dell'app: non c'è account
 Pickify né sincronizzazione iCloud. Eliminare l'app normalmente li rimuove,
 anche se iOS potrebbe ripristinarli quando ripristini un backup del
-dispositivo che contiene i dati dell'app di Pickify. Lo sblocco a pagamento
-è separato: è collegato al tuo Account Apple e torna con **Restore
-Purchase**.
+dispositivo che contiene i dati dell'app di Pickify. Il tuo abbonamento o
+Lifetime Access è separato: è collegato al tuo Account Apple e torna con
+**Restore Purchase**.
 
 ## Impostazioni e accessibilità
 
@@ -317,7 +340,8 @@ funzionalità vengono davvero lette.
 Pickify è concessa in licenza secondo l'accordo di licenza standard di Apple
 per le app, lo
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-Lo sblocco è venduto da Apple ed è ulteriormente regolato dagli
+L'abbonamento e Lifetime Access sono venduti da Apple e sono ulteriormente
+regolati dagli
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Informativa sulla Privacy

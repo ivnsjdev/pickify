@@ -1,14 +1,14 @@
 # Suport Pickify
 
-**Ultima actualizare:** 17 septembrie 2026
+**Ultima actualizare:** 6 decembrie 2026
 
 Pickify este un randomizator privat pentru iPhone și iPad, cu 18 moduri de a alege un
 nume, a împărți o echipă, a juca un joc rapid sau a lua o decizie. Jocurile sale
 rulează pe dispozitivul dvs., fără cont Pickify, server operat de dezvoltator,
 publicitate, analiză (analytics) sau urmărire. O conexiune la internet este folosită
 doar atunci când sunt necesare serviciile Apple pentru a începe perioada de probă
-gratuită sau a cumpăra deblocarea unică, și atunci când alegeți să deschideți un link
-extern.
+gratuită, a vă abona, a cumpăra Lifetime Access sau a restaura o achiziție, și atunci
+când alegeți să deschideți un link extern.
 
 <a id="contact"></a>
 
@@ -21,7 +21,7 @@ Cel mai rapid mod de a ne contacta este e-mailul:
 Ne propunem să răspundem în 2–3 zile lucrătoare. Pentru a ne ajuta să vă ajutăm mai
 repede, vă rugăm să includeți:
 
-- modelul dvs. de iPhone și versiunea iOS (**Setări → General → Despre**)
+- modelul dvs. de iPhone și versiunea iOS (**Configurări → General → Despre**)
 - versiunea Pickify, afișată în partea de jos a setărilor aplicației
 - în ce mod vă aflați (Dice, Wheel, Mystery Box și așa mai departe)
 - la ce vă așteptați să se întâmple și ce s-a întâmplat în schimb
@@ -46,57 +46,79 @@ patru orientări pe iPad.
 
 ### Trebuie să plătesc înainte de a putea încerca Pickify?
 
-Nu. Pickify este gratuit de descărcat și vine cu **3 zile gratuite** — dar acestea nu
-încep de la sine. Primul lucru pe care îl afișează aplicația este un ecran de
-deblocare cu un buton **Start 3-Day Free Trial**. Atingeți-l și se deschide întreaga
-aplicație: fiecare mod și fiecare setare, fără nimic reținut. Perioada de probă este un
-articol gratuit pe App Store, deci nu costă nimic și nu este implicat niciun card.
+Nu. Pickify este gratuit de descărcat și puteți deschide un mod de **5 ori** fără să
+plătiți nimic. Ecranul abonamentului apare când se deschide aplicația; atingeți **X**
+din colțul său din dreapta sus pentru a-l închide și a explora ecranul principal. De
+fiecare dată când deschideți un mod, se consumă o utilizare gratuită — rundele
+suplimentare jucate în acel mod nu costă nimic în plus. Când toate cele 5 au fost
+folosite, deschiderea unui mod afișează din nou ecranul abonamentului.
 
-Acel prim ecran este ușa principală, nu o reclamă pe care o puteți închide — nu există
-nicio versiune gratuită redusă în spatele lui — și vă informează cât durează perioada
-de probă și cât costă deblocarea unică înainte să începeți. Dacă ați cumpărat deja
-Pickify, atingeți **Restore Purchase** pe același ecran, în schimb.
-
-Când trec cele trei zile, ecranul de deblocare revine, iar aplicația se deschide din
-nou de îndată ce o deblocați.
+Pe acel ecran, abonații noi eligibili pot atinge **Start 7-Day Free Trial** pentru o
+săptămână cu întreaga aplicație: fiecare mod și fiecare setare, fără nimic reținut.
+Dacă preferați să plătiți o singură dată, alegeți **Lifetime Access** și atingeți
+**Unlock Now**.
 
 ### Cât costă Pickify?
 
-Pickify este gratuit de descărcat, iar perioada de probă de 3 zile nu costă nimic.
-După ce se încheie, este nevoie de o **singură achiziție unică în aplicație** pentru
-deblocare, iar acea plată este întregul preț: nu există abonament, taxă lunară, o a
-doua achiziție, iar nimic din aplicație nu costă în plus ulterior.
+După utilizările gratuite, Pickify necesită una dintre cele două achiziții, iar ecranul
+abonamentului afișează ambele prețuri în propria dvs. monedă înainte să alegeți:
 
-### Voi fi taxat automat când se termină zilele gratuite?
+- **Annual Plan** — **Pickify Premium**, un abonament anual. Abonații noi eligibili
+  încep cu o perioadă de probă gratuită de 7 zile, iar abonamentul se reînnoiește o
+  dată pe an până când îl anulați.
+- **Lifetime Access** — **o achiziție unică, plătită o singură dată**. Plătiți o dată,
+  nu se reînnoiește niciodată, iar Pickify rămâne deblocat definitiv.
 
-Nu. Nimic nu vă poate taxa automat, deoarece nu există abonament și nimic nu a fost
-vreodată configurat pentru facturare — cele trei zile gratuite nu sunt un aranjament
-de facturare, și nu există nimic de anulat. Când se termină, aplicația pur și simplu
-vă întreabă dacă doriți s-o deblocați, iar dacă nu atingeți niciodată Unlock, nu vi se
-taxează niciodată niciun ban.
+Ambele deblochează exact aceleași lucruri — fiecare mod și fiecare setare — iar nimic
+din aplicație nu costă în plus.
 
-### Cum știu cât timp mi-a mai rămas?
+### Voi fi taxat când se încheie perioada de probă gratuită?
 
-Atingeți butonul coroană din colțul din dreapta sus al ecranului principal. Ecranul
-de deblocare afișează zilele rămase și cât costă deblocarea unică în propria dvs.
-monedă.
+Da, dacă nu anulați. Perioada de probă gratuită de 7 zile este începutul abonamentului
+anual: când se încheie, Apple percepe prețul anual, iar abonamentul se reînnoiește în
+fiecare an după aceea. Pentru a evita taxarea, anulați cu cel puțin 24 de ore înainte
+de încheierea perioadei de probă.
+
+Lifetime Access nu are perioadă de probă gratuită și nimic de reînnoit: sunteți taxat o
+singură dată, când atingeți **Unlock Now** și confirmați achiziția, și niciodată din
+nou.
+
+### Cum îmi anulez abonamentul?
+
+Deschideți aplicația **Configurări** pe iPhone sau iPad, atingeți numele dvs., apoi
+**Abonamente** și alegeți Pickify. Abonamentele sunt gestionate de Apple, deci
+ștergerea Pickify nu anulează un abonament. După ce anulați, Pickify rămâne deblocat
+până la sfârșitul perioadei pe care ați plătit-o deja.
+
+### Am cumpărat deja Lifetime Access
+
+Îl păstrați, fie că l-ați cumpărat în această versiune, fie într-una anterioară.
+Lifetime Access deblochează totul, fără abonament și fără nimic de plătit în plus. Dacă
+Pickify vă cere să plătiți, atingeți **Restore Purchase** pe ecranul abonamentului sau
+în setările Pickify. Oricine a început vechea perioadă de probă gratuită de 3 zile
+păstrează, de asemenea, restul celor trei zile.
+
+### M-am abonat, apoi am cumpărat Lifetime Access
+
+Cumpărarea Lifetime Access nu anulează abonamentul în locul dvs., deoarece Apple
+gestionează abonamentele separat. Anulați-l așa cum este descris mai sus, la **Cum îmi
+anulez abonamentul?**, ca să nu se reînnoiască. Lifetime Access menține Pickify
+deblocat după încheierea abonamentului.
 
 ### Am plătit, dar Pickify este încă blocat
 
-Atingeți **Restore Purchase** — se află pe ecranul de deblocare și în setările
-Pickify. Deblocarea este legată de Contul dvs. Apple, deci revine pe orice
-dispozitiv autentificat cu același cont, fără costuri suplimentare.
+Atingeți **Restore Purchase** — se află pe ecranul abonamentului și în setările
+Pickify. Abonamentul dvs. sau Lifetime Access este legat de Contul dvs. Apple, deci
+revine pe orice dispozitiv autentificat cu același cont, fără costuri suplimentare.
 
 Dacă restaurarea nu funcționează, asigurați-vă că sunteți autentificat în App Store
 cu Contul Apple pe care l-ați folosit pentru achiziție, apoi trimiteți-ne un e-mail.
 
-### Am reinstalat Pickify — primesc alte 3 zile?
+### Primesc din nou perioada de probă gratuită dacă reinstalez aplicația?
 
-Nu. Cele trei zile curg din momentul în care ați atins **Start 3-Day Free Trial**, iar
-acest început este înregistrat la Contul dvs. Apple, nu pe dispozitiv — deci
-ștergerea și reinstalarea, sau autentificarea pe alt dispozitiv, reia aceleași trei
-zile în loc să înceapă altele noi. Dacă o reinstalare nu reia o perioadă de probă
-încă activă, atingeți **Restore Purchase**.
+Nu. Perioada de probă gratuită este oferită de Apple o singură dată pentru fiecare Cont
+Apple, deci ștergerea și reinstalarea Pickify sau trecerea pe alt dispozitiv nu începe
+una nouă. Un abonament pe care îl aveți deja revine cu **Restore Purchase**.
 
 ### Cum obțin o rambursare?
 
@@ -108,9 +130,10 @@ noi înșine. Solicitați una la
 
 Da. Pickify nu are server, analiză (analytics), reclame sau SDK-uri terțe. Nu trimite
 listele, rezultatele, setările sau progresul premiilor dvs. nicăieri. Jocurile sale
-funcționează offline. StoreKit comunică cu Apple pentru a afișa prețul local, a
-începe perioada de probă gratuită și a verifica sau restaura deblocarea unică; Pickify
-nu primește Contul dvs. Apple sau detaliile de plată. Consultați
+funcționează offline. StoreKit comunică cu Apple pentru a afișa prețul local, a începe
+perioada de probă gratuită sau abonamentul, a cumpăra Lifetime Access și a verifica sau
+restaura o achiziție; Pickify nu primește Contul dvs. Apple sau detaliile de plată.
+Consultați
 [Politica de confidențialitate](../../privacy/ro/) pentru detalii complete.
 
 ### Este Pickify potrivit pentru copii și săli de clasă?
@@ -221,8 +244,8 @@ Puteți vedea tabelul live oricând, cu butonul de șanse din ecranul Mystery Bo
 
 ### Unde văd și echipez ce am câștigat?
 
-Butonul de paletă de pe ecranul principal deschide colecția dvs. de skinuri;
-echipați un skin din selectorul din interiorul modului care îl poartă. Sărbătoririle
+Butonul cu baghetă de pe ecranul principal deschide colecția dvs.; echipați un skin
+din selectorul din interiorul modului care îl poartă. Sărbătoririle
 și sunetele de victorie sunt alese în setările Pickify, iar galeriile lor arată ce
 ați câștigat și ce este încă blocat.
 
@@ -231,8 +254,8 @@ ați câștigat și ce este încă blocat.
 Premiile deblocate sunt stocate în datele locale ale aplicației — nu există cont
 Pickify sau sincronizare iCloud. Ștergerea aplicației le elimină de obicei, deși
 iOS le poate restaura atunci când restaurați o copie de rezervă a dispozitivului
-care conține datele aplicației Pickify. Deblocarea plătită este separată: este
-legată de Contul dvs. Apple și revine cu **Restore Purchase**.
+care conține datele aplicației Pickify. Abonamentul dvs. sau Lifetime Access este
+separat: este legat de Contul dvs. Apple și revine cu **Restore Purchase**.
 
 ## Setări și accesibilitate
 
@@ -294,7 +317,7 @@ solicitările de funcționalități sunt citite cu adevărat.
 
 Pickify este licențiat sub acordul de licență standard al Apple pentru aplicații,
 [Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-Deblocarea este vândută de Apple și este guvernată suplimentar de
+Abonamentul și Lifetime Access sunt vândute de Apple și sunt guvernate suplimentar de
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Politica de confidențialitate

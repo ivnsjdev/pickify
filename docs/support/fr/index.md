@@ -1,14 +1,15 @@
 # Assistance Pickify
 
-**Dernière mise à jour :** 17 septembre 2026
+**Dernière mise à jour :** 6 décembre 2026
 
 Pickify est un générateur aléatoire privé pour iPhone et iPad proposant 18
 façons de choisir un nom, de répartir une équipe, de jouer une partie rapide ou
 de trancher une décision. Ses jeux fonctionnent sur votre appareil, sans
 compte Pickify, sans serveur exploité par le développeur, sans publicité, sans
 outil d'analyse ni de suivi. Une connexion Internet n'est utilisée que lorsque
-les services Apple sont nécessaires pour démarrer l'essai gratuit ou acheter le
-déverrouillage ponctuel, et lorsque vous choisissez d'ouvrir un lien externe.
+les services Apple sont nécessaires pour démarrer l'essai gratuit, vous abonner,
+acheter Lifetime Access ou restaurer un achat, et lorsque vous choisissez
+d'ouvrir un lien externe.
 
 <a id="contact"></a>
 ## Contact
@@ -48,65 +49,88 @@ iPhone, et dans les quatre orientations sur iPad.
 
 ### Dois-je payer avant de pouvoir essayer Pickify ?
 
-Non. Pickify est gratuite au téléchargement et comprend **3 jours gratuits** —
-mais ils ne démarrent pas d'eux-mêmes. La première chose que l'application
-affiche est un écran de déverrouillage comportant un bouton
-**Start 3-Day Free Trial**. Appuyez dessus et l'application s'ouvre
-entièrement : tous les modes et tous les réglages, rien n'est retenu. L'essai
-est un article gratuit sur l'App Store, il ne coûte donc rien et aucune carte
-n'est requise.
+Non. Pickify est gratuite au téléchargement, et vous pouvez ouvrir un mode
+**5 fois** sans rien payer. L'écran d'abonnement apparaît à l'ouverture de
+l'application ; appuyez sur le **X** en haut à droite pour le fermer et
+parcourir l'écran d'accueil. Chaque fois que vous ouvrez un mode, une partie
+gratuite est utilisée — jouer d'autres manches dans ce mode ne coûte rien de
+plus. Une fois les 5 utilisées, ouvrir un mode affiche de nouveau l'écran
+d'abonnement.
 
-Ce premier écran est la porte d'entrée plutôt qu'une publicité que vous pouvez
-fermer — il n'existe pas de version gratuite limitée derrière lui — et il vous
-indique la durée de l'essai et le coût du déverrouillage ponctuel avant que
-vous ne commenciez. Si vous avez déjà acheté Pickify, appuyez plutôt sur
-**Restore Purchase** sur ce même écran.
-
-Une fois les trois jours écoulés, l'écran de déverrouillage réapparaît, et
-l'application s'ouvre à nouveau dès que vous la déverrouillez.
+Sur cet écran, les nouveaux abonnés éligibles peuvent appuyer sur
+**Start 7-Day Free Trial** pour profiter d'une semaine de l'application
+complète : tous les modes et tous les réglages, rien n'est retenu. Si vous
+préférez payer une seule fois, choisissez **Lifetime Access** et appuyez sur
+**Unlock Now**.
 
 ### Combien coûte Pickify ?
 
-Pickify est gratuite au téléchargement, et l'essai de 3 jours ne coûte rien.
-Une fois celui-ci terminé, un **unique achat intégré ponctuel** est nécessaire
-pour la déverrouiller, et ce paiement représente le prix total : il n'y a pas
-d'abonnement, pas de frais mensuels, pas de second achat, et rien dans
-l'application ne coûte davantage par la suite.
+Après les parties gratuites, Pickify nécessite l'un des deux achats suivants, et
+l'écran d'abonnement affiche les deux prix dans votre propre devise avant que
+vous ne choisissiez :
 
-### Serai-je facturé automatiquement à la fin des jours gratuits ?
+- **Annual Plan** — **Pickify Premium**, un abonnement annuel. Les nouveaux
+  abonnés éligibles commencent par un essai gratuit de 7 jours, et il se
+  renouvelle une fois par an jusqu'à ce que vous le résiliiez.
+- **Lifetime Access** — un **seul et unique achat**. Vous payez une fois, il ne
+  se renouvelle jamais, et Pickify reste déverrouillée pour de bon.
 
-Non. Rien ne peut vous facturer automatiquement, car il n'y a pas
-d'abonnement et rien n'a jamais été mis en place pour facturer — les trois
-jours gratuits ne sont pas un arrangement de facturation, et il n'y a rien à
-annuler. Une fois qu'ils sont écoulés, l'application vous demande simplement
-si vous souhaitez la déverrouiller, et si vous n'appuyez jamais sur Unlock,
-vous n'êtes jamais facturé d'un centime.
+Les deux déverrouillent exactement les mêmes choses — tous les modes et tous les
+réglages — et rien dans l'application ne coûte davantage.
 
-### Comment savoir combien de temps il me reste ?
+### Serai-je facturé à la fin de l'essai gratuit ?
 
-Appuyez sur le bouton couronne en haut à droite de l'écran d'accueil. L'écran
-de déverrouillage affiche le nombre de jours restants et le coût du
-déverrouillage ponctuel dans votre propre devise.
+Oui, sauf si vous résiliez. L'essai gratuit de 7 jours est le début de
+l'abonnement annuel : à la fin de celui-ci, Apple prélève le prix annuel et
+l'abonnement se renouvelle ensuite chaque année. Pour éviter d'être facturé,
+résiliez au moins 24 heures avant la fin de l'essai.
+
+Lifetime Access n'a pas d'essai gratuit et rien à renouveler : vous êtes facturé
+une seule fois, lorsque vous appuyez sur **Unlock Now** et confirmez l'achat, et
+plus jamais ensuite.
+
+### Comment résilier mon abonnement ?
+
+Ouvrez l'app **Réglages** sur votre iPhone ou iPad, touchez votre nom, puis
+**Abonnements**, et choisissez Pickify. Les abonnements sont gérés par Apple,
+donc supprimer Pickify ne résilie pas un abonnement. Après la résiliation,
+Pickify reste déverrouillée jusqu'à la fin de la période que vous avez déjà
+payée.
+
+### J'ai déjà acheté Lifetime Access
+
+Vous le conservez, que vous l'ayez acheté dans cette version ou dans une version
+antérieure. Lifetime Access déverrouille tout, sans abonnement et sans rien de
+plus à payer. Si Pickify vous demande de payer, appuyez sur **Restore Purchase**
+sur l'écran d'abonnement ou dans les réglages de Pickify. Toute personne ayant
+démarré l'ancien essai gratuit de 3 jours conserve également le reste de ces
+trois jours.
+
+### Je me suis abonné, puis j'ai acheté Lifetime Access
+
+Acheter Lifetime Access ne résilie pas l'abonnement à votre place, car Apple
+gère les abonnements séparément. Résiliez-le comme indiqué sous
+**Comment résilier mon abonnement ?** ci-dessus, afin qu'il ne se renouvelle
+pas. Lifetime Access maintient Pickify déverrouillée après la fin de
+l'abonnement.
 
 ### J'ai payé mais Pickify est toujours verrouillée
 
-Appuyez sur **Restore Purchase** — il se trouve sur l'écran de déverrouillage,
-ainsi que dans les réglages de Pickify. Le déverrouillage est lié à votre
-compte Apple ; il réapparaît donc sur tout appareil connecté avec le même
-compte, sans coût supplémentaire.
+Appuyez sur **Restore Purchase** — il se trouve sur l'écran d'abonnement,
+ainsi que dans les réglages de Pickify. Votre abonnement ou Lifetime Access est
+lié à votre compte Apple ; il réapparaît donc sur tout appareil connecté avec
+le même compte, sans coût supplémentaire.
 
 Si la restauration ne fonctionne pas, assurez-vous d'être connecté à
 l'App Store avec le compte Apple utilisé pour l'achat, puis envoyez-nous un
 e-mail.
 
-### J'ai réinstallé Pickify — ai-je droit à 3 nouveaux jours ?
+### Ai-je de nouveau droit à l'essai gratuit si je réinstalle l'application ?
 
-Non. Les trois jours courent à partir du moment où vous avez appuyé sur
-**Start 3-Day Free Trial**, et ce démarrage est enregistré sur votre compte
-Apple plutôt que sur l'appareil — supprimer puis réinstaller l'application, ou
-vous connecter sur un autre appareil, reprend donc les mêmes trois jours au
-lieu d'en démarrer de nouveaux. Si une réinstallation ne récupère pas un essai
-encore en cours, appuyez sur **Restore Purchase**.
+Non. L'essai gratuit est proposé une seule fois par compte Apple, par Apple ;
+supprimer puis réinstaller Pickify ou passer à un autre appareil n'en démarre
+donc pas un nouveau. Un abonnement que vous avez déjà réapparaît avec
+**Restore Purchase**.
 
 ### Comment obtenir un remboursement ?
 
@@ -119,8 +143,8 @@ de remboursements nous-mêmes. Faites votre demande sur
 Oui. Pickify n'a ni serveur, ni outil d'analyse, ni publicité, ni SDK tiers.
 Elle n'envoie nulle part vos listes, résultats, paramètres ou progression de
 prix. Ses jeux fonctionnent hors ligne. StoreKit communique avec Apple pour
-afficher le prix local, démarrer l'essai gratuit, et vérifier ou restaurer le
-déverrouillage ponctuel ; Pickify ne reçoit pas votre compte Apple ni vos
+afficher le prix local, démarrer l'essai gratuit ou l'abonnement, acheter
+Lifetime Access, et vérifier ou restaurer un achat ; Pickify ne reçoit pas votre compte Apple ni vos
 informations de paiement. Consultez la
 [Politique de confidentialité](../../privacy/fr/) pour plus de détails.
 
@@ -243,11 +267,10 @@ probabilités sur l'écran Mystery Box.
 
 ### Où puis-je voir et équiper ce que j'ai gagné ?
 
-Le bouton palette sur l'écran d'accueil ouvre votre collection de skins ;
-équipez un skin depuis le sélecteur à l'intérieur du mode qui le porte. Les
-célébrations et les sons de victoire se choisissent dans les réglages de
-Pickify, et leurs galeries montrent ce que vous avez gagné et ce qui reste
-verrouillé.
+Le bouton baguette sur l'écran d'accueil ouvre votre collection ; équipez un
+skin depuis le sélecteur à l'intérieur du mode qui le porte. Les célébrations
+et les sons de victoire se choisissent dans les réglages de Pickify, et leurs
+galeries montrent ce que vous avez gagné et ce qui reste verrouillé.
 
 ### J'ai supprimé ou réinstallé l'application et mes prix ont disparu
 
@@ -255,8 +278,9 @@ Les prix déverrouillés sont stockés dans les données locales de
 l'application — il n'existe ni compte Pickify ni synchronisation iCloud.
 Supprimer l'application les retire normalement, bien qu'iOS puisse les
 restaurer lorsque vous restaurez une sauvegarde d'appareil contenant les
-données de l'application Pickify. Le déverrouillage payant est distinct : il
-est lié à votre compte Apple et réapparaît avec **Restore Purchase**.
+données de l'application Pickify. Votre abonnement ou Lifetime Access est
+distinct : il est lié à votre compte Apple et réapparaît avec
+**Restore Purchase**.
 
 ## Réglages et accessibilité
 
@@ -321,7 +345,8 @@ les demandes de fonctionnalités sont véritablement lues.
 Pickify est concédée sous licence selon l'accord de licence standard d'Apple
 pour les applications, le
 [Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-Le déverrouillage est vendu par Apple et est également régi par les
+L'abonnement et Lifetime Access sont vendus par Apple et sont également régis
+par les
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Politique de confidentialité

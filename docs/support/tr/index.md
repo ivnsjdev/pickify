@@ -1,14 +1,15 @@
 # Pickify Destek
 
-**Son güncelleme:** 17 Eylül 2026
+**Son güncelleme:** 6 Aralık 2026
 
 Pickify, bir isim seçmenin, bir takımı bölmenin, hızlı bir oyun oynamanın
 veya bir karara varmanın 18 yolunu sunan, iPhone ve iPad için özel bir
 rastgele seçici uygulamasıdır. Oyunları cihazında çalışır; Pickify hesabı,
 geliştirici tarafından işletilen sunucu, reklam, analitik veya izleme
-yoktur. İnternet bağlantısı yalnızca ücretsiz denemeyi başlatmak veya tek
-seferlik kilit açmayı satın almak için Apple hizmetlerine ihtiyaç
-duyulduğunda ve harici bir bağlantı açmayı seçtiğinde kullanılır.
+yoktur. İnternet bağlantısı yalnızca ücretsiz denemeyi başlatmak, abone olmak,
+Lifetime Access satın almak veya bir satın almayı geri yüklemek için Apple
+hizmetlerine ihtiyaç duyulduğunda ve harici bir bağlantı açmayı seçtiğinde
+kullanılır.
 
 <a id="contact"></a>
 
@@ -46,61 +47,82 @@ iki yatay yönde, iPad'de ise dört yönün tamamında çalışır.
 
 ### Pickify'ı denemeden önce ödeme yapmam gerekiyor mu?
 
-Hayır. Pickify indirmesi ücretsizdir ve **3 ücretsiz gün** içerir — ancak
-bunlar kendiliğinden başlamaz. Uygulamanın gösterdiği ilk şey, **Start
-3-Day Free Trial** düğmesini taşıyan bir kilit açma ekranıdır. Ona dokun ve
-tüm uygulama açılır: her mod ve her ayar, hiçbir şey geride tutulmadan.
-Deneme, App Store'da ücretsiz bir öğedir, bu nedenle hiçbir ücret alınmaz ve
-hiçbir kart dahil edilmez.
+Hayır. Pickify indirmesi ücretsizdir ve hiçbir şey ödemeden bir modu **5 kez**
+açabilirsin. Uygulama açıldığında abonelik ekranı görünür; onu kapatmak ve ana
+ekrana göz atmak için sağ üst köşesindeki **X**'e dokun. Bir modu her açtığında
+bir ücretsiz oynama hakkı kullanılır — o modun içinde daha fazla tur oynamak
+ekstra bir ücrete tabi değildir. 5 hakkın tamamı kullanıldığında, bir mod açmak
+abonelik ekranını yeniden gösterir.
 
-O ilk ekran, kapatabileceğin bir reklam değil, ön kapıdır — arkasında
-kısıtlanmış bir ücretsiz sürüm yoktur — ve başlamadan önce denemenin ne
-kadar süreceğini ve tek seferlik kilit açmanın ne kadara mal olduğunu
-söyler. Pickify'ı zaten satın aldıysan, aynı ekranda bunun yerine **Restore
-Purchase**'a dokun.
-
-Üç gün dolduğunda kilit açma ekranı tekrar gelir ve kilidini açar açmaz
-uygulama tekrar açılır.
+O ekranda, uygun yeni aboneler tüm uygulamayı bir hafta boyunca kullanmak için
+**Start 7-Day Free Trial**'a dokunabilir: her mod ve her ayar, hiçbir şey geride
+tutulmadan. Bir kez ödemeyi tercih edersen **Lifetime Access**'i seç ve
+**Unlock Now**'a dokun.
 
 ### Pickify'ın fiyatı nedir?
 
-Pickify indirmesi ücretsizdir ve 3 günlük deneme hiçbir ücret almaz. Deneme
-bittikten sonra kilidini açmak için **tek seferlik bir uygulama içi satın
-alma** gerekir ve bu ödeme tam fiyattır: abonelik, aylık ücret, ikinci bir
-satın alma yoktur ve uygulama içindeki hiçbir şey sonrasında ekstra ücrete
-tabi değildir.
+Ücretsiz oynama hakları bittikten sonra Pickify iki satın alımdan birini
+gerektirir ve abonelik ekranı, seçim yapmadan önce iki fiyatı da kendi para
+biriminde gösterir:
 
-### Ücretsiz günler bittiğinde otomatik olarak ücretlendirilir miyim?
+- **Annual Plan** — **Pickify Premium**, yıllık bir abonelik. Uygun olan yeni
+  aboneler 7 günlük ücretsiz denemeyle başlar ve abonelik iptal edene kadar
+  yılda bir kez yenilenir.
+- **Lifetime Access** — **tek seferlik tek bir satın alım**. Bir kez ödersin,
+  asla yenilenmez ve Pickify'ın kilidi kalıcı olarak açık kalır.
 
-Hayır. Hiçbir şey seni otomatik olarak ücretlendiremez, çünkü abonelik
-yoktur ve fatura kesmek üzere hiçbir şey kurulmamıştır — üç ücretsiz gün bir
-faturalandırma anlaşması değildir ve iptal edilecek hiçbir şey yoktur.
-Süreleri dolduğunda uygulama sadece kilidini açmak isteyip istemediğini
-sorar ve Unlock'a asla dokunmazsan asla bir kuruş ücretlendirilmezsin.
+İkisi de tamamen aynı şeylerin kilidini açar — her mod ve her ayar — ve uygulama
+içindeki hiçbir şey ekstra ücrete tabi değildir.
 
-### Ne kadar zamanım kaldığını nasıl bilebilirim?
+### Ücretsiz deneme bittiğinde ücretlendirilecek miyim?
 
-Ana ekranın sağ üstündeki taç düğmesine dokun. Kilit açma ekranı kalan
-günlerini ve tek seferlik kilit açmanın kendi para biriminde ne kadara mal
-olduğunu gösterir.
+Evet, iptal etmediğin sürece. 7 günlük ücretsiz deneme, yıllık aboneliğin
+başlangıcıdır: deneme bittiğinde Apple yıllık fiyatı tahsil eder ve abonelik
+bundan sonra her yıl yenilenir. Ücretlendirilmemek için denemenin bitiminden en
+az 24 saat önce iptal et.
+
+Lifetime Access'in ücretsiz denemesi ve yenilenecek bir yanı yoktur:
+**Unlock Now**'a dokunup satın almayı onayladığında bir kez ücretlendirilirsin ve
+bir daha asla ücretlendirilmezsin.
+
+### Aboneliğimi nasıl iptal ederim?
+
+iPhone veya iPad'inde **Ayarlar** uygulamasını aç, adına dokun, ardından
+**Abonelikler**'e dokun ve Pickify'ı seç. Abonelikler Apple tarafından
+yönetilir, bu nedenle Pickify'ı silmek bir aboneliği iptal etmez. İptal ettikten
+sonra Pickify, ödemesini zaten yaptığın dönemin sonuna kadar kilidi açık kalır.
+
+### Lifetime Access'i zaten satın aldım
+
+İster bu sürümde ister önceki bir sürümde satın almış ol, erişimini korursun.
+Lifetime Access, abonelik olmadan ve başka bir şey ödemeden her şeyin kilidini
+açar. Pickify senden ödeme yapmanı isterse, abonelik ekranında veya Pickify'ın
+ayarlarında **Restore Purchase**'a dokun. Önceki 3 günlük ücretsiz denemeyi
+başlatmış olan herkes de bu üç günün kalanını korur.
+
+### Abone oldum, sonra Lifetime Access satın aldım
+
+Lifetime Access satın almak aboneliği senin yerine iptal etmez, çünkü Apple
+abonelikleri ayrı olarak yönetir. Yenilenmemesi için aboneliği yukarıdaki
+**Aboneliğimi nasıl iptal ederim?** bölümünde anlatıldığı şekilde iptal et.
+Lifetime Access, abonelik sona erdikten sonra Pickify'ın kilidini açık tutar.
 
 ### Ödeme yaptım ama Pickify hâlâ kilitli
 
-**Restore Purchase**'a dokun — bu, kilit açma ekranında ve Pickify'ın
-ayarlarında bulunur. Kilit açma, Apple Hesabına bağlıdır, bu nedenle aynı
-hesapla oturum açılmış herhangi bir cihazda ekstra ücret ödemeden geri
+**Restore Purchase**'a dokun — bu, abonelik ekranında ve Pickify'ın ayarlarında
+bulunur. Aboneliğin veya Lifetime Access'in Apple Hesabına bağlıdır, bu nedenle
+aynı hesapla oturum açılmış herhangi bir cihazda ekstra ücret ödemeden geri
 gelir.
 
 Geri yükleme çalışmazsa, satın almak için kullandığın Apple Hesabıyla App
 Store'da oturum açtığından emin ol, ardından bize e-posta gönder.
 
-### Pickify'ı yeniden yükledim — başka 3 gün alır mıyım?
+### Yeniden yüklersem ücretsiz denemeyi tekrar alır mıyım?
 
-Hayır. Üç gün, **Start 3-Day Free Trial**'a dokunduğun andan itibaren
-işler ve bu başlangıç cihazda değil Apple Hesabına karşı kaydedilir — bu
-nedenle silip yeniden yüklemek veya başka bir cihazda oturum açmak, yeni
-günler başlatmak yerine aynı üç günü devam ettirir. Yeniden yükleme hâlâ
-devam eden bir denemeyi devam ettirmezse, **Restore Purchase**'a dokun.
+Hayır. Ücretsiz deneme, Apple tarafından her Apple Hesabı için bir kez sunulur,
+bu nedenle Pickify'ı silip yeniden yüklemek veya başka bir cihaza geçmek yeni
+bir deneme başlatmaz. Zaten sahip olduğun bir abonelik **Restore Purchase** ile
+geri gelir.
 
 ### Nasıl para iadesi alırım?
 
@@ -114,9 +136,10 @@ talep et.
 Evet. Pickify'ın sunucusu, analitiği, reklamı veya üçüncü taraf SDK'ları
 yoktur. Listelerini, sonuçlarını, ayarlarını veya ödül ilerlemeni hiçbir
 yere göndermez. Oyunları çevrimdışı çalışır. StoreKit, yerel fiyatı
-göstermek, ücretsiz denemeyi başlatmak ve tek seferlik kilit açmayı
-kontrol etmek veya geri yüklemek için Apple ile iletişim kurar; Pickify
-Apple Hesabını veya ödeme bilgilerini almaz. Ayrıntılar için
+göstermek, ücretsiz denemeyi veya aboneliği başlatmak, Lifetime Access satın
+almak ve bir satın almayı kontrol etmek veya geri yüklemek için Apple ile
+iletişim kurar; Pickify Apple
+Hesabını veya ödeme bilgilerini almaz. Ayrıntılar için
 [Gizlilik Politikası](../../privacy/tr/)'na bak.
 
 ### Pickify çocuklar ve sınıflar için uygun mu?
@@ -231,7 +254,7 @@ görebilirsin.
 
 ### Kazandığım şeyi nerede görüp kullanabilirim?
 
-Ana ekrandaki palet düğmesi skin koleksiyonunu açar; bir skin'i taşıdığı
+Ana ekrandaki sihirli değnek düğmesi koleksiyonunu açar; bir skin'i taşıdığı
 modun içindeki seçiciden tak. Kutlamalar ve kazanma sesleri Pickify'ın
 ayarlarında seçilir ve galerileri ne kazandığını ve neyin hâlâ kilitli
 olduğunu gösterir.
@@ -241,8 +264,8 @@ olduğunu gösterir.
 Açılan ödüller uygulamanın yerel verilerinde saklanır — Pickify hesabı veya
 iCloud senkronizasyonu yoktur. Uygulamayı silmek genellikle onları kaldırır,
 ancak Pickify'ın uygulama verilerini içeren bir cihaz yedeğini geri
-yüklediğinde iOS bunları geri yükleyebilir. Ücretli kilit açma ayrıdır: Apple
-Hesabına bağlıdır ve **Restore Purchase** ile geri gelir.
+yüklediğinde iOS bunları geri yükleyebilir. Aboneliğin veya Lifetime Access'in
+ayrıdır: Apple Hesabına bağlıdır ve **Restore Purchase** ile geri gelir.
 
 ## Ayarlar ve erişilebilirlik
 
@@ -304,7 +327,8 @@ en yararlı olanlardır ve özellik istekleri gerçekten okunur.
 
 Pickify, Apple'ın uygulamalar için standart lisans sözleşmesi olan
 [Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
-kapsamında lisanslanmıştır. Kilit açma Apple tarafından satılır ve ayrıca
+kapsamında lisanslanmıştır. Abonelik ve Lifetime Access Apple tarafından
+satılır ve ayrıca
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/)
 tarafından yönetilir.
 

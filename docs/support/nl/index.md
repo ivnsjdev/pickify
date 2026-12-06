@@ -1,15 +1,15 @@
 # Pickify-support
 
-**Laatst bijgewerkt:** 17 september 2026
+**Laatst bijgewerkt:** 6 december 2026
 
-Pickify is een privérandomizer voor iPhone en iPad met 18 manieren om een
-naam te kiezen, een team te verdelen, een snel spelletje te spelen of een
-beslissing te nemen. De spellen draaien op je apparaat, zonder
-Pickify-account, geen server die door de ontwikkelaar wordt beheerd, geen
-advertenties, geen analytics en geen tracking. Er wordt alleen een
-internetverbinding gebruikt wanneer Apple-diensten nodig zijn om de gratis
-proefperiode te starten of de eenmalige ontgrendeling te kopen, en wanneer je
-ervoor kiest een externe link te openen.
+Pickify is een privérandomizer voor iPhone en iPad met 18 manieren om een naam
+te kiezen, een team te verdelen, een snel spelletje te spelen of een beslissing
+te nemen. De spellen draaien op je apparaat, zonder Pickify-account, geen server
+die door de ontwikkelaar wordt beheerd, geen advertenties, geen analytics en
+geen tracking. Er wordt alleen een internetverbinding gebruikt wanneer
+Apple-diensten nodig zijn om de gratis proefperiode te starten, een abonnement
+af te sluiten, Lifetime Access te kopen of een aankoop te herstellen, en wanneer
+je ervoor kiest een externe link te openen.
 
 <a id="contact"></a>
 
@@ -49,62 +49,84 @@ iPad.
 
 ### Moet ik betalen voordat ik Pickify kan uitproberen?
 
-Nee. Pickify is gratis te downloaden en bevat **3 gratis dagen** — maar die
-beginnen niet vanzelf. Het eerste dat de app toont is een ontgrendelscherm
-met een **Start 3-Day Free Trial**-knop. Tik erop en de hele app gaat open:
-elke modus en elke instelling, niets achtergehouden. De proefperiode is een
-gratis item in de App Store, dus deze kost niets en er komt geen betaalkaart
-aan te pas.
+Nee. Pickify is gratis te downloaden en je kunt **5 keer** een modus openen
+zonder iets te betalen. Het abonnementsscherm verschijnt wanneer de app opent;
+tik op de **X** rechtsboven om het te sluiten en op het beginscherm rond te
+kijken. Elke keer dat je een modus opent, wordt er één gratis spelbeurt
+gebruikt — meer rondes spelen binnen die modus kost niets extra. Wanneer alle
+5 zijn gebruikt, toont het openen van een modus opnieuw het abonnementsscherm.
 
-Dat eerste scherm is de voordeur, geen advertentie die je kunt sluiten — er
-is geen afgeslankte gratis versie erachter — en het vertelt je hoelang de
-proefperiode duurt en wat de eenmalige ontgrendeling kost voordat je begint.
-Als je Pickify al hebt gekocht, tik dan op datzelfde scherm op **Restore
-Purchase**.
-
-Wanneer de drie dagen voorbij zijn, verschijnt het ontgrendelscherm weer, en
-de app opent weer zodra je hem ontgrendelt.
+Op dat scherm kunnen nieuwe abonnees die in aanmerking komen op
+**Start 7-Day Free Trial** tikken voor een week met de hele app: elke modus en
+elke instelling, niets achtergehouden. Als je liever één keer betaalt, kies dan
+**Lifetime Access** en tik op **Unlock Now**.
 
 ### Hoeveel kost Pickify?
 
-Pickify is gratis te downloaden, en de proefperiode van 3 dagen kost niets.
-Als deze afloopt, is één **eenmalige in-app-aankoop** nodig om te
-ontgrendelen, en die betaling is de volledige prijs: er is geen abonnement,
-geen maandelijkse vergoeding, geen tweede aankoop, en niets binnen de app
-kost daarna extra.
+Na de gratis spelbeurten heeft Pickify een van twee aankopen nodig, en het
+abonnementsscherm toont beide prijzen in je eigen valuta voordat je kiest:
 
-### Word ik automatisch in rekening gebracht wanneer de gratis dagen aflopen?
+- **Annual Plan** — **Pickify Premium**, een jaarabonnement. Nieuwe abonnees die
+  daarvoor in aanmerking komen, beginnen met een gratis proefperiode van 7
+  dagen, en het abonnement wordt eens per jaar verlengd totdat je opzegt.
+- **Lifetime Access** — een **enkele eenmalige aankoop**. Je betaalt één keer,
+  het wordt nooit verlengd en Pickify blijft voorgoed ontgrendeld.
 
-Nee. Niets kan je automatisch in rekening brengen, want er is geen abonnement
-en er is nooit iets ingesteld om te factureren — de drie gratis dagen zijn
-geen factureringsregeling, en er is niets om op te zeggen. Wanneer ze voorbij
-zijn, vraagt de app gewoon of je hem wilt ontgrendelen, en als je nooit op
-Unlock tikt, wordt je nooit iets in rekening gebracht.
+Beide ontgrendelen precies hetzelfde — elke modus en elke instelling — en niets
+binnen de app kost extra.
 
-### Hoe weet ik hoeveel tijd ik nog heb?
+### Word ik in rekening gebracht wanneer de gratis proefperiode afloopt?
 
-Tik op de kroonknop rechtsboven op het beginscherm. Het ontgrendelscherm
-toont hoeveel dagen je nog hebt en wat de eenmalige ontgrendeling kost in je
-eigen valuta.
+Ja, tenzij je opzegt. De gratis proefperiode van 7 dagen is het begin van het
+jaarabonnement: wanneer die afloopt, brengt Apple de jaarprijs in rekening en
+wordt het abonnement daarna elk jaar verlengd. Om te voorkomen dat er iets in
+rekening wordt gebracht, zeg je ten minste 24 uur voordat de proefperiode
+afloopt op.
+
+Lifetime Access heeft geen gratis proefperiode en niets om te verlengen: je
+betaalt één keer, wanneer je op **Unlock Now** tikt en de aankoop bevestigt, en
+daarna wordt er nooit meer iets in rekening gebracht.
+
+### Hoe zeg ik mijn abonnement op?
+
+Open de app **Instellingen** op je iPhone of iPad, tik op je naam en daarna op
+**Abonnementen**, en kies Pickify. Abonnementen worden door Apple beheerd, dus
+het verwijderen van Pickify zegt een abonnement niet op. Nadat je hebt
+opgezegd, blijft Pickify ontgrendeld tot het einde van de periode waarvoor je
+al hebt betaald.
+
+### Ik heb Lifetime Access al gekocht
+
+Die houd je, of je die nu in deze versie of in een eerdere hebt gekocht.
+Lifetime Access ontgrendelt alles, zonder abonnement en zonder dat je nog iets
+hoeft te betalen. Als Pickify je vraagt om te betalen, tik dan op
+**Restore Purchase** op het abonnementsscherm of in de instellingen van Pickify.
+Wie de eerdere gratis proefperiode van 3 dagen is gestart, houdt ook de rest van
+die drie dagen.
+
+### Ik had een abonnement en kocht daarna Lifetime Access
+
+Het kopen van Lifetime Access zegt het abonnement niet voor je op, omdat Apple
+abonnementen apart beheert. Zeg het op zoals hierboven beschreven onder
+**Hoe zeg ik mijn abonnement op?**, zodat het niet wordt verlengd. Lifetime
+Access houdt Pickify ontgrendeld nadat het abonnement is afgelopen.
 
 ### Ik heb betaald, maar Pickify is nog steeds vergrendeld
 
-Tik op **Restore Purchase** — deze staat op het ontgrendelscherm en in de
-instellingen van Pickify. De ontgrendeling is gekoppeld aan je Apple-account,
-dus deze komt terug op elk apparaat waarop je met hetzelfde account bent
-ingelogd, zonder extra kosten.
+Tik op **Restore Purchase** — deze staat op het abonnementsscherm en in de
+instellingen van Pickify. Je abonnement of Lifetime Access is gekoppeld aan je
+Apple-account, dus het komt terug op elk apparaat waarop je met hetzelfde
+account bent ingelogd, zonder extra kosten.
 
-Als herstellen niet werkt, controleer dan of je in de App Store bent
-ingelogd met het Apple-account waarmee je hebt gekocht, en mail ons daarna.
+Als herstellen niet werkt, controleer dan of je in de App Store bent ingelogd
+met het Apple-account waarmee je hebt gekocht, en mail ons daarna.
 
-### Ik heb Pickify opnieuw geïnstalleerd — krijg ik nog 3 dagen?
+### Krijg ik de gratis proefperiode opnieuw als ik de app opnieuw installeer?
 
-Nee. De drie dagen lopen vanaf het moment dat je op **Start 3-Day Free
-Trial** tikte, en die start wordt geregistreerd bij je Apple-account in
-plaats van op het apparaat — dus verwijderen en opnieuw installeren, of
-inloggen op een ander apparaat, pakt dezelfde drie dagen weer op in plaats
-van nieuwe te starten. Als een herinstallatie een nog lopende proefperiode
-niet oppikt, tik dan op **Restore Purchase**.
+Nee. De gratis proefperiode wordt door Apple één keer per Apple-account
+aangeboden, dus Pickify verwijderen en opnieuw installeren of overstappen naar
+een ander apparaat start geen nieuwe. Een abonnement dat je al hebt, komt
+terug met **Restore Purchase**.
 
 ### Hoe krijg ik een terugbetaling?
 
@@ -114,12 +136,12 @@ terugbetalingen uitgeven. Vraag er een aan op
 
 ### Is Pickify privé?
 
-Ja. Pickify heeft geen server, geen analytics, geen advertenties en geen
-SDK's van derden. De app verzendt je lijsten, resultaten, instellingen of
-prijsvoortgang nergens naartoe. De spellen werken offline. StoreKit
-communiceert met Apple om de lokale prijs te tonen, de gratis proefperiode te
-starten en de eenmalige ontgrendeling te controleren of te herstellen;
-Pickify ontvangt je Apple-account of betaalgegevens niet. Zie het
+Ja. Pickify heeft geen server, geen analytics, geen advertenties en geen SDK's
+van derden. De app verzendt je lijsten, resultaten, instellingen of
+prijsvoortgang nergens naartoe. De spellen werken offline. StoreKit communiceert
+met Apple om de lokale prijs te tonen, de gratis proefperiode of het abonnement
+te starten, Lifetime Access te kopen en een aankoop te controleren of te
+herstellen; Pickify ontvangt je Apple-account of betaalgegevens niet. Zie het
 [Privacybeleid](../../privacy/nl/) voor meer details.
 
 ### Is Pickify geschikt voor kinderen en klaslokalen?
@@ -240,19 +262,19 @@ Mystery Box-scherm.
 
 ### Waar zie en gebruik ik wat ik heb gewonnen?
 
-De paletknop op het beginscherm opent je skincollectie; rust een skin uit
-via de kiezer binnen de modus die hem draagt. Vieringen en winstgeluiden
-worden gekozen in de instellingen van Pickify, en de galerijen daar tonen wat
-je hebt gewonnen en wat nog vergrendeld is.
+De toverstafknop op het beginscherm opent je collectie; rust een skin uit via
+de kiezer binnen de modus die hem draagt. Vieringen en winstgeluiden worden
+gekozen in de instellingen van Pickify, en de galerijen daar tonen wat je hebt
+gewonnen en wat nog vergrendeld is.
 
 ### Ik heb de app verwijderd of opnieuw geïnstalleerd en mijn prijzen zijn weg
 
 Ontgrendelde prijzen worden opgeslagen in de lokale gegevens van de app — er
 is geen Pickify-account of iCloud-synchronisatie. Het verwijderen van de app
 verwijdert ze normaal gesproken, hoewel iOS ze kan herstellen wanneer je een
-apparaatback-up herstelt die de app-gegevens van Pickify bevat. De betaalde
-ontgrendeling staat hier los van: deze is gekoppeld aan je Apple-account en
-komt terug met **Restore Purchase**.
+apparaatback-up herstelt die de app-gegevens van Pickify bevat. Je abonnement
+of Lifetime Access staat hier los van: het is gekoppeld aan je Apple-account
+en komt terug met **Restore Purchase**.
 
 ## Instellingen en toegankelijkheid
 
@@ -312,10 +334,10 @@ functieverzoeken worden daadwerkelijk gelezen.
 
 ## Gebruiksvoorwaarden
 
-Pickify is gelicentieerd onder Apples standaardlicentieovereenkomst voor
-apps, de
+Pickify is gelicentieerd onder Apples standaardlicentieovereenkomst voor apps,
+de
 [Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-De ontgrendeling wordt door Apple verkocht en valt daarnaast onder de
+Het abonnement en Lifetime Access worden door Apple verkocht en vallen daarnaast onder de
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Privacybeleid

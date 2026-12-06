@@ -2,16 +2,17 @@
 
 **Effective date:** 6 September 2026
 
-**Last updated:** 17 September 2026
+**Last updated:** 6 December 2026
 
 ## The short version
 
 Pickify does not collect or transmit the names, lists, results, settings, or game
 progress you use in the app. There is no Pickify server, analytics, advertising,
 tracking, or third-party SDK. Gameplay happens on your device. StoreKit
-communicates with Apple only to start the free trial and to provide and verify
-the one-time unlock, and you can choose to leave the app through clearly
-labelled external links.
+communicates with Apple only to offer, start, and verify the yearly subscription
+and its free trial, to sell and verify the one-time Lifetime Access purchase, and
+to recognise purchases made in earlier versions. You can choose to leave the app
+through clearly labelled external links.
 
 ## Who we are
 
@@ -34,6 +35,7 @@ iOS's standard app preferences storage. We never receive it.
 | Equipped and unlocked skins, celebrations, and win sounds | On your device | No |
 | Mystery Box totals and prize progress | On your device | No |
 | Language, appearance, animation, confetti, and haptic preferences | On your device | No |
+| How many of the free plays you have used | On your device | No |
 | Any other per-mode game setting or switch you change | On your device | No |
 
 The app does not transmit any of this information to us or to another company.
@@ -80,22 +82,33 @@ from your device or sends anything from it.
 
 ## Purchases
 
-Pickify is free to download and includes a **3-day free trial** that you start
-yourself, by tapping **Start 3-Day Free Trial** on the app's unlock screen. The
-trial is a free item on the App Store: it costs nothing, nothing is charged for
-it, and it is not a subscription trial. When the three days are up, a single
-one-time in-app purchase unlocks the app permanently. There is no subscription,
-nothing renews, and nothing inside the app costs extra afterwards. Both the trial
-and the unlock are handled entirely by **Apple** through the App Store, and each
+Pickify is free to download. Without a purchase you can browse the home screen
+and open a mode **5 times in total**; the count of free plays used is kept on your
+device only. After that, playing takes one of two purchases, both of which unlock
+every mode:
+
+- **Pickify Premium**, an auto-renewing **yearly subscription**. New subscribers
+  who are eligible start with a **7-day free trial**; when it ends, the
+  subscription renews at the yearly price shown on the subscription screen in your
+  local currency, and keeps renewing each year until you cancel. You can cancel at
+  any time in your Apple Account's subscription settings, at least 24 hours before
+  the renewal date to avoid the next charge.
+- **Lifetime Access**, a single **one-time purchase** at the price shown on the
+  same screen. It unlocks Pickify permanently, never renews, and is never charged
+  again.
+
+Lifetime Access bought in an earlier version of Pickify still counts, and anyone
+who started the earlier free 3-day trial keeps the rest of those three days.
+
+All purchases are handled entirely by **Apple** through the App Store, and each
 one leaves a record on your Apple Account that Apple keeps. StoreKit communicates
-with Apple to retrieve the unlock's storefront price, check whether the current
-Apple Account already holds the trial or the unlock, read the date the trial was
-started so the three days can be counted, and complete or restore a purchase.
-We never receive your Apple Account credentials, payment details, card number,
-or billing address, and we do not
-operate a purchase server. The StoreKit answers are used on the device to decide
-whether Pickify is unlocked and are not sent to us. Nothing renews and nothing
-is charged automatically. Apple's processing is covered by its
+with Apple to retrieve the storefront prices of the subscription and Lifetime
+Access and whether you are eligible for the free trial, check whether the current Apple Account holds an
+active subscription, Lifetime Access, or the earlier trial, and complete or
+restore a purchase. We never receive your Apple Account credentials, payment
+details, card number, or billing address, and we do not operate a purchase
+server. The StoreKit answers are used on the device to decide whether Pickify is
+unlocked and are not sent to us. Apple's processing is covered by its
 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/)
 notice. Purchases are governed by the
 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/),
@@ -159,6 +172,8 @@ its lists, preferences, local game progress, and unlocked prizes from that
 device. Pickify itself keeps no server copy. iCloud or computer device backups
 are controlled separately by you and Apple and may still contain app data; Apple
 explains how to [manage iCloud backups](https://support.apple.com/en-us/108922).
+Deleting the app does not cancel a subscription: cancel it in your Apple Account's
+subscription settings.
 
 Support emails are separate from app data. You may request deletion of support
 correspondence as described above, subject to any information we must retain for
