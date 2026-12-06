@@ -47,14 +47,14 @@ Pickify requiere iOS o iPadOS 18 o posterior. Funciona en vertical y en
 cualquiera de las dos orientaciones horizontales en iPhone, y en las cuatro
 orientaciones en iPad.
 
-### ¿Por qué veo la pantalla Update Available?
+### ¿Por qué veo la pantalla «Hay una nueva versión»?
 
 Apple ha publicado una versión de Pickify más reciente que la instalada en tu
-dispositivo. Pulsa **Update Now** para abrir
+dispositivo. Pulsa **Actualizar** para abrir
 [Pickify en la App Store](https://apps.apple.com/app/id6808896216), instala la
 actualización y vuelve a abrir Pickify. La pantalla de actualización se cierra
 cuando la versión instalada está al día. No tiene botón de cerrar porque se
-necesita una actualización para seguir jugando. **Check again** repite la
+necesita una actualización para seguir jugando. **Comprobar de nuevo** repite la
 comprobación de versión si ya has actualizado o si la ficha de la App Store
 acaba de cambiar.
 

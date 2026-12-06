@@ -41,13 +41,13 @@ Glass Bridge 以及 Turn Order。
 Pickify 需要 iOS 或 iPadOS 18 以上版本。在 iPhone 上支援直向及兩種橫向模式,
 在 iPad 上則支援全部四種方向。
 
-### 為什麼我會看到 Update Available 畫面？
+### 為什麼我會看到「新版本已推出」畫面？
 
-Apple 已發布比你裝置上安裝的版本還新的 Pickify 版本。點選 **Update Now** 開啟
+Apple 已發布比你裝置上安裝的版本還新的 Pickify 版本。點選 **更新** 開啟
 [App Store 上的 Pickify](https://apps.apple.com/app/id6808896216)，安裝更新後，
 再重新開啟 Pickify。當已安裝的版本為最新版本時，更新畫面就會關閉。由於必須更新
 才能繼續遊玩，此畫面沒有關閉按鈕。如果你已經更新，或 App Store 頁面剛剛有所變更，
-**Check again** 會重新執行版本檢查。
+**再次檢查** 會重新執行版本檢查。
 
 如果你無法更新，請確認你已連上網路，且你 Apple 帳號的 App Store 地區已提供該更新。
 如果問題持續發生，請寄信給我們，並附上你已安裝的 Pickify 版本與更新畫面的截圖。

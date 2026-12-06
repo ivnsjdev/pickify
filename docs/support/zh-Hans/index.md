@@ -30,9 +30,9 @@ Pickify 包含 **19种模式**：Dice、Coin、Cards、Wheel、Arrow、Shortest 
 
 Pickify 需要 iOS 或 iPadOS 18 或更高版本。在 iPhone 上支持竖屏和任一横屏方向，在 iPad 上支持全部四种方向。
 
-### 为什么我看到 Update Available 屏幕？
+### 为什么我看到“新版本已推出”屏幕？
 
-Apple 已发布比您设备上安装的版本更高的 Pickify 版本。点按 **Update Now** 打开 [App Store 上的 Pickify](https://apps.apple.com/app/id6808896216)，安装更新，然后重新打开 Pickify。当已安装的版本为最新版本时，更新屏幕会关闭。该屏幕没有关闭按钮，因为必须更新才能继续游玩。如果您已经更新，或 App Store 页面刚刚发生变化，**Check again** 会重新进行版本检查。
+Apple 已发布比您设备上安装的版本更高的 Pickify 版本。点按 **更新** 打开 [App Store 上的 Pickify](https://apps.apple.com/app/id6808896216)，安装更新，然后重新打开 Pickify。当已安装的版本为最新版本时，更新屏幕会关闭。该屏幕没有关闭按钮，因为必须更新才能继续游玩。如果您已经更新，或 App Store 页面刚刚发生变化，**再次检查** 会重新进行版本检查。
 
 如果您无法更新，请检查您是否已联网，以及该更新在您 Apple 账户的 App Store 地区是否可用。如果问题仍然存在，请给我们发送电子邮件，并附上您已安装的 Pickify 版本号和更新屏幕的截图。如果首次版本检查无法连接到 Apple，Pickify 会正常打开；在更新屏幕出现后失败的版本检查不会关闭该屏幕。
 

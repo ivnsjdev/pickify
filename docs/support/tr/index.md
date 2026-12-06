@@ -46,14 +46,14 @@ istediğin sıraya sürükle. Sıralaman cihazda kaydedilir.
 Pickify, iOS veya iPadOS 18 ya da üstünü gerektirir. iPhone'da dikey ve her
 iki yatay yönde, iPad'de ise dört yönün tamamında çalışır.
 
-### Neden Update Available ekranını görüyorum?
+### Neden “Yeni bir sürüm hazır” ekranını görüyorum?
 
 Apple, Pickify'ın cihazında yüklü olandan daha yeni bir sürümünü yayımladı.
 [App Store'daki Pickify](https://apps.apple.com/app/id6808896216) sayfasını açmak
-için **Update Now**'a dokun, güncellemeyi yükle, ardından Pickify'ı yeniden aç.
+için **Güncelle**'ye dokun, güncellemeyi yükle, ardından Pickify'ı yeniden aç.
 Yüklü sürüm güncel olduğunda güncelleme ekranı kapanır. Oynamaya devam etmek için
 güncelleme gerektiğinden ekranın kapatma düğmesi yoktur. Zaten güncellediysen
-veya App Store sayfası az önce değiştiyse **Check again** sürüm kontrolünü
+veya App Store sayfası az önce değiştiyse **Tekrar kontrol et** düğmesi sürüm kontrolünü
 tekrarlar.
 
 Güncelleyemiyorsan çevrimiçi olduğunu ve güncellemenin Apple Hesabının App Store

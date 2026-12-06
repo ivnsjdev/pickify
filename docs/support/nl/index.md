@@ -49,14 +49,14 @@ Pickify vereist iOS of iPadOS 18 of hoger. De app werkt in staand formaat en
 in beide liggende oriëntaties op iPhone, en in alle vier de oriëntaties op
 iPad.
 
-### Waarom zie ik het scherm Update Available?
+### Waarom zie ik het scherm ‘Er is een nieuwe versie’?
 
 Apple heeft een nieuwere versie van Pickify gepubliceerd dan de versie die op je
-apparaat is geïnstalleerd. Tik op **Update Now** om
+apparaat is geïnstalleerd. Tik op **Werk bij** om
 [Pickify in de App Store](https://apps.apple.com/app/id6808896216) te openen,
 installeer de update en open Pickify daarna opnieuw. Het updatescherm sluit
 wanneer de geïnstalleerde versie actueel is. Het heeft geen sluitknop omdat een
-update vereist is om verder te spelen. **Check again** voert de versiecontrole
+update vereist is om verder te spelen. **Opnieuw controleren** voert de versiecontrole
 opnieuw uit als je al hebt bijgewerkt of als de vermelding in de App Store net
 is gewijzigd.
 

@@ -44,14 +44,14 @@ které chcete. Vaše pořadí se ukládá na zařízení.
 Pickify vyžaduje iOS nebo iPadOS 18 nebo novější. Funguje na výšku a v obou orientacích
 na šířku na iPhonu a ve všech čtyřech orientacích na iPadu.
 
-### Proč vidím obrazovku Update Available?
+### Proč vidím obrazovku „Je k dispozici nová verze“?
 
 Apple zveřejnila novější verzi Pickify, než je ta, která je nainstalovaná na vašem
-zařízení. Klepnutím na **Update Now** otevřete
+zařízení. Klepnutím na **Aktualizovat** otevřete
 [Pickify v App Store](https://apps.apple.com/app/id6808896216), pak nainstalujte
 aktualizaci a Pickify znovu otevřete. Obrazovka aktualizace se zavře, jakmile je
 nainstalovaná verze aktuální. Nemá tlačítko pro zavření, protože k pokračování ve hře
-je nutná aktualizace. **Check again** zopakuje kontrolu verze, pokud jste již
+je nutná aktualizace. **Zkontrolovat znovu** zopakuje kontrolu verze, pokud jste již
 aktualizovali nebo se stránka v App Store právě změnila.
 
 Pokud nemůžete aktualizovat, zkontrolujte, zda jste online a zda je aktualizace

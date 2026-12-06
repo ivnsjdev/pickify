@@ -44,13 +44,13 @@ Mystery Box, 8 Ball, Team Shuffle, Quick Generator, Big Catch, Glass Bridge,
 Pickify דורשת iOS או iPadOS 18 ומעלה. היא פועלת לאורך ולשני כיווני הרוחב
 ב-iPhone, ובכל ארבעת הכיוונים ב-iPad.
 
-### למה מוצג לי מסך Update Available?
+### למה מוצג לי המסך "גרסה חדשה זמינה"?
 
 Apple פרסמה גרסה של Pickify חדשה יותר מזו המותקנת במכשיר שלך. הקש על
-**Update Now** כדי לפתוח את [Pickify ב-App Store](https://apps.apple.com/app/id6808896216),
+**עדכון** כדי לפתוח את [Pickify ב-App Store](https://apps.apple.com/app/id6808896216),
 התקן את העדכון ולאחר מכן פתח מחדש את Pickify. מסך העדכון נסגר כאשר הגרסה
 המותקנת עדכנית. אין בו כפתור סגירה, כי נדרש עדכון כדי להמשיך לשחק.
-**Check again** מריץ שוב את בדיקת הגרסה אם כבר עדכנת או אם הדף ב-App Store
+**בדיקה חוזרת** מריץ שוב את בדיקת הגרסה אם כבר עדכנת או אם הדף ב-App Store
 השתנה זה עתה.
 
 אם אינך יכול לעדכן, ודא שאתה מחובר לאינטרנט ושהעדכון זמין באזור ה-App Store של

@@ -47,14 +47,14 @@ Pickify memerlukan iOS atau iPadOS 18 atau yang lebih baru. Aplikasi
 bekerja dalam mode potret dan kedua orientasi lanskap di iPhone, serta
 dalam keempat orientasi di iPad.
 
-### Mengapa saya melihat layar Update Available?
+### Mengapa saya melihat layar “Versi baru tersedia”?
 
 Apple telah memublikasikan versi Pickify yang lebih baru daripada versi yang
-terpasang di perangkat Anda. Ketuk **Update Now** untuk membuka
+terpasang di perangkat Anda. Ketuk **Perbarui** untuk membuka
 [Pickify di App Store](https://apps.apple.com/app/id6808896216), pasang
 pembaruannya, lalu buka kembali Pickify. Layar pembaruan akan tertutup saat
 versi yang terpasang sudah yang terbaru. Layar ini tidak memiliki tombol tutup
-karena pembaruan diperlukan untuk terus bermain. **Check again** mengulangi
+karena pembaruan diperlukan untuk terus bermain. **Periksa lagi** mengulangi
 pemeriksaan versi jika Anda sudah memperbarui atau halaman App Store baru saja
 berubah.
 

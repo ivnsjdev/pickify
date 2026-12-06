@@ -44,14 +44,14 @@ järjestykseen. Järjestyksesi tallennetaan laitteelle.
 Pickify vaatii iOS:n tai iPadOS:n version 18 tai uudemman. Se toimii pystysuunnassa ja
 kummassa tahansa vaakasuunnassa iPhonella sekä kaikissa neljässä suunnassa iPadilla.
 
-### Miksi näen Update Available -näytön?
+### Miksi näen ”Uusi versio on saatavilla” -näytön?
 
 Apple on julkaissut Pickifystä uudemman version kuin laitteellesi asennettu versio.
-Napauta **Update Now** avataksesi
+Napauta **Päivitä** avataksesi
 [Pickifyn App Storessa](https://apps.apple.com/app/id6808896216), asenna päivitys ja
 avaa sitten Pickify uudelleen. Päivitysnäyttö sulkeutuu, kun asennettu versio on ajan
 tasalla. Siinä ei ole sulkemispainiketta, koska päivitys vaaditaan pelaamisen
-jatkamiseksi. **Check again** toistaa versiotarkistuksen, jos olet jo päivittänyt tai
+jatkamiseksi. **Tarkista uudelleen** toistaa versiotarkistuksen, jos olet jo päivittänyt tai
 App Store -sivu on juuri muuttunut.
 
 Jos et pysty päivittämään, tarkista, että olet verkossa ja että päivitys on saatavilla

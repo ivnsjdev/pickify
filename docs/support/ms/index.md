@@ -46,14 +46,14 @@ Pickify memerlukan iOS atau iPadOS 18 atau lebih baharu. Ia berfungsi dalam
 orientasi potret dan mana-mana satu daripada dua orientasi lanskap pada iPhone,
 dan dalam kesemua empat orientasi pada iPad.
 
-### Mengapa saya melihat skrin Update Available?
+### Mengapa saya melihat skrin “Versi baharu tersedia”?
 
 Apple telah menerbitkan versi Pickify yang lebih baharu daripada versi yang dipasang
-pada peranti anda. Ketik **Update Now** untuk membuka
+pada peranti anda. Ketik **Kemas kini** untuk membuka
 [Pickify di App Store](https://apps.apple.com/app/id6808896216), pasang kemas kini
 tersebut, kemudian buka semula Pickify. Skrin kemas kini ditutup apabila versi yang
 dipasang adalah yang terkini. Ia tidak mempunyai butang tutup kerana kemas kini
-diperlukan untuk terus bermain. **Check again** mengulangi semakan versi jika anda
+diperlukan untuk terus bermain. **Semak lagi** mengulangi semakan versi jika anda
 sudah mengemas kini atau halaman App Store baru sahaja berubah.
 
 Jika anda tidak dapat mengemas kini, pastikan anda dalam talian dan kemas kini

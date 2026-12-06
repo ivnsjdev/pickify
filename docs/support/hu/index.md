@@ -46,14 +46,14 @@ módkártyákat a kívánt sorrendbe. A sorrendje az eszközön kerül mentésre
 A Pickify iOS vagy iPadOS 18 vagy újabb verziót igényel. iPhone-on álló és a két
 fekvő tájolás bármelyikében működik, iPad-en pedig mind a négy tájolásban.
 
-### Miért látom az Update Available képernyőt?
+### Miért látom az „Új verzió érhető el” képernyőt?
 
 Az Apple a Pickify egy újabb verzióját tette közzé, mint amely az Ön eszközére
-telepítve van. Koppintson az **Update Now** gombra a
+telepítve van. Koppintson a **Frissítés** gombra a
 [Pickify az App Store-ban](https://apps.apple.com/app/id6808896216) oldal
 megnyitásához, telepítse a frissítést, majd nyissa meg újra a Pickify-t. A frissítési
 képernyő bezárul, amikor a telepített verzió naprakész. Nincs bezárás gombja, mert a
-játék folytatásához frissítés szükséges. A **Check again** megismétli a
+játék folytatásához frissítés szükséges. Az **Ellenőrzés újra** gomb megismétli a
 verzióellenőrzést, ha már frissített, vagy ha az App Store-adatlap éppen most
 változott meg.
 

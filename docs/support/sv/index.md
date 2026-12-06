@@ -46,14 +46,14 @@ Pickify kräver iOS eller iPadOS 18 eller senare. Appen fungerar i porträtt
 och i någon av de två liggande orienteringarna på iPhone, och i alla fyra
 orienteringar på iPad.
 
-### Varför visas skärmen Update Available?
+### Varför visas skärmen ”En ny version finns”?
 
 Apple har publicerat en nyare version av Pickify än den som är installerad på
-din enhet. Tryck på **Update Now** för att öppna
+din enhet. Tryck på **Uppdatera** för att öppna
 [Pickify på App Store](https://apps.apple.com/app/id6808896216), installera
 uppdateringen och öppna sedan Pickify igen. Uppdateringsskärmen stängs när den
 installerade versionen är aktuell. Den har ingen stängningsknapp, eftersom en
-uppdatering krävs för att fortsätta spela. **Check again** upprepar
+uppdatering krävs för att fortsätta spela. **Kontrollera igen** upprepar
 versionskontrollen om du redan har uppdaterat eller om sidan på App Store
 precis har ändrats.
 
