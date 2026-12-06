@@ -2,12 +2,14 @@
 
 **Viimeksi päivitetty:** 6. joulukuuta 2026
 
-Pickify on yksityinen satunnaistaja iPhonelle ja iPadille, jossa on 18 tapaa valita
+Pickify on yksityinen satunnaistaja iPhonelle ja iPadille, jossa on 19 tapaa valita
 nimi, jakaa joukkue, pelata nopea peli tai tehdä päätös. Sen pelit toimivat
 laitteellasi ilman Pickify-tiliä, kehittäjän ylläpitämää palvelinta, mainontaa,
-analytiikkaa tai seurantaa. Internetyhteyttä käytetään vain, kun Applen palveluja
-tarvitaan ilmaisen kokeilujakson aloittamiseen, tilaamiseen, Lifetime Access -oikeuden
-ostamiseen tai oston palauttamiseen, sekä kun päätät avata ulkoisen linkin.
+analytiikkaa tai seurantaa. Pickify on yhteydessä Appleen tarkistaakseen, onko
+uudempaa versiota saatavilla, kun sovellus avautuu tai aktivoituu. Internetyhteyttä
+käytetään myös, kun Applen palveluja tarvitaan ilmaisen kokeilujakson aloittamiseen,
+tilaamiseen, Lifetime Access -oikeuden ostamiseen tai oston palauttamiseen, tai kun
+päätät avata ulkoisen linkin.
 
 <a id="contact"></a>
 
@@ -29,9 +31,9 @@ nopeammin, sisällytä mukaan:
 
 ### Mitä Pickify sisältää?
 
-Pickify sisältää **18 tilaa**: Dice, Coin, Cards, Wheel, Arrow, Shortest Straw,
+Pickify sisältää **19 tilaa**: Dice, Coin, Cards, Wheel, Arrow, Shortest Straw,
 Escape, Knockout, Finger Picker, Select Card, Chomp, Twister, Mystery Box, 8 Ball,
-Team Shuffle, Quick Generator, Big Catch ja Glass Bridge.
+Team Shuffle, Quick Generator, Big Catch, Glass Bridge ja Turn Order.
 
 Napauta **Surprise Me** avataksesi satunnaisen tilan. Järjestääksesi kotinäytön
 uudelleen, napauta liukusäädinpainiketta ja vedä sitten tilakortit haluamaasi
@@ -41,6 +43,22 @@ järjestykseen. Järjestyksesi tallennetaan laitteelle.
 
 Pickify vaatii iOS:n tai iPadOS:n version 18 tai uudemman. Se toimii pystysuunnassa ja
 kummassa tahansa vaakasuunnassa iPhonella sekä kaikissa neljässä suunnassa iPadilla.
+
+### Miksi näen Update Available -näytön?
+
+Apple on julkaissut Pickifystä uudemman version kuin laitteellesi asennettu versio.
+Napauta **Update Now** avataksesi
+[Pickifyn App Storessa](https://apps.apple.com/app/id6808896216), asenna päivitys ja
+avaa sitten Pickify uudelleen. Päivitysnäyttö sulkeutuu, kun asennettu versio on ajan
+tasalla. Siinä ei ole sulkemispainiketta, koska päivitys vaaditaan pelaamisen
+jatkamiseksi. **Check again** toistaa versiotarkistuksen, jos olet jo päivittänyt tai
+App Store -sivu on juuri muuttunut.
+
+Jos et pysty päivittämään, tarkista, että olet verkossa ja että päivitys on saatavilla
+Apple-tilisi App Store -alueella. Jos ongelma jatkuu, lähetä meille sähköpostia, jossa
+kerrot asennetun Pickify-versiosi, ja liitä mukaan kuvakaappaus päivitysnäytöstä. Jos
+ensimmäinen versiotarkistus ei tavoita Applea, Pickify avautuu normaalisti;
+versiotarkistus, joka epäonnistuu päivitysnäytön ilmestymisen jälkeen, ei sulje sitä.
 
 ### Täytyykö minun maksaa ennen kuin voin kokeilla Pickifyä?
 
@@ -126,7 +144,8 @@ osoitteessa [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 Kyllä. Pickifyllä ei ole palvelinta, analytiikkaa, mainoksia eikä kolmannen osapuolen
 SDK:ita. Se ei lähetä listojasi, tuloksiasi, asetuksiasi tai palkintojen edistymistä
-minnekään. Sen pelit toimivat offline-tilassa. StoreKit on yhteydessä Appleen
+minnekään. Sen pelit toimivat offline-tilassa, mutta sovelluksen avaaminen käynnistää
+Appleen kohdistuvan versiotarkistuksen. StoreKit on yhteydessä Appleen
 näyttääkseen paikallisen hinnan, aloittaakseen ilmaisen kokeilujakson tai tilauksen,
 ostaakseen Lifetime Access -oikeuden sekä tarkistaakseen tai palauttaakseen oston;
 Pickify ei vastaanota Apple-tiliäsi eikä maksutietojasi. Katso

@@ -9,7 +9,8 @@
 Pickify ei kerää eikä lähetä nimiä, listoja, tuloksia, asetuksia tai pelin
 edistymistä, joita käytät sovelluksessa. Pickifyllä ei ole omaa palvelinta,
 analytiikkaa, mainontaa, seurantaa tai kolmannen osapuolen SDK:ita. Peli tapahtuu
-laitteellasi. StoreKit on yhteydessä Appleen vain tarjotakseen, aloittaakseen ja
+laitteellasi. Pickify on yhteydessä Appleen tarkistaakseen, onko uudempi versio
+saatavilla. StoreKit on yhteydessä Appleen tarjotakseen, aloittaakseen ja
 vahvistaakseen vuositilauksen ja sen ilmaisen kokeilujakson, myydäkseen ja
 vahvistaakseen kertaostona hankittavan Lifetime Access -oikeuden sekä tunnistaakseen
 aiemmissa versioissa tehdyt ostot. Voit halutessasi poistua sovelluksesta selkeästi
@@ -40,8 +41,9 @@ sovellusasetusten tallennustilalla. Emme koskaan vastaanota niitä.
 | Mikä tahansa muu tilakohtainen peliasetus tai kytkin, jota muutat | Laitteellasi | Ei |
 
 Sovellus ei lähetä mitään näistä tiedoista meille eikä muille yrityksille. Emme kerää,
-myy, vuokraa emmekä jaa niitä. Alla kuvatut StoreKit-pyynnöt ja ulkoiset linkit eivät
-sisällä listojasi, tuloksiasi, asetuksiasi tai palkintojen edistymistä. Laitteen
+myy, vuokraa emmekä jaa niitä. Alla kuvatut versiotarkistus, StoreKit-pyynnöt ja
+ulkoiset linkit eivät sisällä listojasi, tuloksiasi, asetuksiasi tai palkintojen
+edistymistä. Laitteen
 varmuuskopiot hallitsee käyttöjärjestelmä, ei Pickify.
 
 ## Ei tiliä, ei kirjautumista, ei pilveä
@@ -118,6 +120,24 @@ lukitus avattu, eikä niitä lähetetä meille. Applen käsittely kuuluu sen
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 -käyttöoikeussopimus.
 
+## Sovelluspäivitykset
+
+Kun Pickify avautuu tai aktivoituu, se hakee Pickifyn julkisen sivun Applen
+iTunes Lookup -palvelusta verratakseen sen julkaistua versiota laitteellesi
+asennettuun versioon. Pyyntö sisältää Pickifyn App Store ID:n ja maakoodin
+App Store -alueellesi tai laitteesi alueelle, jos kauppa ei ole käytettävissä. Se ei
+sisällä listojasi, tuloksiasi, asetuksiasi, palkintojen edistymistä tai
+Pickify-käyttäjätunnistetta. Kuten minkä tahansa internetpyynnön kohdalla, Apple voi
+vastaanottaa IP-osoitteesi ja tavanomaiset yhteyteen liittyvät tiedot. Emme
+vastaanota pyyntöä emmekä sen vastausta.
+
+Jos Apple ilmoittaa uudemmasta julkaistusta versiosta, Pickify näyttää päivitysnäytön,
+jossa on linkki sovelluksen sivulle App Storessa. Jos ensimmäinen versiotarkistus ei
+tavoita Applea, sovellus avautuu silti. Applen tapa käsitellä palveluihinsa
+kohdistuvia pyyntöjä kuuluu sen
+[Privacy Policy](https://www.apple.com/legal/privacy/)
+-käytännön piiriin.
+
 ## Tukiviestintä
 
 Jos lähetät meille sähköpostia tuen saamiseksi, vastaanotamme sähköpostiosoitteesi,
@@ -141,8 +161,8 @@ lähettämällä sähköpostia alla olevaan osoitteeseen.
 
 ## Ulkoiset linkit
 
-Pickify voi avata oman tietosuojakäytäntönsä, Applen ehdot ja App Storen
-arvostelusivun, kun napautat vastaavaa painiketta. Tukisivu linkittää myös Applen
+Pickify voi avata oman tietosuojakäytäntönsä, Applen ehdot, oman App Store -sivunsa
+ja arvostelusivun, kun napautat vastaavaa painiketta. Tukisivu linkittää myös Applen
 palautuspalveluun. Nämä kohteet käsittelevät vierailuasi omien tietosuojakäytäntöjensä
 mukaisesti. Pickify ei lisää listojasi, tuloksiasi tai Pickify-käyttäjätunnistetta
 näihin linkkeihin.

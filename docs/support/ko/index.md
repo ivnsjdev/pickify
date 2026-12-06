@@ -4,11 +4,12 @@
 
 Pickify는 iPhone과 iPad를 위한 프라이빗 랜덤 선택
 앱으로, 이름을 정하거나 팀을 나누거나 간단한 게임을 하거나 결정을 내릴
-수 있는 18가지 방법을 제공합니다. 게임은 기기에서 실행되며,
+수 있는 19가지 방법을 제공합니다. 게임은 기기에서 실행되며,
 Pickify 계정, 개발자가 운영하는 서버, 광고, 분석, 추적이 전혀
-없습니다. 인터넷 연결은 무료 체험을 시작하거나, 구독하거나,
+없습니다. Pickify는 앱이 열리거나 활성화될 때 Apple에 새 버전이 있는지
+확인합니다. 인터넷 연결은 무료 체험을 시작하거나, 구독하거나,
 Lifetime Access를 구매하거나, 구매를 복원하기 위해 Apple 서비스가 필요할 때,
-그리고 사용자가 외부 링크를 열기로 선택할 때만 사용됩니다.
+또는 사용자가 외부 링크를 열기로 선택할 때도 사용됩니다.
 
 <a id="contact"></a>
 
@@ -30,10 +31,10 @@ Lifetime Access를 구매하거나, 구매를 복원하기 위해 Apple 서비�
 
 ### Pickify에는 어떤 기능이 포함되어 있나요?
 
-Pickify에는 **18개 모드**가 포함되어 있습니다: Dice, Coin, Cards,
+Pickify에는 **19개 모드**가 포함되어 있습니다: Dice, Coin, Cards,
 Wheel, Arrow, Shortest Straw, Escape, Knockout, Finger Picker, Select
 Card, Chomp, Twister, Mystery Box, 8 Ball, Team Shuffle, Quick
-Generator, Big Catch, Glass Bridge.
+Generator, Big Catch, Glass Bridge, Turn Order.
 
 무작위로 하나를 열려면 **Surprise Me**를 탭하세요. 홈 화면 순서를
 바꾸려면 슬라이더 버튼을 탭한 다음 모드 카드를 원하는 순서로
@@ -44,6 +45,23 @@ Generator, Big Catch, Glass Bridge.
 Pickify는 iOS 또는 iPadOS 18 이상이 필요합니다. iPhone에서는
 세로와 두 가지 가로 방향 모두, iPad에서는 네 가지 방향 모두
 지원됩니다.
+
+### Update Available 화면이 표시되는 이유는 무엇인가요?
+
+Apple이 사용자의 기기에 설치된 버전보다 새로운 버전의 Pickify를 게시했습니다.
+**Update Now**를 탭하여
+[App Store의 Pickify](https://apps.apple.com/app/id6808896216)를 열고,
+업데이트를 설치한 다음 Pickify를 다시 여세요. 설치된 버전이 최신 버전이 되면
+업데이트 화면이 닫힙니다. 계속 플레이하려면 업데이트가 필요하므로 이 화면에는
+닫기 버튼이 없습니다. **Check again**은 이미 업데이트했거나 App Store 등록
+페이지가 방금 변경된 경우 버전 확인을 다시 실행합니다.
+
+업데이트할 수 없다면 인터넷에 연결되어 있는지, 그리고 사용자의 Apple 계정의
+App Store 지역에서 업데이트를 이용할 수 있는지 확인하세요. 문제가 계속되면
+설치된 Pickify 버전과 업데이트 화면의 스크린샷을 첨부하여 저희에게 이메일을
+보내주세요. 첫 번째 버전 확인 시 Apple에 연결할 수 없으면 Pickify는 정상적으로
+열립니다. 업데이트 화면이 나타난 후에 실패한 버전 확인은 그 화면을 닫지
+않습니다.
 
 ### Pickify를 사용해 보려면 결제가 필요한가요?
 
@@ -138,8 +156,8 @@ Purchase**로 복원됩니다.
 
 네. Pickify에는 서버, 분석, 광고, 타사 SDK가 전혀
 없습니다. 사용자의 목록, 결과, 설정, 상품 진행 상황을 어디로도
-전송하지 않습니다. 게임은 오프라인에서도 작동합니다. StoreKit은
-Apple과 통신하여 현지 가격을 표시하고, 무료 체험이나 구독을
+전송하지 않습니다. 게임은 오프라인에서도 작동하지만, 앱을 열면 Apple과의 버전 확인이
+실행됩니다. StoreKit은 Apple과 통신하여 현지 가격을 표시하고, 무료 체험이나 구독을
 시작하고, Lifetime Access를 구매하고, 구매를 확인하거나
 복원합니다. Pickify는 사용자의
 Apple 계정이나 결제 정보를 받지 않습니다. 자세한 내용은

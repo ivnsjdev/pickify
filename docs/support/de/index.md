@@ -2,12 +2,14 @@
 
 **Zuletzt aktualisiert:** 6. Dezember 2026
 
-Pickify ist ein privater Zufallsgenerator für iPhone und iPad mit 18 Möglichkeiten, einen
+Pickify ist ein privater Zufallsgenerator für iPhone und iPad mit 19 Möglichkeiten, einen
 Namen auszuwählen, ein Team aufzuteilen, ein schnelles Spiel zu spielen oder eine Entscheidung
 zu treffen. Die Spiele laufen auf Ihrem Gerät, ohne Pickify-Konto, vom Entwickler betriebenen
-Server, Werbung, Analyse oder Tracking. Eine Internetverbindung wird nur benötigt, wenn
-Apple-Dienste zum Starten der kostenlosen Testphase, zum Abschließen eines Abos, zum Kauf
-von Lifetime Access oder zum Wiederherstellen eines Kaufs erforderlich sind, sowie wenn Sie sich entscheiden, einen externen Link zu öffnen.
+Server, Werbung, Analyse oder Tracking. Pickify kontaktiert Apple, um nach einer neueren
+Version zu suchen, wenn die App geöffnet oder aktiv wird. Eine Internetverbindung wird
+außerdem verwendet, wenn Apple-Dienste zum Starten der kostenlosen Testphase, zum Abschließen
+eines Abos, zum Kauf von Lifetime Access oder zum Wiederherstellen eines Kaufs erforderlich
+sind, oder wenn Sie sich entscheiden, einen externen Link zu öffnen.
 
 <a id="contact"></a>
 
@@ -29,9 +31,9 @@ können, geben Sie bitte Folgendes an:
 
 ### Was ist in Pickify enthalten?
 
-Pickify umfasst **18 Modi**: Dice, Coin, Cards, Wheel, Arrow, Shortest Straw, Escape,
+Pickify umfasst **19 Modi**: Dice, Coin, Cards, Wheel, Arrow, Shortest Straw, Escape,
 Knockout, Finger Picker, Select Card, Chomp, Twister, Mystery Box, 8 Ball, Team Shuffle,
-Quick Generator, Big Catch und Glass Bridge.
+Quick Generator, Big Catch, Glass Bridge und Turn Order.
 
 Tippen Sie auf **Surprise Me**, um zufällig einen davon zu öffnen. Um den Startbildschirm neu
 anzuordnen, tippen Sie auf die Schieberegler-Schaltfläche und ziehen Sie dann die
@@ -42,6 +44,23 @@ Modus-Kacheln in die gewünschte Reihenfolge. Ihre Reihenfolge wird auf dem Ger�
 Pickify erfordert iOS oder iPadOS 18 oder neuer. Die App funktioniert im Hochformat und in
 beiden Querformat-Ausrichtungen auf dem iPhone sowie in allen vier Ausrichtungen auf dem
 iPad.
+
+### Warum sehe ich den Bildschirm Update Available?
+
+Apple hat eine neuere Version von Pickify veröffentlicht als die auf Ihrem Gerät installierte.
+Tippen Sie auf **Update Now**, um
+[Pickify im App Store](https://apps.apple.com/app/id6808896216) zu öffnen, installieren Sie
+das Update und öffnen Sie Pickify dann erneut. Der Update-Bildschirm schließt sich, sobald die
+installierte Version aktuell ist. Er hat keine Schließen-Schaltfläche, da ein Update
+erforderlich ist, um weiterzuspielen. **Check again** wiederholt die Versionsprüfung, falls
+Sie bereits aktualisiert haben oder sich der Eintrag im App Store gerade geändert hat.
+
+Falls Sie nicht aktualisieren können, prüfen Sie, ob Sie online sind und ob das Update
+im App Store für die Region Ihres Apple Account verfügbar ist. Wenn das Problem weiterhin besteht,
+senden Sie uns eine E-Mail mit Ihrer installierten Pickify-Version und einem Screenshot des
+Update-Bildschirms. Wenn die erste Versionsprüfung Apple nicht erreichen kann, wird Pickify
+normal geöffnet; eine Versionsprüfung, die fehlschlägt, nachdem der Update-Bildschirm
+erschienen ist, schließt ihn nicht.
 
 ### Muss ich bezahlen, bevor ich Pickify ausprobieren kann?
 
@@ -130,7 +149,8 @@ ausstellen können. Beantragen Sie eine unter
 
 Ja. Pickify hat keinen Server, keine Analysedienste, keine Werbung und keine
 Drittanbieter-SDKs. Die App sendet Ihre Listen, Ergebnisse, Einstellungen oder Ihren
-Preisfortschritt nirgendwohin. Ihre Spiele funktionieren offline. StoreKit kommuniziert mit
+Preisfortschritt nirgendwohin. Ihre Spiele funktionieren offline, allerdings löst das Öffnen
+der App eine Versionsprüfung bei Apple aus. StoreKit kommuniziert mit
 Apple, um den lokalen Preis anzuzeigen, die kostenlose Testphase oder das Abo zu starten,
 Lifetime Access zu kaufen und einen Kauf zu prüfen oder wiederherzustellen; Pickify erhält nicht Ihren Apple Account
 oder Ihre Zahlungsdetails. Alle Einzelheiten finden Sie in der

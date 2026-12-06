@@ -2,13 +2,15 @@
 
 **Kemaskini terakhir:** 6 Disember 2026
 
-Pickify ialah alat rawak (randomizer) peribadi untuk iPhone dan iPad dengan 18 cara
+Pickify ialah alat rawak (randomizer) peribadi untuk iPhone dan iPad dengan 19 cara
 untuk memilih nama, membahagikan pasukan, bermain permainan pantas, atau membuat
 keputusan. Permainannya berjalan pada peranti anda, tanpa akaun Pickify, pelayan
-yang dikendalikan pembangun, pengiklanan, analitik, atau penjejakan. Sambungan
-internet hanya digunakan apabila perkhidmatan Apple diperlukan untuk memulakan
-percubaan percuma, melanggan, membeli Lifetime Access, atau memulihkan pembelian,
-dan apabila anda memilih untuk membuka pautan luaran.
+yang dikendalikan pembangun, pengiklanan, analitik, atau penjejakan. Pickify
+menghubungi Apple untuk menyemak versi yang lebih baharu apabila aplikasi dibuka
+atau menjadi aktif semula. Sambungan internet juga digunakan apabila perkhidmatan
+Apple diperlukan untuk memulakan percubaan percuma, melanggan, membeli
+Lifetime Access, atau memulihkan pembelian, atau apabila anda memilih untuk
+membuka pautan luaran.
 
 <a id="contact"></a>
 
@@ -30,9 +32,9 @@ membantu anda dengan lebih pantas, sila sertakan:
 
 ### Apakah yang disertakan dalam Pickify?
 
-Pickify menyertakan **18 mod**: Dice, Coin, Cards, Wheel, Arrow, Shortest Straw,
+Pickify menyertakan **19 mod**: Dice, Coin, Cards, Wheel, Arrow, Shortest Straw,
 Escape, Knockout, Finger Picker, Select Card, Chomp, Twister, Mystery Box, 8 Ball,
-Team Shuffle, Quick Generator, Big Catch, dan Glass Bridge.
+Team Shuffle, Quick Generator, Big Catch, Glass Bridge, dan Turn Order.
 
 Ketik **Surprise Me** untuk membuka satu secara rawak. Untuk menyusun semula skrin
 utama, ketik butang gelangsar, kemudian seret kad mod ke susunan yang anda
@@ -43,6 +45,23 @@ kehendaki. Susunan anda disimpan pada peranti.
 Pickify memerlukan iOS atau iPadOS 18 atau lebih baharu. Ia berfungsi dalam
 orientasi potret dan mana-mana satu daripada dua orientasi lanskap pada iPhone,
 dan dalam kesemua empat orientasi pada iPad.
+
+### Mengapa saya melihat skrin Update Available?
+
+Apple telah menerbitkan versi Pickify yang lebih baharu daripada versi yang dipasang
+pada peranti anda. Ketik **Update Now** untuk membuka
+[Pickify di App Store](https://apps.apple.com/app/id6808896216), pasang kemas kini
+tersebut, kemudian buka semula Pickify. Skrin kemas kini ditutup apabila versi yang
+dipasang adalah yang terkini. Ia tidak mempunyai butang tutup kerana kemas kini
+diperlukan untuk terus bermain. **Check again** mengulangi semakan versi jika anda
+sudah mengemas kini atau halaman App Store baru sahaja berubah.
+
+Jika anda tidak dapat mengemas kini, pastikan anda dalam talian dan kemas kini
+tersebut tersedia untuk rantau App Store Akaun Apple anda. Jika masalah berterusan,
+hantar e-mel kepada kami dengan versi Pickify yang dipasang dan tangkapan skrin
+skrin kemas kini. Jika semakan versi pertama tidak dapat menghubungi Apple, Pickify
+dibuka seperti biasa; semakan versi yang gagal selepas skrin kemas kini muncul
+tidak akan menutupnya.
 
 ### Perlukah saya membayar sebelum boleh mencuba Pickify?
 
@@ -134,7 +153,8 @@ bayaran balik sendiri. Buat permintaan di
 
 Ya. Pickify tidak mempunyai pelayan, analitik, iklan, atau SDK pihak ketiga. Ia
 tidak menghantar senarai, keputusan, tetapan, atau kemajuan hadiah anda ke
-mana-mana. Permainannya berfungsi secara luar talian. StoreKit berkomunikasi
+mana-mana. Permainannya berfungsi secara luar talian, walaupun membuka aplikasi
+mencetuskan semakan versi dengan Apple. StoreKit berkomunikasi
 dengan Apple untuk memaparkan harga tempatan, memulakan percubaan percuma atau
 langganan, membeli Lifetime Access, dan menyemak atau memulihkan pembelian; Pickify
 tidak menerima Akaun Apple atau butiran pembayaran anda. Lihat

@@ -2,11 +2,12 @@
 
 **最後更新：** 2026 年 12 月 6 日
 
-Pickify 是一款專為 iPhone 與 iPad 打造的私密隨機選擇器,提供 18 種方式來選出名字、
+Pickify 是一款專為 iPhone 與 iPad 打造的私密隨機選擇器,提供 19 種方式來選出名字、
 分組、玩快速小遊戲或做出決定。它的遊戲完全在你的裝置上執行,沒有 Pickify 帳號、沒
-有開發者營運的伺服器、沒有廣告、沒有分析（analytics）,也沒有追蹤。只有在需要
-Apple 服務來啟動免費試用、訂閱、購買 Lifetime Access 或還原購買時,以及當你選擇開
-啟外部連結時,才會使用網路連線。
+有開發者營運的伺服器、沒有廣告、沒有分析（analytics）,也沒有追蹤。
+應用程式開啟或回到使用中狀態時，Pickify 會向 Apple 檢查是否有較新的版本。
+當需要 Apple 服務來啟動免費試用、訂閱、購買 Lifetime Access 或還原購買時，
+或當你選擇開啟外部連結時，也會使用網路連線。
 
 <a id="contact"></a>
 
@@ -27,10 +28,10 @@ Apple 服務來啟動免費試用、訂閱、購買 Lifetime Access 或還原購
 
 ### Pickify 包含哪些內容？
 
-Pickify 包含 **18 種模式**：Dice、Coin、Cards、Wheel、Arrow、
+Pickify 包含 **19 種模式**：Dice、Coin、Cards、Wheel、Arrow、
 Shortest Straw、Escape、Knockout、Finger Picker、Select Card、Chomp、
-Twister、Mystery Box、8 Ball、Team Shuffle、Quick Generator、Big Catch,
-以及 Glass Bridge。
+Twister、Mystery Box、8 Ball、Team Shuffle、Quick Generator、Big Catch、
+Glass Bridge 以及 Turn Order。
 
 點選 **Surprise Me** 即可隨機開啟其中一種模式。若要重新排列主畫面,請點選滑桿
 按鈕,然後將模式卡片拖曳至你想要的順序。你的排序會儲存在裝置上。
@@ -39,6 +40,19 @@ Twister、Mystery Box、8 Ball、Team Shuffle、Quick Generator、Big Catch,
 
 Pickify 需要 iOS 或 iPadOS 18 以上版本。在 iPhone 上支援直向及兩種橫向模式,
 在 iPad 上則支援全部四種方向。
+
+### 為什麼我會看到 Update Available 畫面？
+
+Apple 已發布比你裝置上安裝的版本還新的 Pickify 版本。點選 **Update Now** 開啟
+[App Store 上的 Pickify](https://apps.apple.com/app/id6808896216)，安裝更新後，
+再重新開啟 Pickify。當已安裝的版本為最新版本時，更新畫面就會關閉。由於必須更新
+才能繼續遊玩，此畫面沒有關閉按鈕。如果你已經更新，或 App Store 頁面剛剛有所變更，
+**Check again** 會重新執行版本檢查。
+
+如果你無法更新，請確認你已連上網路，且你 Apple 帳號的 App Store 地區已提供該更新。
+如果問題持續發生，請寄信給我們，並附上你已安裝的 Pickify 版本與更新畫面的截圖。
+如果初次版本檢查無法連線至 Apple，Pickify 會正常開啟；在更新畫面出現後才失敗的
+版本檢查不會關閉該畫面。
 
 ### 我需要先付費才能試用 Pickify 嗎？
 
@@ -113,7 +127,8 @@ Lifetime Access 與你的 Apple 帳號綁定，因此只要在任何裝置上使
 ### Pickify 私密嗎？
 
 是的。Pickify 沒有伺服器、沒有分析（analytics）、沒有廣告,也沒有任何第三方 SDK。
-它不會將你的清單、結果、設定或獎品進度傳送到任何地方。它的遊戲可離線運作。
+它不會將你的清單、結果、設定或獎品進度傳送到任何地方。它的遊戲可離線運作，
+但開啟應用程式會觸發一次與 Apple 的版本檢查。
 StoreKit 會與 Apple 通訊,以顯示當地價格、啟動免費試用或訂閱、購買
 Lifetime Access,以及檢查或還原購買；
 Pickify 不會收到你的 Apple 帳號或付款資訊。詳情請參閱

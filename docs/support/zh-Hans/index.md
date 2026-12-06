@@ -2,7 +2,7 @@
 
 **最近更新：** 2026年12月6日
 
-Pickify 是一款适用于 iPhone 和 iPad 的私密随机选择器，提供18种方式来挑选姓名、拆分团队、玩快速小游戏或做出决定。它的游戏在您的设备上运行，没有 Pickify 账户、开发者运营的服务器、广告、分析或跟踪。仅当需要 Apple 服务来开始免费试用、订阅、购买 Lifetime Access 或恢复购买时，以及当您选择打开外部链接时，才会使用网络连接。
+Pickify 是一款适用于 iPhone 和 iPad 的私密随机选择器，提供19种方式来挑选姓名、拆分团队、玩快速小游戏或做出决定。它的游戏在您的设备上运行，没有 Pickify 账户、开发者运营的服务器、广告、分析或跟踪。应用打开或变为活跃状态时，Pickify 会联系 Apple 检查是否有较新的版本。当需要 Apple 服务来开始免费试用、订阅、购买 Lifetime Access 或恢复购买时，或当您选择打开外部链接时，也会使用网络连接。
 
 <a id="contact"></a>
 ## 联系我们
@@ -22,13 +22,19 @@ Pickify 是一款适用于 iPhone 和 iPad 的私密随机选择器，提供18�
 
 ### Pickify 包含哪些内容？
 
-Pickify 包含 **18种模式**：Dice、Coin、Cards、Wheel、Arrow、Shortest Straw、Escape、Knockout、Finger Picker、Select Card、Chomp、Twister、Mystery Box、8 Ball、Team Shuffle、Quick Generator、Big Catch 和 Glass Bridge。
+Pickify 包含 **19种模式**：Dice、Coin、Cards、Wheel、Arrow、Shortest Straw、Escape、Knockout、Finger Picker、Select Card、Chomp、Twister、Mystery Box、8 Ball、Team Shuffle、Quick Generator、Big Catch、Glass Bridge 和 Turn Order。
 
 点按 **Surprise Me** 即可随机打开其中一种模式。如需重新排列主屏幕，请点按滑块按钮，然后将模式卡片拖动到您想要的顺序。您设置的顺序会保存在设备上。
 
 ### 支持哪些设备和屏幕方向？
 
 Pickify 需要 iOS 或 iPadOS 18 或更高版本。在 iPhone 上支持竖屏和任一横屏方向，在 iPad 上支持全部四种方向。
+
+### 为什么我看到 Update Available 屏幕？
+
+Apple 已发布比您设备上安装的版本更高的 Pickify 版本。点按 **Update Now** 打开 [App Store 上的 Pickify](https://apps.apple.com/app/id6808896216)，安装更新，然后重新打开 Pickify。当已安装的版本为最新版本时，更新屏幕会关闭。该屏幕没有关闭按钮，因为必须更新才能继续游玩。如果您已经更新，或 App Store 页面刚刚发生变化，**Check again** 会重新进行版本检查。
+
+如果您无法更新，请检查您是否已联网，以及该更新在您 Apple 账户的 App Store 地区是否可用。如果问题仍然存在，请给我们发送电子邮件，并附上您已安装的 Pickify 版本号和更新屏幕的截图。如果首次版本检查无法连接到 Apple，Pickify 会正常打开；在更新屏幕出现后失败的版本检查不会关闭该屏幕。
 
 ### 试用 Pickify 之前需要付费吗？
 
@@ -79,7 +85,7 @@ Lifetime Access 没有免费试用，也没有需要续订的内容：您只会�
 
 ### Pickify 私密吗？
 
-是的。Pickify 没有服务器、没有分析、没有广告，也没有第三方 SDK。它不会将您的列表、结果、设置或奖品进度发送到任何地方。其游戏可离线运行。StoreKit 会与 Apple 通信以显示本地价格、开始免费试用或订阅、购买 Lifetime Access，以及检查或恢复购买；Pickify 不会收到您的 Apple 账户或付款信息。完整详情请参阅[隐私政策](../../privacy/zh-Hans/)。
+是的。Pickify 没有服务器、没有分析、没有广告，也没有第三方 SDK。它不会将您的列表、结果、设置或奖品进度发送到任何地方。其游戏可离线运行，但打开应用会触发一次与 Apple 的版本检查。StoreKit 会与 Apple 通信以显示本地价格、开始免费试用或订阅、购买 Lifetime Access，以及检查或恢复购买；Pickify 不会收到您的 Apple 账户或付款信息。完整详情请参阅[隐私政策](../../privacy/zh-Hans/)。
 
 ### Pickify 适合儿童和课堂使用吗？
 

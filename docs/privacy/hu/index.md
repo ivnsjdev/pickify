@@ -9,7 +9,8 @@
 A Pickify nem gyűjti és nem továbbítja az alkalmazásban használt neveket, listákat,
 eredményeket, beállításokat vagy a játék előrehaladását. Nincs Pickify-szerver,
 elemzés (analytics), reklám, nyomkövetés vagy harmadik féltől származó SDK. A
-játékmenet az Ön eszközén zajlik. A StoreKit kizárólag azért lép kapcsolatba az
+játékmenet az Ön eszközén zajlik. A Pickify kapcsolatba lép az Apple-lel, hogy
+ellenőrizze, elérhető-e újabb verzió. A StoreKit azért lép kapcsolatba az
 Apple-lel, hogy felkínálja, elindítsa és ellenőrizze az éves előfizetést és annak
 ingyenes próbaidőszakát, hogy értékesítse és ellenőrizze az egyszeri Lifetime Access
 vásárlást, valamint hogy felismerje a korábbi verziókban történt vásárlásokat. Ön
@@ -43,8 +44,8 @@ Mi soha nem kapjuk meg azokat.
 
 Az alkalmazás ezen információk egyikét sem továbbítja hozzánk vagy más vállalathoz.
 Nem gyűjtjük, nem adjuk el, nem béreljük ki és nem osztjuk meg azokat. Az alább
-leírt StoreKit-kérések és külső linkek nem tartalmazzák az Ön listáit, eredményeit,
-beállításait vagy nyereményeinek előrehaladását. Az eszköz biztonsági mentéseit az
+leírt verzióellenőrzés, StoreKit-kérések és külső linkek nem tartalmazzák az Ön
+listáit, eredményeit, beállításait vagy nyereményeinek előrehaladását. Az eszköz biztonsági mentéseit az
 operációs rendszer vezérli, nem a Pickify kezdeményezi.
 
 ## Nincs fiók, nincs bejelentkezés, nincs felhő
@@ -124,6 +125,24 @@ az irányadó, magának az alkalmazásnak a használatára pedig az Apple
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 dokumentuma.
 
+## Alkalmazásfrissítések
+
+Amikor a Pickify megnyílik vagy aktívvá válik, lekéri a Pickify nyilvános adatlapját
+az Apple iTunes Lookup szolgáltatásától, hogy összevesse az ott közzétett verziót az
+Ön eszközére telepített verzióval. A kérés tartalmazza a Pickify App Store ID-ját és
+az Ön App Store-régiójának országkódját, vagy ha az áruház nem érhető el, az eszköze
+régiójáét. Nem tartalmazza az Ön listáit, eredményeit, beállításait, nyereményeinek
+előrehaladását vagy Pickify-felhasználói azonosítót. Mint minden internetes kérés
+esetén, az Apple megkaphatja az Ön IP-címét és a szokásos csatlakozási adatokat. Mi
+nem kapjuk meg sem a kérést, sem a rá adott választ.
+
+Ha az Apple újabb közzétett verziót jelez, a Pickify egy frissítési képernyőt jelenít
+meg, amely az App Store-adatlapjára mutató linket tartalmaz. Ha a kezdeti
+verzióellenőrzés nem éri el az Apple-t, az alkalmazás ennek ellenére megnyílik. Az
+Apple szolgáltatásaihoz intézett kérések kezelésére az Apple
+[Privacy Policy](https://www.apple.com/legal/privacy/)
+dokumentuma vonatkozik.
+
 ## Ügyfélszolgálati kommunikáció
 
 Ha e-mailt küld nekünk ügyfélszolgálati segítségért, megkapjuk az e-mail-címét, az
@@ -150,8 +169,8 @@ levelezésének törlését az alábbi címre küldött e-mailben.
 
 ## Külső linkek
 
-A Pickify megnyithatja saját adatvédelmi tájékoztatóját, az Apple feltételeit és az
-App Store véleményoldalát, amikor a megfelelő gombra koppint. A támogatási oldal az
+A Pickify megnyithatja saját adatvédelmi tájékoztatóját, az Apple feltételeit, saját
+App Store-adatlapját és véleményoldalát, amikor a megfelelő gombra koppint. A támogatási oldal az
 Apple visszatérítési szolgáltatására is hivatkozik. Ezek a célállomások a saját
 adatvédelmi irányelveik szerint kezelik az Ön látogatását. A Pickify nem ad hozzá
 listákat, eredményeket vagy Pickify-felhasználói azonosítót ezekhez a linkekhez.

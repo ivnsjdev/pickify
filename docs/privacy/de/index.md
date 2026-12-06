@@ -6,7 +6,7 @@
 
 ## Kurzfassung
 
-Pickify sammelt oder überträgt keine Namen, Listen, Ergebnisse, Einstellungen oder den Spielfortschritt, die Sie in der App verwenden. Es gibt keinen Pickify-Server, keine Analyse-, Werbe- oder Tracking-Dienste und keine Drittanbieter-SDKs. Das Spielgeschehen findet auf Ihrem Gerät statt. StoreKit kommuniziert nur mit Apple, um das Jahresabo und seine kostenlose Testphase anzubieten, zu starten und zu überprüfen, um Lifetime Access als einmaligen Kauf zu verkaufen und zu überprüfen und um Käufe aus früheren Versionen zu erkennen. Sie können die App über deutlich gekennzeichnete externe Links jederzeit verlassen.
+Pickify sammelt oder überträgt keine Namen, Listen, Ergebnisse, Einstellungen oder den Spielfortschritt, die Sie in der App verwenden. Es gibt keinen Pickify-Server, keine Analyse-, Werbe- oder Tracking-Dienste und keine Drittanbieter-SDKs. Das Spielgeschehen findet auf Ihrem Gerät statt. Pickify kontaktiert Apple, um zu prüfen, ob eine neuere Version verfügbar ist. StoreKit kommuniziert mit Apple, um das Jahresabo und seine kostenlose Testphase anzubieten, zu starten und zu überprüfen, um Lifetime Access als einmaligen Kauf zu verkaufen und zu überprüfen und um Käufe aus früheren Versionen zu erkennen. Sie können die App über deutlich gekennzeichnete externe Links jederzeit verlassen.
 
 ## Wer wir sind
 
@@ -34,10 +34,10 @@ erhalten sie niemals.
 | Jede andere modusspezifische Spieleinstellung oder Option, die Sie ändern | Auf Ihrem Gerät | Nein |
 
 Die App überträgt keine dieser Informationen an uns oder an ein anderes Unternehmen. Wir
-erheben, verkaufen, vermieten oder teilen sie nicht. Die unten beschriebenen
-StoreKit-Anfragen und externen Links enthalten nicht Ihre Listen, Ergebnisse, Einstellungen
-oder Ihren Preisfortschritt. Geräte-Backups werden vom Betriebssystem gesteuert und nicht
-von Pickify veranlasst.
+erheben, verkaufen, vermieten oder teilen sie nicht. Die unten beschriebene Versionsprüfung
+sowie die StoreKit-Anfragen und externen Links enthalten nicht Ihre Listen, Ergebnisse,
+Einstellungen oder Ihren Preisfortschritt. Geräte-Backups werden vom Betriebssystem gesteuert
+und nicht von Pickify veranlasst.
 
 ## Kein Konto, keine Anmeldung, keine Cloud
 
@@ -113,6 +113,22 @@ Käufe unterliegen den
 und die Nutzung der App selbst unterliegt Apples
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
+## App-Updates
+
+Wenn Pickify geöffnet oder aktiv wird, ruft die App den öffentlichen Eintrag von Pickify beim
+Apple-Dienst iTunes Lookup ab, um die veröffentlichte Version mit der auf Ihrem Gerät
+installierten Version zu vergleichen. Die Anfrage enthält die App Store ID von Pickify und
+einen Ländercode für Ihre Region im App Store oder für Ihre Geräteregion, falls die
+Storefront nicht verfügbar ist. Sie enthält weder Ihre Listen, Ergebnisse, Einstellungen oder
+Ihren Preisfortschritt noch eine Pickify-Benutzerkennung. Wie bei jeder Internetanfrage kann
+Apple Ihre IP-Adresse und standardmäßige Verbindungsinformationen erhalten. Wir erhalten
+weder die Anfrage noch deren Antwort.
+
+Wenn Apple eine neuere veröffentlichte Version meldet, zeigt Pickify einen Update-Bildschirm
+mit einem Link zu seinem Eintrag im App Store an. Wenn die erste Versionsprüfung Apple nicht
+erreichen kann, wird die App trotzdem geöffnet. Apples Verarbeitung von Anfragen an seine
+Dienste unterliegt Apples [Privacy Policy](https://www.apple.com/legal/privacy/).
+
 ## Support-Kommunikation
 
 Wenn Sie uns eine E-Mail für den Support senden, erhalten wir Ihre E-Mail-Adresse, Ihre
@@ -137,11 +153,11 @@ Support-Korrespondenz zu löschen.
 
 ## Externe Links
 
-Pickify kann seine Datenschutzerklärung, Apples Nutzungsbedingungen und die Bewertungsseite
-im App Store öffnen, wenn Sie auf die entsprechende Schaltfläche tippen. Die Support-Seite
-verlinkt außerdem auf Apples Rückerstattungsdienst. Diese Ziele behandeln Ihren Besuch gemäß
-ihren eigenen Datenschutzerklärungen. Pickify fügt diesen Links weder Ihre Listen, Ergebnisse
-noch eine Pickify-Benutzerkennung hinzu.
+Pickify kann seine Datenschutzerklärung, Apples Nutzungsbedingungen, seinen Eintrag und die
+Bewertungsseite im App Store öffnen, wenn Sie auf die entsprechende Schaltfläche tippen. Die
+Support-Seite verlinkt außerdem auf Apples Rückerstattungsdienst. Diese Ziele behandeln Ihren
+Besuch gemäß ihren eigenen Datenschutzerklärungen. Pickify fügt diesen Links weder Ihre
+Listen, Ergebnisse noch eine Pickify-Benutzerkennung hinzu.
 
 ## Mystery Box
 

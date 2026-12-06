@@ -2,13 +2,14 @@
 
 **Senest opdateret:** 6. december 2026
 
-Pickify er en privat tilfældighedsgenerator til iPhone og iPad med 18 måder at
+Pickify er en privat tilfældighedsgenerator til iPhone og iPad med 19 måder at
 vælge et navn, dele et hold, spille et hurtigt spil eller afgøre en beslutning
 på. Spillene kører på din enhed, uden Pickify-konto, uden udviklerdrevet server,
-uden reklame, analyse eller sporing. Der bruges kun en internetforbindelse, når
-Apples tjenester er nødvendige for at starte den gratis prøveperiode, abonnere,
-købe Lifetime Access eller gendanne et køb, og når du vælger at åbne et eksternt
-link.
+uden reklame, analyse eller sporing. Pickify kontakter Apple for at søge efter en
+nyere version, når appen åbner eller bliver aktiv. Der bruges også en
+internetforbindelse, når Apples tjenester er nødvendige for at starte den gratis
+prøveperiode, abonnere, købe Lifetime Access eller gendanne et køb, eller når du
+vælger at åbne et eksternt link.
 
 <a id="contact"></a>
 
@@ -30,10 +31,10 @@ at hjælpe dig hurtigere, bedes du inkludere:
 
 ### Hvad er inkluderet i Pickify?
 
-Pickify indeholder **18 tilstande**: Dice, Coin, Cards, Wheel, Arrow,
+Pickify indeholder **19 tilstande**: Dice, Coin, Cards, Wheel, Arrow,
 Shortest Straw, Escape, Knockout, Finger Picker, Select Card, Chomp,
-Twister, Mystery Box, 8 Ball, Team Shuffle, Quick Generator, Big Catch
-og Glass Bridge.
+Twister, Mystery Box, 8 Ball, Team Shuffle, Quick Generator, Big Catch,
+Glass Bridge og Turn Order.
 
 Tryk på **Surprise Me** for at åbne en tilfældig. For at omarrangere
 startskærmen skal du trykke på skydeknap-ikonet og derefter trække
@@ -45,6 +46,24 @@ enheden.
 Pickify kræver iOS eller iPadOS 18 eller nyere. Appen fungerer i
 portræt- og begge liggende retninger på iPhone, og i alle fire
 retninger på iPad.
+
+### Hvorfor ser jeg en Update Available-skærm?
+
+Apple har udgivet en nyere version af Pickify end den, der er installeret på din
+enhed. Tryk på **Update Now** for at åbne
+[Pickify i App Store](https://apps.apple.com/app/id6808896216), installér
+opdateringen, og åbn derefter Pickify igen. Opdateringsskærmen lukker, når den
+installerede version er opdateret. Den har ingen lukkeknap, fordi en opdatering
+er påkrævet for at fortsætte med at spille. **Check again** gentager
+versionskontrollen, hvis du allerede har opdateret, eller hvis siden i App Store
+lige er blevet ændret.
+
+Hvis du ikke kan opdatere, skal du kontrollere, at du er online, og at
+opdateringen er tilgængelig i App Store-regionen for din Apple-konto. Hvis
+problemet fortsætter, kan du skrive til os med din installerede Pickify-version
+og et skærmbillede af opdateringsskærmen. Hvis den første versionskontrol ikke
+kan nå Apple, åbner Pickify normalt; en versionskontrol, der mislykkes, efter at
+opdateringsskærmen er blevet vist, lukker den ikke.
 
 ### Skal jeg betale, før jeg kan prøve Pickify?
 
@@ -135,7 +154,8 @@ refusioner. Anmod om en på
 
 Ja. Pickify har ingen server, ingen analyse, ingen reklamer og ingen
 tredjeparts-SDK'er. Den sender ikke dine lister, resultater, indstillinger eller
-præmiefremskridt nogen steder. Spillene fungerer offline. StoreKit kommunikerer
+præmiefremskridt nogen steder. Spillene fungerer offline, men når appen åbnes,
+udløses en versionskontrol hos Apple. StoreKit kommunikerer
 med Apple for at vise den lokale pris, starte den gratis prøveperiode eller
 abonnementet, købe Lifetime Access og kontrollere eller gendanne et køb; Pickify
 modtager ikke din Apple-konto eller dine betalingsoplysninger. Se

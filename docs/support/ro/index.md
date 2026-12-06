@@ -2,13 +2,15 @@
 
 **Ultima actualizare:** 6 decembrie 2026
 
-Pickify este un randomizator privat pentru iPhone și iPad, cu 18 moduri de a alege un
+Pickify este un randomizator privat pentru iPhone și iPad, cu 19 moduri de a alege un
 nume, a împărți o echipă, a juca un joc rapid sau a lua o decizie. Jocurile sale
 rulează pe dispozitivul dvs., fără cont Pickify, server operat de dezvoltator,
-publicitate, analiză (analytics) sau urmărire. O conexiune la internet este folosită
-doar atunci când sunt necesare serviciile Apple pentru a începe perioada de probă
-gratuită, a vă abona, a cumpăra Lifetime Access sau a restaura o achiziție, și atunci
-când alegeți să deschideți un link extern.
+publicitate, analiză (analytics) sau urmărire. Pickify contactează Apple pentru a
+verifica dacă există o versiune mai nouă atunci când aplicația se deschide sau devine
+activă. O conexiune la internet este folosită și atunci când sunt necesare serviciile
+Apple pentru a începe perioada de probă gratuită, a vă abona, a cumpăra Lifetime
+Access sau a restaura o achiziție, sau atunci când alegeți să deschideți un link
+extern.
 
 <a id="contact"></a>
 
@@ -30,9 +32,9 @@ repede, vă rugăm să includeți:
 
 ### Ce este inclus în Pickify?
 
-Pickify include **18 moduri**: Dice, Coin, Cards, Wheel, Arrow, Shortest Straw,
+Pickify include **19 moduri**: Dice, Coin, Cards, Wheel, Arrow, Shortest Straw,
 Escape, Knockout, Finger Picker, Select Card, Chomp, Twister, Mystery Box, 8 Ball,
-Team Shuffle, Quick Generator, Big Catch și Glass Bridge.
+Team Shuffle, Quick Generator, Big Catch, Glass Bridge și Turn Order.
 
 Atingeți **Surprise Me** pentru a deschide unul la întâmplare. Pentru a rearanja
 ecranul principal, atingeți butonul cu cursoare, apoi trageți cardurile de mod în
@@ -43,6 +45,23 @@ ordinea dorită. Ordinea dvs. este salvată pe dispozitiv.
 Pickify necesită iOS sau iPadOS 18 sau o versiune ulterioară. Funcționează pe verticală
 și pe oricare dintre cele două orientări pe orizontală pe iPhone, și în toate cele
 patru orientări pe iPad.
+
+### De ce văd ecranul Update Available?
+
+Apple a publicat o versiune Pickify mai nouă decât cea instalată pe dispozitivul dvs.
+Atingeți **Update Now** pentru a deschide
+[Pickify în App Store](https://apps.apple.com/app/id6808896216), instalați
+actualizarea, apoi redeschideți Pickify. Ecranul de actualizare se închide când
+versiunea instalată este la zi. Nu are buton de închidere, deoarece este necesară o
+actualizare pentru a continua să jucați. **Check again** repetă verificarea versiunii
+dacă ați actualizat deja sau dacă pagina din App Store tocmai s-a schimbat.
+
+Dacă nu puteți actualiza, verificați dacă sunteți conectat la internet și dacă
+actualizarea este disponibilă pentru regiunea App Store a Contului dvs. Apple. Dacă
+problema persistă, trimiteți-ne un e-mail cu versiunea Pickify instalată și o captură
+de ecran a ecranului de actualizare. Dacă prima verificare a versiunii nu poate
+contacta Apple, Pickify se deschide normal; o verificare a versiunii care eșuează după
+apariția ecranului de actualizare nu îl închide.
 
 ### Trebuie să plătesc înainte de a putea încerca Pickify?
 
@@ -130,7 +149,8 @@ noi înșine. Solicitați una la
 
 Da. Pickify nu are server, analiză (analytics), reclame sau SDK-uri terțe. Nu trimite
 listele, rezultatele, setările sau progresul premiilor dvs. nicăieri. Jocurile sale
-funcționează offline. StoreKit comunică cu Apple pentru a afișa prețul local, a începe
+funcționează offline, deși deschiderea aplicației declanșează o verificare a versiunii
+la Apple. StoreKit comunică cu Apple pentru a afișa prețul local, a începe
 perioada de probă gratuită sau abonamentul, a cumpăra Lifetime Access și a verifica sau
 restaura o achiziție; Pickify nu primește Contul dvs. Apple sau detaliile de plată.
 Consultați

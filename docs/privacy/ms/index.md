@@ -9,7 +9,8 @@
 Pickify tidak mengumpul atau menghantar nama, senarai, keputusan, tetapan, atau
 kemajuan permainan yang anda gunakan dalam aplikasi. Tiada pelayan Pickify,
 analitik, pengiklanan, penjejakan, atau SDK pihak ketiga. Permainan berlaku pada
-peranti anda. StoreKit berkomunikasi dengan Apple hanya untuk menawarkan, memulakan,
+peranti anda. Pickify menghubungi Apple untuk menyemak sama ada versi yang lebih
+baharu tersedia. StoreKit berkomunikasi dengan Apple untuk menawarkan, memulakan,
 dan mengesahkan langganan tahunan serta percubaan percumanya, untuk menjual dan
 mengesahkan pembelian sekali sahaja Lifetime Access, dan untuk mengenal pasti
 pembelian yang dibuat dalam versi terdahulu. Anda boleh memilih untuk meninggalkan
@@ -42,9 +43,9 @@ menerimanya.
 
 Aplikasi tidak menghantar mana-mana maklumat ini kepada kami atau kepada syarikat
 lain. Kami tidak mengumpul, menjual, menyewakan, atau berkongsi maklumat tersebut.
-Permintaan StoreKit dan pautan luaran yang diterangkan di bawah tidak termasuk
-senarai, keputusan, tetapan, atau kemajuan hadiah anda. Sandaran peranti dikawal
-oleh sistem pengendalian, bukan dimulakan oleh Pickify.
+Semakan versi, permintaan StoreKit, dan pautan luaran yang diterangkan di bawah
+tidak termasuk senarai, keputusan, tetapan, atau kemajuan hadiah anda. Sandaran
+peranti dikawal oleh sistem pengendalian, bukan dimulakan oleh Pickify.
 
 ## Tiada akaun, tiada log masuk, tiada awan
 
@@ -124,6 +125,23 @@ dan penggunaan aplikasi itu sendiri oleh
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 Apple.
 
+## Kemas kini aplikasi
+
+Apabila Pickify dibuka atau menjadi aktif semula, ia meminta halaman awam Pickify
+daripada perkhidmatan iTunes Lookup Apple untuk membandingkan versi yang diterbitkan
+dengan versi yang dipasang pada peranti anda. Permintaan tersebut termasuk
+App Store ID Pickify dan kod negara bagi rantau App Store anda, atau rantau peranti anda jika
+kedai tidak tersedia. Ia tidak termasuk senarai, keputusan, tetapan, kemajuan
+hadiah anda, atau pengecam pengguna Pickify. Seperti mana-mana permintaan internet,
+Apple boleh menerima alamat IP anda dan maklumat sambungan standard. Kami tidak
+menerima permintaan tersebut atau responsnya.
+
+Jika Apple melaporkan versi terbitan yang lebih baharu, Pickify memaparkan skrin
+kemas kini dengan pautan ke halamannya di App Store. Jika semakan versi awal tidak
+dapat menghubungi Apple, aplikasi tetap dibuka. Pengendalian Apple terhadap
+permintaan kepada perkhidmatannya dilindungi oleh
+[Privacy Policy](https://www.apple.com/legal/privacy/) Apple.
+
 ## Komunikasi sokongan
 
 Jika anda menghantar e-mel kepada kami untuk sokongan, kami menerima alamat e-mel
@@ -149,8 +167,8 @@ dengan menghantar e-mel ke alamat di bawah.
 
 ## Pautan luaran
 
-Pickify boleh membuka dasar privasinya sendiri, terma Apple, dan halaman ulasan
-App Store apabila anda mengetik butang yang berkaitan. Halaman sokongan juga
+Pickify boleh membuka dasar privasinya sendiri, terma Apple, halamannya di App Store
+dan halaman ulasan apabila anda mengetik butang yang berkaitan. Halaman sokongan juga
 memaut ke perkhidmatan bayaran balik Apple. Destinasi tersebut mengendalikan
 lawatan anda mengikut dasar privasi mereka sendiri. Pickify tidak menambah
 senarai, keputusan anda, atau pengecam pengguna Pickify pada pautan tersebut.

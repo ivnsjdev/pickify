@@ -9,7 +9,8 @@
 Pickify verzamelt of verzendt de namen, lijsten, resultaten, instellingen of
 spelvoortgang die je in de app gebruikt niet. Er is geen Pickify-server, geen
 analytics, geen advertenties, geen tracking en geen SDK's van derden. Het spel
-speelt zich af op je apparaat. StoreKit communiceert alleen met Apple om het
+speelt zich af op je apparaat. Pickify neemt contact op met Apple om te controleren
+of er een nieuwere versie beschikbaar is. StoreKit communiceert met Apple om het
 jaarabonnement en de bijbehorende gratis proefperiode aan te bieden, te starten
 en te verifiëren, om de eenmalige aankoop van Lifetime Access te verkopen en te
 verifiëren, en om aankopen uit eerdere versies te herkennen. Je kunt er zelf
@@ -42,9 +43,9 @@ van iOS. Wij ontvangen deze nooit.
 
 De app verzendt niets van deze informatie naar ons of naar een ander bedrijf.
 Wij verzamelen, verkopen, verhuren of delen deze gegevens niet. De hieronder
-beschreven StoreKit-verzoeken en externe links bevatten je lijsten, resultaten,
-instellingen of prijsvoortgang niet. Back-ups van het apparaat worden beheerd
-door het besturingssysteem, niet geïnitieerd door Pickify.
+beschreven versiecontrole, StoreKit-verzoeken en externe links bevatten je
+lijsten, resultaten, instellingen of prijsvoortgang niet. Back-ups van het
+apparaat worden beheerd door het besturingssysteem, niet geïnitieerd door Pickify.
 
 ## Geen account, geen aanmelding, geen cloud
 
@@ -127,6 +128,24 @@ Aankopen vallen onder de
 en het gebruik van de app zelf onder Apples
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
+## App-updates
+
+Wanneer Pickify wordt geopend of actief wordt, vraagt de app de openbare
+vermelding van Pickify op bij de dienst iTunes Lookup van Apple om de
+gepubliceerde versie te vergelijken met de versie die op je apparaat is
+geïnstalleerd. Het verzoek bevat de App Store ID van Pickify en een landcode
+voor je regio in de App Store, of voor de regio van je apparaat als de winkel
+niet beschikbaar is. Het bevat je lijsten, resultaten, instellingen,
+prijsvoortgang of een Pickify-gebruikers-ID niet. Zoals bij elk internetverzoek
+kan Apple je IP-adres en standaard verbindingsgegevens ontvangen. Wij ontvangen
+het verzoek en het antwoord daarop niet.
+
+Als Apple een nieuwere gepubliceerde versie meldt, toont Pickify een updatescherm
+met een link naar zijn vermelding in de App Store. Als de eerste versiecontrole
+Apple niet kan bereiken, wordt de app toch geopend. De verwerking door Apple van
+verzoeken aan hun diensten valt onder hun
+[Privacy Policy](https://www.apple.com/legal/privacy/).
+
 ## Supportcommunicatie
 
 Als je ons e-mailt voor support, ontvangen wij je e-mailadres, je bericht en
@@ -153,8 +172,8 @@ te verwijderen door te mailen naar het onderstaande adres.
 
 ## Externe links
 
-Pickify kan zijn privacybeleid, de voorwaarden van Apple en de
-beoordelingspagina van de App Store openen wanneer je op de bijbehorende knop
+Pickify kan zijn privacybeleid, de voorwaarden van Apple, zijn vermelding in de
+App Store en de beoordelingspagina openen wanneer je op de bijbehorende knop
 tikt. De supportpagina linkt ook naar Apples terugbetalingsservice. Die
 bestemmingen behandelen je bezoek volgens hun eigen privacybeleid. Pickify
 voegt je lijsten, resultaten of een Pickify-gebruikers-ID niet toe aan die

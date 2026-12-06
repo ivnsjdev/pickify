@@ -9,7 +9,8 @@
 Pickify indsamler eller overfører ikke de navne, lister, resultater,
 indstillinger eller spilfremskridt, du bruger i appen. Der findes ingen
 Pickify-server, ingen analyse, ingen reklame, ingen sporing og ingen
-tredjeparts-SDK'er. Spillet foregår på din enhed. StoreKit kommunikerer kun med
+tredjeparts-SDK'er. Spillet foregår på din enhed. Pickify kontakter Apple for at
+kontrollere, om en nyere version er tilgængelig. StoreKit kommunikerer med
 Apple for at tilbyde, starte og verificere det årlige abonnement og dets gratis
 prøveperiode, for at sælge og verificere engangskøbet Lifetime Access og for at
 genkende køb foretaget i tidligere versioner. Du kan selv vælge at forlade appen
@@ -42,8 +43,8 @@ appindstillinger. Vi modtager dem aldrig.
 
 Appen overfører ingen af disse oplysninger til os eller til andre
 virksomheder. Vi indsamler, sælger, udlejer eller deler dem ikke.
-StoreKit-forespørgslerne og de eksterne links, der er beskrevet nedenfor,
-indeholder ikke dine lister, resultater, indstillinger eller
+Versionskontrollen, StoreKit-forespørgslerne og de eksterne links, der er
+beskrevet nedenfor, indeholder ikke dine lister, resultater, indstillinger eller
 præmiefremskridt. Enhedens sikkerhedskopier styres af operativsystemet, og
 initieres ikke af Pickify.
 
@@ -124,6 +125,23 @@ Køb er underlagt
 og brugen af selve appen er underlagt Apples
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
+## Appopdateringer
+
+Når Pickify åbner eller bliver aktiv, henter appen den offentlige Pickify-side fra
+Apples tjeneste iTunes Lookup for at sammenligne dens offentliggjorte version med
+den version, der er installeret på din enhed. Forespørgslen indeholder Pickifys
+App Store ID og en landekode for din App Store-region, eller din enheds region,
+hvis butikken ikke er tilgængelig. Den indeholder ikke dine lister, resultater,
+indstillinger, præmiefremskridt eller en Pickify-brugeridentifikator. Som ved
+enhver internetforespørgsel kan Apple modtage din IP-adresse og almindelige
+forbindelsesoplysninger. Vi modtager hverken forespørgslen eller svaret på den.
+
+Hvis Apple melder om en nyere offentliggjort version, viser Pickify en
+opdateringsskærm med et link til appens side i App Store. Hvis den første
+versionskontrol ikke kan nå Apple, åbner appen alligevel. Apples behandling af
+forespørgsler til deres tjenester er dækket af deres
+[Privacy Policy](https://www.apple.com/legal/privacy/).
+
 ## Supportkommunikation
 
 Hvis du sender os en e-mail for at få support, modtager vi din
@@ -150,8 +168,8 @@ din supportkorrespondance ved at skrive til adressen nedenfor.
 
 ## Eksterne links
 
-Pickify kan åbne sin privatlivspolitik, Apples vilkår og App Stores
-anmeldelsesside, når du trykker på den tilsvarende knap.
+Pickify kan åbne sin privatlivspolitik, Apples vilkår, sin side i App Store og
+anmeldelsessiden, når du trykker på den tilsvarende knap.
 Supportsiden linker også til Apples refusionstjeneste. Disse
 destinationer håndterer dit besøg i henhold til deres egne
 privatlivspolitikker. Pickify tilføjer ikke dine lister, resultater eller

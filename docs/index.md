@@ -1,13 +1,12 @@
 # Pickify
 
-Pickify is a randomizer for iPhone and iPad: 18 playful ways to pick a name, split a team,
+Pickify is a randomizer for iPhone and iPad: 19 playful ways to pick a name, split a team,
 or settle a decision. Spin a wheel, roll real 3D dice, flip a coin, draw the shortest
 straw, or put everyone's finger on the screen and let the app choose.
 
 Its games run on your device. There is no account, no advertising, no analytics, and no
-tracking, and an internet connection is only needed when Apple services are used to start
-the free trial, subscribe, buy Lifetime Access, or restore a purchase, or when you choose
-to open an external link.
+tracking. Pickify checks Apple's public listing for a newer version when it opens or
+becomes active. An internet connection is also used for purchases and external links.
 
 - **[Support and FAQ](support/)** — how the modes work, purchases and restoring, the
   Mystery Box, settings and accessibility, and how to reach us.

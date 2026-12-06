@@ -9,7 +9,8 @@
 Pickify nu colectează și nu transmite numele, listele, rezultatele, setările sau
 progresul din joc pe care le folosiți în aplicație. Nu există niciun server Pickify,
 nicio analiză (analytics), publicitate, urmărire sau SDK terț. Jocul se desfășoară pe
-dispozitivul dvs. StoreKit comunică cu Apple doar pentru a oferi, a începe și a
+dispozitivul dvs. Pickify contactează Apple pentru a verifica dacă este disponibilă o
+versiune mai nouă. StoreKit comunică cu Apple pentru a oferi, a începe și a
 verifica abonamentul anual și perioada sa de probă gratuită, pentru a vinde și a
 verifica achiziția unică Lifetime Access, precum și pentru a recunoaște achizițiile
 făcute în versiunile anterioare. Puteți alege să părăsiți aplicația prin linkuri
@@ -41,10 +42,10 @@ Noi nu le primim niciodată.
 | Orice altă setare sau comutator de joc pe mod pe care îl modificați | Pe dispozitivul dvs. | Nu |
 
 Aplicația nu transmite niciuna dintre aceste informații către noi sau către altă
-companie. Nu le colectăm, nu le vindem, nu le închiriem și nu le distribuim. Cererile
-StoreKit și linkurile externe descrise mai jos nu includ listele, rezultatele,
-setările sau progresul premiilor dvs. Copiile de rezervă ale dispozitivului sunt
-controlate de sistemul de operare, nu sunt inițiate de Pickify.
+companie. Nu le colectăm, nu le vindem, nu le închiriem și nu le distribuim.
+Verificarea versiunii, cererile StoreKit și linkurile externe descrise mai jos nu
+includ listele, rezultatele, setările sau progresul premiilor dvs. Copiile de rezervă
+ale dispozitivului sunt controlate de sistemul de operare, nu sunt inițiate de Pickify.
 
 ## Fără cont, fără autentificare, fără cloud
 
@@ -123,6 +124,23 @@ iar utilizarea aplicației în sine de către
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 al Apple.
 
+## Actualizări ale aplicației
+
+Când Pickify se deschide sau devine activ, solicită pagina publică a Pickify de la
+serviciul iTunes Lookup al Apple pentru a compara versiunea publicată cu versiunea
+instalată pe dispozitivul dvs. Cererea include App Store ID-ul Pickify și un cod de
+țară pentru regiunea dvs. App Store sau pentru regiunea dispozitivului dvs., dacă
+magazinul local nu este disponibil. Nu include listele, rezultatele, setările,
+progresul premiilor dvs. sau un identificator de utilizator Pickify. Ca în cazul
+oricărei cereri prin internet, Apple poate primi adresa dvs. IP și informații standard
+despre conexiune. Nu primim cererea și nici răspunsul la aceasta.
+
+Dacă Apple raportează o versiune publicată mai nouă, Pickify afișează un ecran de
+actualizare cu un link către pagina sa din App Store. Dacă verificarea inițială a
+versiunii nu poate contacta Apple, aplicația se deschide în continuare. Procesarea de
+către Apple a cererilor către serviciile sale este acoperită de documentul său
+[Privacy Policy](https://www.apple.com/legal/privacy/).
+
 ## Comunicări de suport
 
 Dacă ne trimiteți un e-mail pentru suport, primim adresa dvs. de e-mail, mesajul dvs.
@@ -147,9 +165,9 @@ trimițând un e-mail la adresa de mai jos.
 
 ## Linkuri externe
 
-Pickify poate deschide propria politică de confidențialitate, termenii Apple și
-pagina de recenzii App Store atunci când atingeți butonul corespunzător. Pagina de
-suport face legătura și cu serviciul de rambursare al Apple. Aceste destinații
+Pickify poate deschide propria politică de confidențialitate, termenii Apple, propria
+pagină din App Store și pagina de recenzii atunci când atingeți butonul corespunzător.
+Pagina de suport face legătura și cu serviciul de rambursare al Apple. Aceste destinații
 gestionează vizita dvs. conform propriilor politici de confidențialitate. Pickify nu
 adaugă listele, rezultatele dvs. sau un identificator de utilizator Pickify la aceste
 linkuri.

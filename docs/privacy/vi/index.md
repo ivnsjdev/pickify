@@ -9,7 +9,8 @@
 Pickify không thu thập hay truyền tải tên, danh sách, kết quả, cài đặt hoặc
 tiến trình chơi mà bạn sử dụng trong ứng dụng. Không có máy chủ Pickify,
 không có phân tích (analytics), quảng cáo, theo dõi hay SDK của bên thứ ba
-nào. Trò chơi diễn ra trên thiết bị của bạn. StoreKit chỉ liên lạc với Apple
+nào. Trò chơi diễn ra trên thiết bị của bạn. Pickify liên lạc với Apple để
+kiểm tra xem có phiên bản mới hơn hay không. StoreKit liên lạc với Apple
 để cung cấp, bắt đầu và xác minh gói đăng ký theo năm cùng bản dùng thử miễn
 phí của gói, để bán và xác minh giao dịch mua Lifetime Access một lần, và để
 nhận diện các giao dịch mua đã thực hiện trong các phiên bản trước. Bạn có
@@ -42,9 +43,9 @@ chuẩn của iOS. Chúng tôi không bao giờ nhận được thông tin đó.
 
 Ứng dụng không truyền bất kỳ thông tin nào trong số này cho chúng tôi hay
 cho bất kỳ công ty nào khác. Chúng tôi không thu thập, bán, cho thuê hay
-chia sẻ thông tin đó. Các yêu cầu StoreKit và liên kết bên ngoài được mô tả
-bên dưới không bao gồm danh sách, kết quả, cài đặt hoặc tiến trình phần
-thưởng của bạn. Bản sao lưu thiết bị do hệ điều hành kiểm soát, không do
+chia sẻ thông tin đó. Việc kiểm tra phiên bản, các yêu cầu StoreKit và liên
+kết bên ngoài được mô tả bên dưới không bao gồm danh sách, kết quả, cài đặt
+hoặc tiến trình phần thưởng của bạn. Bản sao lưu thiết bị do hệ điều hành kiểm soát, không do
 Pickify khởi tạo.
 
 ## Không tài khoản, không đăng nhập, không đám mây
@@ -128,6 +129,24 @@ và việc sử dụng chính ứng dụng được điều chỉnh bởi
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 của Apple.
 
+## Cập nhật ứng dụng
+
+Khi Pickify mở hoặc chuyển sang trạng thái hoạt động, ứng dụng yêu cầu trang
+thông tin công khai của Pickify từ dịch vụ iTunes Lookup của Apple để so sánh
+phiên bản đã phát hành với phiên bản được cài đặt trên thiết bị của bạn. Yêu cầu
+này bao gồm App Store ID của Pickify và mã quốc gia cho khu vực App Store của
+bạn, hoặc khu vực thiết bị của bạn nếu không có khu vực cửa hàng. Yêu cầu không
+bao gồm danh sách, kết quả, cài đặt, tiến trình phần thưởng của bạn hay mã định
+danh người dùng Pickify. Như với mọi yêu cầu qua internet, Apple có thể nhận được
+địa chỉ IP và thông tin kết nối tiêu chuẩn của bạn. Chúng tôi không nhận được yêu
+cầu đó hay phản hồi của nó.
+
+Nếu Apple báo có một phiên bản đã phát hành mới hơn, Pickify sẽ hiển thị một màn
+hình cập nhật kèm liên kết đến trang của ứng dụng trên App Store. Nếu lần kiểm tra
+phiên bản đầu tiên không thể kết nối với Apple, ứng dụng vẫn tiếp tục mở. Việc
+Apple xử lý các yêu cầu gửi đến dịch vụ của họ được quy định trong
+[Privacy Policy](https://www.apple.com/legal/privacy/) của họ.
+
 ## Liên lạc hỗ trợ
 
 Nếu bạn gửi email cho chúng tôi để được hỗ trợ, chúng tôi sẽ nhận được địa
@@ -155,7 +174,8 @@ gửi email đến địa chỉ bên dưới.
 ## Liên kết bên ngoài
 
 Pickify có thể mở chính sách quyền riêng tư của mình, các điều khoản của
-Apple và trang đánh giá trên App Store khi bạn nhấn vào nút tương ứng.
+Apple, trang của ứng dụng và trang đánh giá trên App Store khi bạn nhấn vào
+nút tương ứng.
 Trang hỗ trợ cũng liên kết đến dịch vụ hoàn tiền của Apple. Những đích đến
 đó xử lý lượt truy cập của bạn theo chính sách quyền riêng tư riêng của họ.
 Pickify không thêm danh sách, kết quả của bạn hay bất kỳ mã định danh

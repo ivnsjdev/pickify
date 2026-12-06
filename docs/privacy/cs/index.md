@@ -8,8 +8,9 @@
 
 Pickify neshromažďuje ani nepřenáší jména, seznamy, výsledky, nastavení ani postup ve
 hře, které v aplikaci používáte. Neexistuje žádný server Pickify, analytika, reklama,
-sledování ani SDK třetích stran. Hra probíhá na vašem zařízení. StoreKit komunikuje s
-Apple pouze za účelem nabídnutí, zahájení a ověření ročního předplatného a jeho
+sledování ani SDK třetích stran. Hra probíhá na vašem zařízení. Pickify kontaktuje
+Apple, aby zjistilo, zda je k dispozici novější verze. StoreKit komunikuje s Apple za
+účelem nabídnutí, zahájení a ověření ročního předplatného a jeho
 bezplatné zkušební verze, prodeje a ověření jednorázového nákupu Lifetime Access a
 rozpoznání nákupů provedených v dřívějších verzích. Odchod z aplikace můžete zvolit
 prostřednictvím jasně označených externích odkazů.
@@ -39,8 +40,9 @@ standardního úložiště předvoleb aplikací systému iOS. Nikdy je nedostáv
 | Jakékoli jiné herní nastavení nebo přepínač pro daný režim, který změníte | Na vašem zařízení | Ne |
 
 Aplikace nám ani jiné společnosti žádnou z těchto informací nepřenáší. Neshromažďujeme
-je, neprodáváme, nepronajímáme ani nesdílíme. Požadavky StoreKit a externí odkazy
-popsané níže neobsahují vaše seznamy, výsledky, nastavení ani postup v cenách. Zálohy
+je, neprodáváme, nepronajímáme ani nesdílíme. Kontrola verze, požadavky StoreKit a
+externí odkazy popsané níže neobsahují vaše seznamy, výsledky, nastavení ani postup v
+cenách. Zálohy
 zařízení jsou řízeny operačním systémem, nikoli iniciovány aplikací Pickify.
 
 ## Žádný účet, žádné přihlašování, žádný cloud
@@ -113,6 +115,21 @@ se řídí
 a používání samotné aplikace podléhá dokumentu Apple
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
+## Aktualizace aplikace
+
+Když se Pickify otevře nebo se stane aktivním, vyžádá si veřejnou stránku Pickify ze
+služby Apple iTunes Lookup, aby porovnalo zveřejněnou verzi s verzí nainstalovanou na
+vašem zařízení. Požadavek obsahuje App Store ID aplikace Pickify a kód země pro váš
+region App Store, nebo pro region vašeho zařízení, pokud místní obchod není dostupný.
+Neobsahuje vaše seznamy, výsledky, nastavení, postup v cenách ani identifikátor
+uživatele Pickify. Jako u každého internetového požadavku může Apple obdržet vaši IP
+adresu a standardní informace o připojení. Požadavek ani odpověď na něj nedostáváme.
+
+Pokud Apple oznámí novější zveřejněnou verzi, Pickify zobrazí obrazovku aktualizace s
+odkazem na svou stránku v App Store. Pokud se počáteční kontrole verze nepodaří spojit
+s Apple, aplikace se přesto otevře. Zpracování požadavků na její služby ze strany
+Apple se řídí jejím dokumentem [Privacy Policy](https://www.apple.com/legal/privacy/).
+
 ## Komunikace s podporou
 
 Pokud nám napíšete e-mail s žádostí o podporu, obdržíme vaši e-mailovou adresu, vaši
@@ -138,10 +155,10 @@ e-mailu na adresu níže.
 ## Externí odkazy
 
 Pickify může po klepnutí na příslušné tlačítko otevřít vlastní zásady ochrany osobních
-údajů, podmínky Apple a stránku recenzí App Store. Stránka podpory také odkazuje na
-službu vrácení peněz od Apple. Tyto cíle spravují vaši návštěvu podle vlastních zásad
-ochrany osobních údajů. Pickify k těmto odkazům nepřidává vaše seznamy, výsledky ani
-identifikátor uživatele Pickify.
+údajů, podmínky Apple, svou stránku v App Store a stránku recenzí. Stránka podpory také
+odkazuje na službu vrácení peněz od Apple. Tyto cíle spravují vaši návštěvu podle
+vlastních zásad ochrany osobních údajů. Pickify k těmto odkazům nepřidává vaše seznamy,
+výsledky ani identifikátor uživatele Pickify.
 
 ## Mystery Box
 

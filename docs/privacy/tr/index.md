@@ -9,7 +9,8 @@
 Pickify, uygulamada kullandığın isimleri, listeleri, sonuçları, ayarları veya
 oyun ilerlemesini toplamaz ya da iletmez. Pickify sunucusu, analitik, reklam,
 izleme veya üçüncü taraf SDK'sı yoktur. Oyun tamamen cihazında gerçekleşir.
-StoreKit, Apple ile yalnızca yıllık aboneliği ve ücretsiz deneme süresini
+Pickify, daha yeni bir sürümün mevcut olup olmadığını kontrol etmek için Apple
+ile iletişim kurar. StoreKit, Apple ile yıllık aboneliği ve ücretsiz deneme süresini
 sunmak, başlatmak ve doğrulamak, tek seferlik Lifetime Access satın alımını
 satmak ve doğrulamak ve önceki sürümlerde yapılan satın alımları tanımak için
 iletişim kurar. Uygulamadan açıkça etiketlenmiş harici bağlantılar aracılığıyla
@@ -41,8 +42,8 @@ asla almayız.
 | Değiştirdiğin diğer mod başına oyun ayarı veya anahtarı | Cihazında | Hayır |
 
 Uygulama bu bilgilerin hiçbirini bize veya başka bir şirkete iletmez. Bunu
-toplamayız, satmayız, kiralamayız veya paylaşmayız. Aşağıda açıklanan
-StoreKit istekleri ve harici bağlantılar listelerini, sonuçlarını, ayarlarını
+toplamayız, satmayız, kiralamayız veya paylaşmayız. Aşağıda açıklanan sürüm
+kontrolü, StoreKit istekleri ve harici bağlantılar listelerini, sonuçlarını, ayarlarını
 veya ödül ilerlemeni içermez. Cihaz yedeklemeleri işletim sistemi tarafından
 kontrol edilir, Pickify tarafından başlatılmaz.
 
@@ -124,6 +125,23 @@ tarafından, uygulamanın kendisinin kullanımı ise Apple'ın
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 tarafından yönetilir.
 
+## Uygulama güncellemeleri
+
+Pickify açıldığında veya yeniden etkin hale geldiğinde, yayımlanan sürümünü
+cihazında yüklü sürümle karşılaştırmak için Apple'ın iTunes Lookup hizmetinden
+herkese açık Pickify sayfasını ister. İstek, Pickify'ın App Store ID'sini ve
+App Store bölgen için bir ülke kodunu ya da mağaza kullanılamıyorsa cihazının
+bölgesini içerir. İstek listelerini, sonuçlarını, ayarlarını, ödül ilerlemeni veya bir
+Pickify kullanıcı kimliğini içermez. Her internet isteğinde olduğu gibi, Apple IP
+adresini ve standart bağlantı bilgilerini alabilir. İsteği veya yanıtını biz
+almayız.
+
+Apple daha yeni bir yayımlanmış sürüm bildirirse Pickify, App Store'daki
+sayfasına bağlantı içeren bir güncelleme ekranı gösterir. İlk sürüm kontrolü
+Apple'a ulaşamazsa uygulama açılmaya devam eder. Apple'ın kendi hizmetlerine
+yapılan istekleri işlemesi, kendi
+[Privacy Policy](https://www.apple.com/legal/privacy/) kapsamındadır.
+
 ## Destek iletişimi
 
 Bize destek için e-posta gönderirsen, e-posta adresini, mesajını ve dahil
@@ -149,7 +167,7 @@ adrese e-posta göndererek destek yazışmanı silmemizi isteyebilirsin.
 ## Harici bağlantılar
 
 Pickify, ilgili düğmeye dokunduğunda gizlilik politikasını, Apple'ın
-şartlarını ve App Store değerlendirme sayfasını açabilir. Destek sayfası
+şartlarını, App Store'daki sayfasını ve değerlendirme sayfasını açabilir. Destek sayfası
 ayrıca Apple'ın iade hizmetine bağlantı verir. Bu hedefler ziyaretini kendi
 gizlilik politikalarına göre işler. Pickify, bu bağlantılara listelerini,
 sonuçlarını veya bir Pickify kullanıcı kimliğini eklemez.

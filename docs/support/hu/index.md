@@ -2,14 +2,16 @@
 
 **Utolsó frissítés:** 2026. december 6.
 
-A Pickify egy privát véletlenszerűsítő (randomizer) iPhone-ra és iPadre, 18
+A Pickify egy privát véletlenszerűsítő (randomizer) iPhone-ra és iPadre, 19
 módszerrel egy név kiválasztására, egy csapat felosztására, egy gyors játék
 lejátszására vagy egy döntés meghozatalára. Játékai az Ön eszközén futnak,
 Pickify-fiók, fejlesztő által üzemeltetett szerver, reklám, elemzés (analytics) vagy
-nyomkövetés nélkül. Internetkapcsolatra csak akkor van szükség, ha az Apple
-szolgáltatásaira van szükség az ingyenes próbaidőszak elindításához, az
-előfizetéshez, a Lifetime Access megvásárlásához vagy egy vásárlás
-visszaállításához, valamint amikor Ön úgy dönt, hogy megnyit egy külső linket.
+nyomkövetés nélkül. A Pickify az alkalmazás megnyitásakor vagy aktívvá válásakor
+kapcsolatba lép az Apple-lel, hogy ellenőrizze, van-e újabb verzió.
+Internetkapcsolatra akkor is szükség van, ha az Apple szolgáltatásaira van szükség
+az ingyenes próbaidőszak elindításához, az előfizetéshez, a Lifetime Access
+megvásárlásához vagy egy vásárlás visszaállításához, vagy amikor Ön úgy dönt, hogy
+megnyit egy külső linket.
 
 <a id="contact"></a>
 
@@ -31,9 +33,9 @@ segíteni, kérjük, adja meg a következőket:
 
 ### Mi tartozik a Pickify-hoz?
 
-A Pickify **18 módot** tartalmaz: Dice, Coin, Cards, Wheel, Arrow, Shortest Straw,
+A Pickify **19 módot** tartalmaz: Dice, Coin, Cards, Wheel, Arrow, Shortest Straw,
 Escape, Knockout, Finger Picker, Select Card, Chomp, Twister, Mystery Box, 8 Ball,
-Team Shuffle, Quick Generator, Big Catch és Glass Bridge.
+Team Shuffle, Quick Generator, Big Catch, Glass Bridge és Turn Order.
 
 Koppintson a **Surprise Me** gombra egy véletlenszerű mód megnyitásához. A
 kezdőképernyő átrendezéséhez koppintson a csúszkák gombra, majd húzza a
@@ -43,6 +45,24 @@ módkártyákat a kívánt sorrendbe. A sorrendje az eszközön kerül mentésre
 
 A Pickify iOS vagy iPadOS 18 vagy újabb verziót igényel. iPhone-on álló és a két
 fekvő tájolás bármelyikében működik, iPad-en pedig mind a négy tájolásban.
+
+### Miért látom az Update Available képernyőt?
+
+Az Apple a Pickify egy újabb verzióját tette közzé, mint amely az Ön eszközére
+telepítve van. Koppintson az **Update Now** gombra a
+[Pickify az App Store-ban](https://apps.apple.com/app/id6808896216) oldal
+megnyitásához, telepítse a frissítést, majd nyissa meg újra a Pickify-t. A frissítési
+képernyő bezárul, amikor a telepített verzió naprakész. Nincs bezárás gombja, mert a
+játék folytatásához frissítés szükséges. A **Check again** megismétli a
+verzióellenőrzést, ha már frissített, vagy ha az App Store-adatlap éppen most
+változott meg.
+
+Ha nem tud frissíteni, ellenőrizze, hogy van-e internetkapcsolata, és hogy a
+frissítés elérhető-e az Apple-fiókja App Store-régiójában. Ha a probléma továbbra is
+fennáll, küldjön nekünk e-mailt a telepített Pickify-verzióval és a frissítési
+képernyőről készült képernyőképpel. Ha az első verzióellenőrzés nem éri el az
+Apple-t, a Pickify normálisan megnyílik; a frissítési képernyő megjelenése után
+sikertelen verzióellenőrzés nem zárja be azt.
 
 ### Fizetnem kell, mielőtt kipróbálhatom a Pickify-t?
 
@@ -133,7 +153,8 @@ visszatérítést kiadni. Kérjen egyet a
 
 Igen. A Pickify-nak nincs szervere, elemzése (analytics), hirdetése vagy harmadik
 féltől származó SDK-ja. Nem küldi el sehova a listáit, eredményeit, beállításait
-vagy nyereményeinek előrehaladását. Játékai offline is működnek. A StoreKit
+vagy nyereményeinek előrehaladását. Játékai offline is működnek, bár az alkalmazás
+megnyitása verzióellenőrzést indít az Apple-nél. A StoreKit
 kapcsolatba lép az Apple-lel, hogy megjelenítse a helyi árat, elindítsa az ingyenes
 próbaidőszakot vagy az előfizetést, megvásárolja a Lifetime Access csomagot, és
 ellenőrizze vagy visszaállítsa a vásárlást; a Pickify nem kapja meg az Ön

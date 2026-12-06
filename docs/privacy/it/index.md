@@ -9,7 +9,8 @@
 Pickify non raccoglie né trasmette i nomi, le liste, i risultati, le
 impostazioni o i progressi di gioco che usi nell'app. Non esiste alcun server
 di Pickify, né analisi (analytics), pubblicità, tracciamento o SDK di terze
-parti. Il gioco avviene sul tuo dispositivo. StoreKit comunica con Apple solo
+parti. Il gioco avviene sul tuo dispositivo. Pickify contatta Apple per verificare
+se è disponibile una versione più recente. StoreKit comunica con Apple
 per offrire, avviare e verificare l'abbonamento annuale e la sua prova gratuita,
 per vendere e verificare l'acquisto una tantum di Lifetime Access, e per
 riconoscere gli acquisti effettuati nelle versioni precedenti. Puoi scegliere di
@@ -41,9 +42,9 @@ preferenze app di iOS. Non le riceviamo mai.
 | Qualsiasi altra impostazione o interruttore di gioco per modo che modifichi | Sul tuo dispositivo | No |
 
 L'app non trasmette nessuna di queste informazioni a noi né a nessun'altra
-azienda. Non le raccogliamo, vendiamo, affittiamo né condividiamo. Le
-richieste di StoreKit e i link esterni descritti più sotto non includono le
-tue liste, risultati, impostazioni o progressi dei premi. I backup del
+azienda. Non le raccogliamo, vendiamo, affittiamo né condividiamo. La verifica
+della versione, le richieste di StoreKit e i link esterni descritti più sotto non
+includono le tue liste, risultati, impostazioni o progressi dei premi. I backup del
 dispositivo sono controllati dal sistema operativo, non avviati da Pickify.
 
 ## Nessun account, nessun accesso, nessun cloud
@@ -126,6 +127,24 @@ Gli acquisti sono regolati dai
 e l'uso dell'app stessa dallo
 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) di Apple.
 
+## Aggiornamenti dell'app
+
+Quando Pickify si apre o torna attiva, richiede la scheda pubblica di Pickify al
+servizio iTunes Lookup di Apple per confrontare la sua versione pubblicata con la
+versione installata sul tuo dispositivo. La richiesta include l'App Store ID di
+Pickify e un codice paese della tua regione dell'App Store, oppure della regione
+del tuo dispositivo se il negozio non è disponibile. Non include le tue liste,
+risultati, impostazioni, progressi dei premi né un identificativo utente di
+Pickify. Come per qualsiasi richiesta via internet, Apple può ricevere il tuo
+indirizzo IP e le informazioni di connessione standard. Non riceviamo né la
+richiesta né la sua risposta.
+
+Se Apple segnala una versione pubblicata più recente, Pickify mostra una
+schermata di aggiornamento con un link alla propria scheda sull'App Store. Se la
+verifica della versione iniziale non riesce a raggiungere Apple, l'app si apre
+comunque. Il trattamento da parte di Apple delle richieste ai suoi servizi è
+coperto dalla sua [Privacy Policy](https://www.apple.com/legal/privacy/).
+
 ## Comunicazioni di supporto
 
 Se ci scrivi via email per assistenza, riceviamo il tuo indirizzo email, il
@@ -153,8 +172,8 @@ all'indirizzo indicato di seguito.
 
 ## Link esterni
 
-Pickify può aprire la propria informativa sulla privacy, i termini di Apple
-e la pagina delle recensioni dell'App Store quando tocchi il pulsante
+Pickify può aprire la propria informativa sulla privacy, i termini di Apple, la
+propria scheda sull'App Store e la pagina delle recensioni quando tocchi il pulsante
 corrispondente. La pagina di supporto si collega anche al servizio di
 rimborsi di Apple. Queste destinazioni gestiscono la tua visita secondo le
 proprie informative sulla privacy. Pickify non aggiunge le tue liste, i tuoi

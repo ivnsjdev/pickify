@@ -3,13 +3,14 @@
 **Son güncelleme:** 6 Aralık 2026
 
 Pickify, bir isim seçmenin, bir takımı bölmenin, hızlı bir oyun oynamanın
-veya bir karara varmanın 18 yolunu sunan, iPhone ve iPad için özel bir
+veya bir karara varmanın 19 yolunu sunan, iPhone ve iPad için özel bir
 rastgele seçici uygulamasıdır. Oyunları cihazında çalışır; Pickify hesabı,
 geliştirici tarafından işletilen sunucu, reklam, analitik veya izleme
-yoktur. İnternet bağlantısı yalnızca ücretsiz denemeyi başlatmak, abone olmak,
-Lifetime Access satın almak veya bir satın almayı geri yüklemek için Apple
-hizmetlerine ihtiyaç duyulduğunda ve harici bir bağlantı açmayı seçtiğinde
-kullanılır.
+yoktur. Pickify, uygulama açıldığında veya yeniden etkin hale geldiğinde daha
+yeni bir sürümü kontrol etmek için Apple ile iletişim kurar. İnternet bağlantısı
+ayrıca ücretsiz denemeyi başlatmak, abone olmak, Lifetime Access satın almak veya
+bir satın almayı geri yüklemek için Apple hizmetlerine ihtiyaç duyulduğunda ya da
+harici bir bağlantı açmayı seçtiğinde kullanılır.
 
 <a id="contact"></a>
 
@@ -31,10 +32,10 @@ olabilmemiz için lütfen şunları ekle:
 
 ### Pickify'a neler dahil?
 
-Pickify **18 mod** içerir: Dice, Coin, Cards, Wheel, Arrow,
+Pickify **19 mod** içerir: Dice, Coin, Cards, Wheel, Arrow,
 Shortest Straw, Escape, Knockout, Finger Picker, Select Card, Chomp, Twister,
-Mystery Box, 8 Ball, Team Shuffle, Quick Generator, Big Catch ve
-Glass Bridge.
+Mystery Box, 8 Ball, Team Shuffle, Quick Generator, Big Catch, Glass Bridge ve
+Turn Order.
 
 Rastgele birini açmak için **Surprise Me**'ye dokun. Ana ekranı yeniden
 düzenlemek için kaydırıcılar düğmesine dokun, ardından mod kartlarını
@@ -44,6 +45,22 @@ istediğin sıraya sürükle. Sıralaman cihazda kaydedilir.
 
 Pickify, iOS veya iPadOS 18 ya da üstünü gerektirir. iPhone'da dikey ve her
 iki yatay yönde, iPad'de ise dört yönün tamamında çalışır.
+
+### Neden Update Available ekranını görüyorum?
+
+Apple, Pickify'ın cihazında yüklü olandan daha yeni bir sürümünü yayımladı.
+[App Store'daki Pickify](https://apps.apple.com/app/id6808896216) sayfasını açmak
+için **Update Now**'a dokun, güncellemeyi yükle, ardından Pickify'ı yeniden aç.
+Yüklü sürüm güncel olduğunda güncelleme ekranı kapanır. Oynamaya devam etmek için
+güncelleme gerektiğinden ekranın kapatma düğmesi yoktur. Zaten güncellediysen
+veya App Store sayfası az önce değiştiyse **Check again** sürüm kontrolünü
+tekrarlar.
+
+Güncelleyemiyorsan çevrimiçi olduğunu ve güncellemenin Apple Hesabının App Store
+bölgesinde mevcut olduğunu kontrol et. Sorun devam ederse yüklü Pickify sürümünü
+ve güncelleme ekranının bir ekran görüntüsünü ekleyerek bize e-posta gönder. İlk
+sürüm kontrolü Apple'a ulaşamazsa Pickify normal şekilde açılır; güncelleme ekranı
+göründükten sonra başarısız olan bir sürüm kontrolü ekranı kapatmaz.
 
 ### Pickify'ı denemeden önce ödeme yapmam gerekiyor mu?
 
@@ -135,7 +152,8 @@ talep et.
 
 Evet. Pickify'ın sunucusu, analitiği, reklamı veya üçüncü taraf SDK'ları
 yoktur. Listelerini, sonuçlarını, ayarlarını veya ödül ilerlemeni hiçbir
-yere göndermez. Oyunları çevrimdışı çalışır. StoreKit, yerel fiyatı
+yere göndermez. Oyunları çevrimdışı çalışır, ancak uygulamayı açmak Apple ile bir
+sürüm kontrolünü tetikler. StoreKit, yerel fiyatı
 göstermek, ücretsiz denemeyi veya aboneliği başlatmak, Lifetime Access satın
 almak ve bir satın almayı kontrol etmek veya geri yüklemek için Apple ile
 iletişim kurar; Pickify Apple

@@ -2,12 +2,13 @@
 
 **Last updated:** 6 December 2026
 
-Pickify is a private randomizer for iPhone and iPad with 18 ways to pick a name,
+Pickify is a private randomizer for iPhone and iPad with 19 ways to pick a name,
 split a team, play a quick game, or settle a decision. Its games run on your
 device, with no Pickify account, developer-operated server, advertising,
-analytics, or tracking. An internet connection is used only when Apple services
-are needed to start the free trial, subscribe, buy Lifetime Access, or restore a
-purchase, and when you choose to open an external link.
+analytics, or tracking. Pickify contacts Apple to check for a newer version when
+the app opens or becomes active. An internet connection is also used when Apple
+services are needed to start the free trial, subscribe, buy Lifetime Access, or
+restore a purchase, or when you choose to open an external link.
 
 ## Contact
 
@@ -27,10 +28,10 @@ include:
 
 ### What is included in Pickify?
 
-Pickify includes **18 modes**: Dice, Coin, Cards, Wheel, Arrow,
+Pickify includes **19 modes**: Dice, Coin, Cards, Wheel, Arrow,
 Shortest Straw, Escape, Knockout, Finger Picker, Select Card, Chomp, Twister,
-Mystery Box, 8 Ball, Team Shuffle, Quick Generator, Big Catch, and
-Glass Bridge.
+Mystery Box, 8 Ball, Team Shuffle, Quick Generator, Big Catch, Glass Bridge,
+and Turn Order.
 
 Tap **Surprise Me** to open one at random. To rearrange the home screen, tap the
 sliders button, then drag the mode cards into the order you want. Your order is
@@ -40,6 +41,21 @@ saved on the device.
 
 Pickify requires iOS or iPadOS 18 or later. It works in portrait and either
 landscape orientation on iPhone, and in all four orientations on iPad.
+
+### Why am I seeing an Update Available screen?
+
+Apple has published a newer version of Pickify than the one installed on your
+device. Tap **Update Now** to open [Pickify on the App Store](https://apps.apple.com/app/id6808896216),
+install the update, then reopen Pickify. The update screen closes when the
+installed version is current. It has no close button because an update is
+required to continue playing. **Check again** repeats the version check if you
+have already updated or the App Store listing has just changed.
+
+If you cannot update, check that you are online and that the update is available
+for your Apple Account's App Store region. If the problem continues, email us
+with your installed Pickify version and a screenshot of the update screen. If
+the first version check cannot reach Apple, Pickify opens normally; a version
+check that fails after the update screen appeared does not dismiss it.
 
 ### Do I have to pay before I can try Pickify?
 
@@ -123,7 +139,8 @@ Request one at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 Yes. Pickify has no server, no analytics, no ads, and no third-party SDKs. It
 does not send your lists, results, settings, or prize progress anywhere. Its
-games work offline. StoreKit communicates with Apple to show the local price,
+games work offline, though opening the app triggers a version check with Apple.
+StoreKit communicates with Apple to show the local price,
 start the free trial or subscription, buy Lifetime Access, and check or restore a
 purchase; Pickify does not receive your Apple Account or payment details. See the [Privacy Policy](../privacy/)
 for full detail.

@@ -2,14 +2,15 @@
 
 **Ostatnia aktualizacja:** 6 grudnia 2026
 
-Pickify to prywatny losowacz na iPhone'a i iPada z 18 sposobami na wybranie
+Pickify to prywatny losowacz na iPhone'a i iPada z 19 sposobami na wybranie
 imienia, podzielenie zespołu, zagranie szybkiej gry lub podjęcie decyzji.
 Jej gry działają na Twoim urządzeniu, bez konta Pickify, serwera
 obsługiwanego przez dewelopera, reklam, analityki (analytics) ani śledzenia.
-Połączenie internetowe jest używane tylko wtedy, gdy potrzebne są usługi
-Apple do rozpoczęcia bezpłatnego okresu próbnego, wykupienia subskrypcji,
-kupienia Lifetime Access lub przywrócenia zakupu, oraz gdy zdecydujesz się
-otworzyć link zewnętrzny.
+Pickify kontaktuje się z Apple, aby sprawdzić, czy jest nowsza wersja, gdy
+aplikacja się otwiera lub staje się aktywna. Połączenie internetowe jest
+również używane, gdy potrzebne są usługi Apple do rozpoczęcia bezpłatnego
+okresu próbnego, wykupienia subskrypcji, kupienia Lifetime Access lub
+przywrócenia zakupu, albo gdy zdecydujesz się otworzyć link zewnętrzny.
 
 <a id="contact"></a>
 
@@ -32,10 +33,10 @@ szybciej, dołącz:
 
 ### Co zawiera Pickify?
 
-Pickify zawiera **18 trybów**: Dice, Coin, Cards, Wheel, Arrow,
+Pickify zawiera **19 trybów**: Dice, Coin, Cards, Wheel, Arrow,
 Shortest Straw, Escape, Knockout, Finger Picker, Select Card, Chomp,
-Twister, Mystery Box, 8 Ball, Team Shuffle, Quick Generator, Big Catch i
-Glass Bridge.
+Twister, Mystery Box, 8 Ball, Team Shuffle, Quick Generator, Big Catch,
+Glass Bridge i Turn Order.
 
 Dotknij **Surprise Me**, aby otworzyć losowy tryb. Aby zmienić układ ekranu
 głównego, dotknij przycisku suwaków, a następnie przeciągnij karty trybów
@@ -46,6 +47,24 @@ w wybranej kolejności. Twoja kolejność jest zapisywana na urządzeniu.
 Pickify wymaga systemu iOS lub iPadOS 18 lub nowszego. Działa w pionie i w
 obu orientacjach poziomych na iPhonie oraz we wszystkich czterech
 orientacjach na iPadzie.
+
+### Dlaczego widzę ekran Update Available?
+
+Apple opublikowała nowszą wersję Pickify niż ta zainstalowana na Twoim
+urządzeniu. Dotknij **Update Now**, aby otworzyć
+[Pickify w App Store](https://apps.apple.com/app/id6808896216), zainstaluj
+aktualizację, a następnie ponownie otwórz Pickify. Ekran aktualizacji zamyka
+się, gdy zainstalowana wersja jest aktualna. Nie ma przycisku zamknięcia,
+ponieważ do dalszej gry wymagana jest aktualizacja. **Check again** ponawia
+sprawdzenie wersji, jeśli już zaktualizowałeś aplikację lub strona w App Store
+właśnie się zmieniła.
+
+Jeśli nie możesz zaktualizować aplikacji, sprawdź, czy masz połączenie z
+internetem i czy aktualizacja jest dostępna w regionie App Store Twojego konta
+Apple. Jeśli problem nie ustępuje, wyślij nam e-mail z zainstalowaną wersją
+Pickify i zrzutem ekranu aktualizacji. Jeśli pierwsze sprawdzenie wersji nie
+może połączyć się z Apple, Pickify otwiera się normalnie; sprawdzenie wersji,
+które nie powiedzie się po pojawieniu się ekranu aktualizacji, nie zamyka go.
 
 ### Czy muszę zapłacić, zanim będę mógł wypróbować Pickify?
 
@@ -139,7 +158,8 @@ wydawać zwrotów. Poproś o zwrot na stronie
 
 Tak. Pickify nie ma serwera, analityki (analytics), reklam ani zewnętrznych
 SDK. Nie wysyła Twoich list, wyników, ustawień ani postępu nagród nigdzie.
-Jej gry działają w trybie offline. StoreKit komunikuje się z Apple, aby
+Jej gry działają w trybie offline, choć otwarcie aplikacji uruchamia
+sprawdzenie wersji w Apple. StoreKit komunikuje się z Apple, aby
 wyświetlić lokalną cenę, rozpocząć bezpłatny okres próbny lub subskrypcję,
 kupić Lifetime Access oraz sprawdzić lub przywrócić zakup; Pickify nie
 otrzymuje Twojego konta Apple ani danych płatności. Zapoznaj się z

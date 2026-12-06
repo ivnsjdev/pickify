@@ -6,7 +6,7 @@
 
 ## 简要说明
 
-Pickify 不会收集或传输您在应用中使用的姓名、列表、结果、设置或游戏进度。Pickify 没有服务器，也不使用分析、广告、跟踪或第三方 SDK。游戏在您的设备上进行。StoreKit 仅为提供、开始和验证年度订阅及其免费试用，销售和验证一次性购买的 Lifetime Access，以及识别在早期版本中进行的购买而与 Apple 通信。您可以通过明确标注的外部链接选择离开应用。
+Pickify 不会收集或传输您在应用中使用的姓名、列表、结果、设置或游戏进度。Pickify 没有服务器，也不使用分析、广告、跟踪或第三方 SDK。游戏在您的设备上进行。Pickify 会联系 Apple 以检查是否有较新的版本可用。StoreKit 为提供、开始和验证年度订阅及其免费试用，销售和验证一次性购买的 Lifetime Access，以及识别在早期版本中进行的购买而与 Apple 通信。您可以通过明确标注的外部链接选择离开应用。
 
 ## 我们是谁
 
@@ -29,7 +29,7 @@ Pickify 是一个随机选择器：转盘、骰子、卡牌以及其他用于挑
 | 您已使用的免费游玩次数 | 存储在您的设备上 | 否 |
 | 您更改的任何其他单项模式游戏设置或开关 | 存储在您的设备上 | 否 |
 
-本应用不会将上述任何信息传输给我们或其他公司。我们不会收集、出售、出租或共享这些信息。下文所述的 StoreKit 请求和外部链接不包含您的列表、结果、设置或奖品进度。设备备份由操作系统控制，并非由 Pickify 发起。
+本应用不会将上述任何信息传输给我们或其他公司。我们不会收集、出售、出租或共享这些信息。下文所述的版本检查、StoreKit 请求和外部链接不包含您的列表、结果、设置或奖品进度。设备备份由操作系统控制，并非由 Pickify 发起。
 
 ## 无需账户，无需登录，无云端同步
 
@@ -62,6 +62,12 @@ Pickify 可免费下载。无需购买，您即可浏览主屏幕并**总共打�
 
 所有购买均完全由 **Apple** 通过 App Store 处理，且每一次购买都会在您的 Apple 账户上留下 Apple 保存的记录。StoreKit 会与 Apple 通信以获取订阅和 Lifetime Access 在当地商店的价格以及您是否符合免费试用条件、检查当前 Apple 账户是否拥有有效订阅、Lifetime Access 或早期试用，以及完成或恢复购买。我们绝不会收到您的 Apple 账户凭据、付款详情、卡号或账单地址，我们也不运营任何购买服务器。StoreKit 返回的结果仅在设备上用于判断 Pickify 是否已解锁，不会发送给我们。Apple 的处理过程遵循其 [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/) 声明。购买行为受 [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/) 约束，应用本身的使用则受 Apple 的 [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) 约束。
 
+## 应用更新
+
+当 Pickify 打开或变为活跃状态时，它会向 Apple 的 iTunes Lookup 服务请求公开的 Pickify 商店页面信息，以将其已发布的版本与您设备上安装的版本进行比较。该请求包含 Pickify 的 App Store ID，以及代表您的 App Store 地区（如果当地商店不可用，则为您的设备地区）的国家/地区代码。请求不包含您的列表、结果、设置、奖品进度或 Pickify 用户标识符。与任何互联网请求一样，Apple 可能会收到您的 IP 地址和标准连接信息。我们不会收到该请求或其响应。
+
+如果 Apple 报告有较新的已发布版本，Pickify 会显示一个更新屏幕，其中包含指向其 App Store 页面的链接。如果首次版本检查无法连接到 Apple，应用仍会继续打开。Apple 对其服务所收到请求的处理受其 [Privacy Policy](https://www.apple.com/legal/privacy/) 约束。
+
 ## 支持沟通
 
 如果您发送邮件寻求支持，我们会收到您的电子邮件地址、您的信息内容，以及您选择附带的任何设备信息、应用版本、截图或其他信息。我们仅将其用于回复、调查问题以及改进 Pickify。请勿发送与您的请求无关的信息。
@@ -72,7 +78,7 @@ Pickify 可免费下载。无需购买，您即可浏览主屏幕并**总共打�
 
 ## 外部链接
 
-当您点按相应按钮时，Pickify 可以打开其隐私政策、Apple 的条款以及 App Store 评价页面。支持页面还链接到 Apple 的退款服务。这些跳转目的地会按照各自的隐私政策处理您的访问。Pickify 不会在这些链接中添加您的列表、结果或 Pickify 用户标识符。
+当您点按相应按钮时，Pickify 可以打开其隐私政策、Apple 的条款、其 App Store 页面和评价页面。支持页面还链接到 Apple 的退款服务。这些跳转目的地会按照各自的隐私政策处理您的访问。Pickify 不会在这些链接中添加您的列表、结果或 Pickify 用户标识符。
 
 ## Mystery Box
 

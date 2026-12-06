@@ -2,14 +2,15 @@
 
 **Cập nhật lần cuối:** 6 tháng 12 năm 2026
 
-Pickify là một công cụ ngẫu nhiên riêng tư dành cho iPhone và iPad với 18
+Pickify là một công cụ ngẫu nhiên riêng tư dành cho iPhone và iPad với 19
 cách để chọn một cái tên, chia đội, chơi một ván nhanh hoặc đưa ra quyết
 định. Các trò chơi của ứng dụng chạy trên thiết bị của bạn, không có tài
 khoản Pickify, không có máy chủ do nhà phát triển vận hành, không quảng cáo,
-không phân tích (analytics) hay theo dõi. Kết nối internet chỉ được sử dụng
-khi cần dịch vụ của Apple để bắt đầu bản dùng thử miễn phí, đăng ký, mua
-Lifetime Access hoặc khôi phục giao dịch mua, và khi bạn chọn mở một liên
-kết bên ngoài.
+không phân tích (analytics) hay theo dõi. Pickify liên lạc với Apple để kiểm
+tra phiên bản mới hơn khi ứng dụng mở hoặc chuyển sang trạng thái hoạt động.
+Kết nối internet cũng được sử dụng khi cần dịch vụ của Apple để bắt đầu bản
+dùng thử miễn phí, đăng ký, mua Lifetime Access hoặc khôi phục giao dịch mua,
+hoặc khi bạn chọn mở một liên kết bên ngoài.
 
 <a id="contact"></a>
 
@@ -31,10 +32,10 @@ hỗ trợ bạn nhanh hơn, vui lòng bao gồm:
 
 ### Pickify bao gồm những gì?
 
-Pickify bao gồm **18 chế độ**: Dice, Coin, Cards, Wheel, Arrow,
+Pickify bao gồm **19 chế độ**: Dice, Coin, Cards, Wheel, Arrow,
 Shortest Straw, Escape, Knockout, Finger Picker, Select Card, Chomp,
-Twister, Mystery Box, 8 Ball, Team Shuffle, Quick Generator, Big Catch và
-Glass Bridge.
+Twister, Mystery Box, 8 Ball, Team Shuffle, Quick Generator, Big Catch,
+Glass Bridge và Turn Order.
 
 Nhấn **Surprise Me** để mở một chế độ ngẫu nhiên. Để sắp xếp lại màn hình
 chính, nhấn vào nút thanh trượt, sau đó kéo các thẻ chế độ vào thứ tự bạn
@@ -44,6 +45,23 @@ muốn. Thứ tự của bạn được lưu trên thiết bị.
 
 Pickify yêu cầu iOS hoặc iPadOS 18 trở lên. Ứng dụng hoạt động ở chế độ dọc
 và cả hai hướng ngang trên iPhone, và ở cả bốn hướng trên iPad.
+
+### Tại sao tôi thấy màn hình Update Available?
+
+Apple đã phát hành một phiên bản Pickify mới hơn phiên bản được cài đặt trên
+thiết bị của bạn. Nhấn **Update Now** để mở
+[Pickify trên App Store](https://apps.apple.com/app/id6808896216), cài đặt bản
+cập nhật, rồi mở lại Pickify. Màn hình cập nhật sẽ đóng khi phiên bản đã cài đặt
+là phiên bản mới nhất. Màn hình này không có nút đóng vì cần cập nhật để tiếp tục
+chơi. **Check again** sẽ thực hiện lại việc kiểm tra phiên bản nếu bạn đã cập
+nhật hoặc trang của ứng dụng trên App Store vừa thay đổi.
+
+Nếu bạn không thể cập nhật, hãy kiểm tra xem bạn có đang trực tuyến không và bản
+cập nhật có sẵn cho khu vực App Store của Tài khoản Apple của bạn hay không. Nếu
+sự cố vẫn tiếp diễn, hãy gửi email cho chúng tôi kèm phiên bản Pickify đã cài đặt
+và ảnh chụp màn hình của màn hình cập nhật. Nếu lần kiểm tra phiên bản đầu tiên
+không thể kết nối với Apple, Pickify sẽ mở bình thường; một lần kiểm tra phiên
+bản thất bại sau khi màn hình cập nhật đã xuất hiện sẽ không đóng màn hình đó.
 
 ### Tôi có phải trả tiền trước khi có thể dùng thử Pickify không?
 
@@ -136,7 +154,8 @@ tự mình phát hành khoản hoàn tiền. Yêu cầu hoàn tiền tại
 Có. Pickify không có máy chủ, không phân tích (analytics), không quảng cáo
 và không có SDK bên thứ ba. Ứng dụng không gửi danh sách, kết quả, cài đặt
 hay tiến trình phần thưởng của bạn đi bất cứ đâu. Các trò chơi của ứng dụng
-hoạt động ngoại tuyến. StoreKit liên lạc với Apple để hiển thị giá theo khu
+hoạt động ngoại tuyến, dù việc mở ứng dụng sẽ kích hoạt một lần kiểm tra phiên
+bản với Apple. StoreKit liên lạc với Apple để hiển thị giá theo khu
 vực, bắt đầu bản dùng thử miễn phí hoặc gói đăng ký, mua Lifetime Access, và
 kiểm tra hoặc khôi phục giao dịch mua; Pickify không nhận được Tài khoản
 Apple hay thông tin

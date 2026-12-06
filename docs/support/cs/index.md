@@ -2,12 +2,14 @@
 
 **Poslední aktualizace:** 6. prosince 2026
 
-Pickify je soukromý nástroj pro náhodný výběr pro iPhone a iPad s 18 způsoby, jak
+Pickify je soukromý nástroj pro náhodný výběr pro iPhone a iPad s 19 způsoby, jak
 vybrat jméno, rozdělit tým, zahrát si rychlou hru nebo se rozhodnout. Jeho hry běží na
 vašem zařízení, bez účtu Pickify, serveru provozovaného vývojářem, reklamy, analytiky
-nebo sledování. Internetové připojení se používá pouze tehdy, když jsou potřeba služby
-Apple k zahájení bezplatné zkušební verze, sjednání předplatného, koupi Lifetime
-Access nebo obnovení nákupu, a když se rozhodnete otevřít externí odkaz.
+nebo sledování. Pickify kontaktuje Apple, aby zjistilo, zda je k dispozici novější
+verze, když se aplikace otevře nebo se stane aktivní. Internetové připojení se používá
+také tehdy, když jsou potřeba služby Apple k zahájení bezplatné zkušební verze,
+sjednání předplatného, koupi Lifetime Access nebo obnovení nákupu, nebo když se
+rozhodnete otevřít externí odkaz.
 
 <a id="contact"></a>
 
@@ -29,9 +31,9 @@ uveďte prosím:
 
 ### Co Pickify obsahuje?
 
-Pickify obsahuje **18 režimů**: Dice, Coin, Cards, Wheel, Arrow, Shortest Straw,
+Pickify obsahuje **19 režimů**: Dice, Coin, Cards, Wheel, Arrow, Shortest Straw,
 Escape, Knockout, Finger Picker, Select Card, Chomp, Twister, Mystery Box, 8 Ball,
-Team Shuffle, Quick Generator, Big Catch a Glass Bridge.
+Team Shuffle, Quick Generator, Big Catch, Glass Bridge a Turn Order.
 
 Klepnutím na **Surprise Me** otevřete náhodný režim. Chcete-li přeuspořádat domovskou
 obrazovku, klepněte na tlačítko s posuvníky a poté přetáhněte karty režimů do pořadí,
@@ -41,6 +43,22 @@ které chcete. Vaše pořadí se ukládá na zařízení.
 
 Pickify vyžaduje iOS nebo iPadOS 18 nebo novější. Funguje na výšku a v obou orientacích
 na šířku na iPhonu a ve všech čtyřech orientacích na iPadu.
+
+### Proč vidím obrazovku Update Available?
+
+Apple zveřejnila novější verzi Pickify, než je ta, která je nainstalovaná na vašem
+zařízení. Klepnutím na **Update Now** otevřete
+[Pickify v App Store](https://apps.apple.com/app/id6808896216), pak nainstalujte
+aktualizaci a Pickify znovu otevřete. Obrazovka aktualizace se zavře, jakmile je
+nainstalovaná verze aktuální. Nemá tlačítko pro zavření, protože k pokračování ve hře
+je nutná aktualizace. **Check again** zopakuje kontrolu verze, pokud jste již
+aktualizovali nebo se stránka v App Store právě změnila.
+
+Pokud nemůžete aktualizovat, zkontrolujte, zda jste online a zda je aktualizace
+dostupná pro region App Store vašeho Apple Account. Pokud problém přetrvává, pošlete
+nám e-mail s nainstalovanou verzí Pickify a snímkem obrazovky aktualizace. Pokud se
+první kontrole verze nepodaří spojit s Apple, Pickify se otevře normálně; kontrola
+verze, která selže poté, co se obrazovka aktualizace zobrazila, ji nezavře.
 
 ### Musím zaplatit, než si Pickify mohu vyzkoušet?
 
@@ -126,7 +144,8 @@ o něj na [reportaproblem.apple.com](https://reportaproblem.apple.com).
 ### Je Pickify soukromé?
 
 Ano. Pickify nemá server, analytiku, reklamy ani SDK třetích stran. Nikam neodesílá
-vaše seznamy, výsledky, nastavení ani postup v cenách. Jeho hry fungují offline.
+vaše seznamy, výsledky, nastavení ani postup v cenách. Jeho hry fungují offline, ale
+otevření aplikace spustí kontrolu verze u Apple.
 StoreKit komunikuje s Apple, aby zobrazil místní cenu, zahájil bezplatnou zkušební
 verzi nebo předplatné, koupil Lifetime Access a zkontroloval nebo obnovil nákup;
 Pickify nedostává váš Apple Account ani platební údaje. Úplné podrobnosti najdete v
